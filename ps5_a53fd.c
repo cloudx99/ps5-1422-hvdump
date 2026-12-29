@@ -42,7 +42,7 @@
 #define PID_SCAN_MAX 2048
 #define FILE_DUMP_LEN 192
 #define FD_SCAN_MAX 64
-#define CDEV_PROBE_LEN 0x60
+#define CDEV_PROBE_LEN 0x120
 
 static int send_all(int fd, const void *buf, size_t len) {
     const unsigned char *p = (const unsigned char *)buf;
@@ -152,6 +152,10 @@ int main(int argc, char **argv, char **envp) {
         memcpy(&ptr, fbuf + q, 8);
         if (ptr < 0x1000 || (ptr & 0xfff0000000000000ULL) == 0) continue;
         if (kernel_copyout((intptr_t)ptr, probe, CDEV_PROBE_LEN) != 0) continue;
+        /* jeden Pointer-Kandidaten im Output sichtbar machen */
+        snprintf(line, sizeof(line), "CAND +0x%02zx ptr=0x%llx\n",
+                 q, (unsigned long long)ptr);
+        send_str(fd, line);
         for (size_t b = 0; b + 3 <= CDEV_PROBE_LEN; b++) {
             if (probe[b] == 'a' && probe[b+1] == '5' && probe[b+2] == '3') {
                 f_data_off = (int)q;

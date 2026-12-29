@@ -48,8 +48,12 @@ The south-bridge A53 (Always-On) has **its own page tables and memory view, not 
 - `a53scan`: 83 live processes; `0xc018b506` (per-PID read) fails for all — no game running, no sc
 - `aeoliascan`: first real scan of the region `0x7A200000–0x7F800000` (86 MB, 5504/5504 chunks OK) → the `0x7ed09e30` hit was a **self-match** (own pattern arrays in loaded payload ELFs); the region is ordinary process RAM, **not** A53 firmware
 - `aedump`: strings prove the region: web process (`manuals.playstation.net`, probe markers), `SceLibSsl/SceLibHttp2`, `StickerServer/1.00`, `ConsoleFeatureFlagChecker/1.00` — the A53 firmware lives in southbridge-local memory, reachable only through the a53 devices
+- `a53watch`: heartbeat survived the suspend trigger, but after resume port 9021 was alive while the report was 0 KB — the payload process is killed on resume; no userspace payload observes the sc transition
+- `a53find` / `a53pid2`: 87 live processes named via `p_comm` (no SceA53 daemon found); `0xc018b506` (`a53mm_priv_area_protect_range`) returns EINVAL/EPERM for every PID × input[1] variant — dead without an active sc
+- `a53fd` v5 (panic-free): the `/dev/a53mmsys` file handle exposes the A53 driver state at **`file+0xa8` (`T1`)**: five mapper descriptors (`MapperAdmin`, `MapperFromIo`, `MapperAppHigh`, `MapperAppMid`, `MapperAppLow`) plus `pagetable`, `pagetable_2nd`, `rings` with A53 PAs (`0x50800000…`, `0x68000000`, `0x64dfc000` in the second unmanaged gap) and KVA pointers (`0xffffff80a9ae80xx`, `0xffffff80a9ae9080…b080`, `0xffffff80a8bf0000/8000`)
+- `a53kva`: T1 (1 KB) dumped; 10 of those KVA pages confirmed mapped via 16-byte probes and contain PTE-like values (`0xc0000000` / `0xc0010000`); speculative `kva+0x1ffff000` probes returned EFAULT 11× and then **kernel panic #7** — no probing outside confirmed pages
 
-**Next steps:** trigger an sc context without a game via a **suspend/resume cycle** (sleep mode → wake → immediately run `a53read`); if the sc exists during/after resume, pull the A53 memory table and check whether the A53 maps the HV gap; then either read the gap through the A53 or drive `titancore-a53.elf` (whose markers target exactly this suspend flow).
+**Next steps:** read the A53 page tables through the confirmed mapper KVAs (`a53win.elf`: T1 2 KB + 10 confirmed 4-KB pages, no speculative probes), decode the A53 memory view and check whether it maps the HV gap `0x64000000–0x64800000`; then use that path for the live HV dump and drive `titancore-a53.elf`.
 
 ### titancore-a53.elf (identified)
 Not ARM code — an **x86-64 userspace PIE** (2,062,896 B, SHA `3b7b0989…`) with libkernel hook sections (`ioctl`, `__sys_netgetiflist`, `sceKernelGetHwSerialNumber`). The ioctl hook patches results of cmd `0x40144401`; obfuscated markers (`PPROPEN/PPRREAD`, `GMEMUNT/GAMEUMT`, `PSYSUSP/PSUSRET/PSPENTR`, `SblPfs`, `nanobug`) indicate a standby/mount-manipulation payload that works through the A53 devices.
@@ -85,6 +89,14 @@ Not ARM code — an **x86-64 userspace PIE** (2,062,896 B, SHA `3b7b0989…`) wi
 | 2026-12-29 | `a53scan.elf` (`5978536`) | console | **panic-free**; 83 processes; `0xc018b506` fails for all PIDs; state still `-1` |
 | 2026-12-29 | `aeoliascan.elf` (`6fa30f1`) | console | **panic-free, 5504/5504 chunks**; "HIT" at `0x7ed09e30` — later identified as a **self-match** (own pattern arrays in loaded payload ELFs); dense banks = process data |
 | 2026-12-29 | `aedump.elf` (`e212e43`) | console | **panic-free**; hexdump + strings prove the region is process RAM (`manuals.playstation.net`, `SceLibSsl/SceLibHttp`, `StickerServer`, `ConsoleFeatureFlagChecker`, probe markers) — no A53 firmware in main RAM |
+| 2026-12-29 | `a53watch.elf` (`58a9cb1`) | console | **panic-free**; heartbeat through rest mode, after resume port 9021 alive but 0 KB report — payload process killed on resume; suspend watch dead |
+| 2026-12-29 | `a53find.elf` (`85b8953`) | console | **panic-free**; 87 procs named (no SceA53 daemon); `0xc018b506` EINVAL/EPERM for all PIDs |
+| 2026-12-29 | `a53pid2.elf` (`c359e08`) | console | **panic-free**; `0xc018b506` matrix (input[1] × PIDs) all EINVAL/EPERM — dead without sc |
+| 2026-12-29 | `a53fd.elf` v1–v3 (`8c0b172`, `842b98c`, `0ad041e`) | console | **panic-free**; file → 3 target pointers dumped; no `a53` name string in targets |
+| 2026-12-29 | `a53fd.elf` v4 (`265c07f`) | console | **kernel panic #6** (header only) — untested SDK address vars / unfiltered pointer chasing |
+| 2026-12-29 | `a53fd.elf` v5 (`73a9649`) | console | **panic-free**; `file+0xa8` = A53 driver state `T1` (mapper descriptors, PAs, KVA pointers); T0 cdev cluster, T2 list |
+| 2026-12-29 | `a53kva.elf` (`6b74e5a`) | console | **kernel panic #7** during `k12@+1ffff000` probe; T1 1 KB complete, 10 KVA pages probed OK (PTE-like values), `+0x1ffff000` probes EFAULT |
+| 2026-12-29 | `a53win.elf` (new) | pending | built; dumps T1 2 KB + 10 confirmed 4-KB A53 mapper pages (no speculative probes) |
 
 ## Payload Reference
 
@@ -95,6 +107,12 @@ Not ARM code — an **x86-64 userspace PIE** (2,062,896 B, SHA `3b7b0989…`) wi
 | `a53probe.elf` | A53 device/ioctl probe with caps bit62 | devices open, state `-1`, no sc |
 | `a53read.elf` | A53 state struct / memory table / mapper oracle reads | EINVAL without sc (needs game/suspend) |
 | `a53scan.elf` | process list + per-PID A53 read (game-free path) | 83 procs, no per-PID A53 state |
+| `a53watch.elf` | suspend/resume trap for the sc context | payload dies on resume; dead end |
+| `a53find.elf` | daemon hunt: `p_comm` strings + per-PID `0xc018b506` | 87 procs, no SceA53 daemon |
+| `a53pid2.elf` | input matrix for `0xc018b506` | all EINVAL/EPERM without sc |
+| `a53fd.elf` | `/dev/a53mmsys` file-handle chain (v1–v5) | v5: T1 driver state found at `file+0xa8` |
+| `a53kva.elf` | T1 1 KB + KVA probes | T1 dump OK, 10 KVA pages confirmed mapped; panic #7 on `+0x1ffff000` |
+| `a53win.elf` | T1 2 KB + full 4-KB dumps of the 10 confirmed A53 mapper pages | pending console run |
 | `gapscan.elf` | DMAP scan of the unmanaged gap `0x64000000–0x6482C000` | gap has zero PTEs; SLB2 only readable part |
 | `ptinject.elf` | walk to `PD[0x124]`, inject 4×2M PDEs, probe + scan | injection works; access = NPT panic |
 | `hvsig.elf` / `sigdump.elf` | signature scan / image dump over managed segments | copies/fragments only |

@@ -4,7 +4,7 @@ Research repo for locating and dumping the live PS5 hypervisor on firmware 14.22
 
 > **Research status — not a jailbreak.** Kernel panics occurred repeatedly during testing. Every result below is from a single console; nothing is independently reproduced. Do not run the prebuilt ELFs on your main console.
 
-> **⚠️ Console damage after kernel panic #7 (2026-12-29):** after the `a53kva` run the console **no longer boots normally** — it only comes up in **Safe Mode**, and the PS5 software has to be **reinstalled / reset**. All further payload runs are blocked until the console is restored. Treat every prebuilt ELF in this repo as capable of damaging the console.
+> **⚠️ Console damage after kernel panic #7 (2026-12-29):** after the `a53kva` run the console **no longer boots normally** — it only comes up in **Safe Mode**, and the PS5 software has to be **reinstalled / reset**. All further payload runs were blocked until the console was restored. **Update (2026-12-29): console restored** — Safe Mode → Reset PS5 (Reinstall System Software) from USB (`PS5/UPDATE/PS5UPDATE.PUP`, 14.10 recovery PUP) succeeded; the console boots normally again. Treat every prebuilt ELF in this repo as capable of damaging the console.
 
 ## Current Status (2026-12-29, evening)
 
@@ -55,7 +55,7 @@ The south-bridge A53 (Always-On) has **its own page tables and memory view, not 
 - `a53fd` v5 (panic-free): the `/dev/a53mmsys` file handle exposes the A53 driver state at **`file+0xa8` (`T1`)**: five mapper descriptors (`MapperAdmin`, `MapperFromIo`, `MapperAppHigh`, `MapperAppMid`, `MapperAppLow`) plus `pagetable`, `pagetable_2nd`, `rings` with A53 PAs (`0x50800000…`, `0x68000000`, `0x64dfc000` in the second unmanaged gap) and KVA pointers (`0xffffff80a9ae80xx`, `0xffffff80a9ae9080…b080`, `0xffffff80a8bf0000/8000`)
 - `a53kva`: T1 (1 KB) dumped; 10 of those KVA pages confirmed mapped via 16-byte probes and contain PTE-like values (`0xc0000000` / `0xc0010000`); speculative `kva+0x1ffff000` probes returned EFAULT 11× and then **kernel panic #7** — no probing outside confirmed pages. **Aftermath: the console no longer boots normally — Safe Mode only, PS5 software reinstall/reset required (owner report, 2026-12-29).**
 
-**Console blocked:** restore the console first (Safe Mode → reinstall PS5 software). Then: read the A53 page tables through the confirmed mapper KVAs (`a53win.elf`: T1 2 KB + 10 confirmed 4-KB pages, no speculative probes), decode the A53 memory view and check whether it maps the HV gap `0x64000000–0x64800000`; then use that path for the live HV dump and drive `titancore-a53.elf`.
+**Console restored (2026-12-29):** Safe Mode → Reset PS5 (Reinstall System Software) from USB worked; the console boots normally again. Next: read the A53 page tables through the confirmed mapper KVAs (`a53win.elf`: T1 2 KB + 10 confirmed 4-KB pages, no speculative probes), decode the A53 memory view and check whether it maps the HV gap `0x64000000–0x64800000`; then use that path for the live HV dump and drive `titancore-a53.elf`.
 
 ### titancore-a53.elf (identified)
 Not ARM code — an **x86-64 userspace PIE** (2,062,896 B, SHA `3b7b0989…`) with libkernel hook sections (`ioctl`, `__sys_netgetiflist`, `sceKernelGetHwSerialNumber`). The ioctl hook patches results of cmd `0x40144401`; obfuscated markers (`PPROPEN/PPRREAD`, `GMEMUNT/GAMEUMT`, `PSYSUSP/PSUSRET/PSPENTR`, `SblPfs`, `nanobug`) indicate a standby/mount-manipulation payload that works through the A53 devices.
@@ -99,7 +99,8 @@ Not ARM code — an **x86-64 userspace PIE** (2,062,896 B, SHA `3b7b0989…`) wi
 | 2026-12-29 | `a53fd.elf` v5 (`73a9649`) | console | **panic-free**; `file+0xa8` = A53 driver state `T1` (mapper descriptors, PAs, KVA pointers); T0 cdev cluster, T2 list |
 | 2026-12-29 | `a53kva.elf` (`6b74e5a`) | console | **kernel panic #7** during `k12@+1ffff000` probe; T1 1 KB complete, 10 KVA pages probed OK (PTE-like values), `+0x1ffff000` probes EFAULT; **aftermath: console no longer boots normally — Safe Mode, PS5 software reinstall/reset required** |
 | 2026-12-29 | console state after panic #7 | — | **no normal boot — Safe Mode only; PS5 software reinstall/reset required (owner report)** |
-| 2026-12-29 | `a53win.elf` (`b61e616`) | blocked | built; dumps T1 2 KB + 10 confirmed 4-KB A53 mapper pages (no speculative probes); run blocked until console is restored |
+| 2026-12-29 | console recovery | — | **restored** — Safe Mode → Reset PS5 (Reinstall System Software) from USB (`PS5/UPDATE/PS5UPDATE.PUP`, 14.10 recovery PUP) succeeded; console boots normally again (owner report) |
+| 2026-12-29 | `a53win.elf` (`b61e616`) | pending | built; dumps T1 2 KB + 10 confirmed 4-KB A53 mapper pages (no speculative probes); run pending (console restored) |
 
 ## Payload Reference
 
@@ -115,7 +116,7 @@ Not ARM code — an **x86-64 userspace PIE** (2,062,896 B, SHA `3b7b0989…`) wi
 | `a53pid2.elf` | input matrix for `0xc018b506` | all EINVAL/EPERM without sc |
 | `a53fd.elf` | `/dev/a53mmsys` file-handle chain (v1–v5) | v5: T1 driver state found at `file+0xa8` |
 | `a53kva.elf` | T1 1 KB + KVA probes | T1 dump OK, 10 KVA pages confirmed mapped; panic #7 on `+0x1ffff000` |
-| `a53win.elf` | T1 2 KB + full 4-KB dumps of the 10 confirmed A53 mapper pages | blocked — console in Safe Mode (reinstall/reset pending) |
+| `a53win.elf` | T1 2 KB + full 4-KB dumps of the 10 confirmed A53 mapper pages | ready — console restored, run pending |
 | `gapscan.elf` | DMAP scan of the unmanaged gap `0x64000000–0x6482C000` | gap has zero PTEs; SLB2 only readable part |
 | `ptinject.elf` | walk to `PD[0x124]`, inject 4×2M PDEs, probe + scan | injection works; access = NPT panic |
 | `hvsig.elf` / `sigdump.elf` | signature scan / image dump over managed segments | copies/fragments only |

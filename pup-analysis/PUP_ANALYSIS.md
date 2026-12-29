@@ -92,7 +92,7 @@ ELF, OSABI 0x09 (FreeBSD), `e_type 0xfe00`, Entry `0x400080`, 6 PHDRs:
 |---|---|---|---|---|---|---|---|---|
 | 0 | PT_LOAD | R X | 0x4000 | 0x400000 | 0x9DC7C | 0x9DC7C | 6,54 | Code (174.738 Instruktionen, 646 KB dekodiert) |
 | 1 | PT_LOAD | R | 0xA4000 | 0x4A0000 | 0x93200 | 0x93200 | 5,69 | rodata, Strings |
-| 2 | PT_LOAD | RW | 0x138000 | 0x534000 | 0xA03344 | 0xABB530 | 7,91 | Daten (10,5 MB; erste 64 K H ≈ 6,8; 62× PNG-Magic, 163× `78 9c`, 1× JPEG; kein ZIP/gzip/SLB2/ELF) |
+| 2 | PT_LOAD | RW | 0x138000 | 0x534000 | 0xA03344 | 0xABB530 | 7,91 | Daten (10,5 MB; erste 512 K H 5,65–6,88; 62× PNG-Magic, 163× `78 9c` + 171× `78 da`, 1× JPEG; kein ZIP/gzip/SLB2/ELF) |
 | 3 | 0x61000001 | R | 0x1371A0 | 0x5331A0 | 0x60 | 0x60 | 1,57 | — |
 | 4 | 0x7 | R | 0x138000 | 0x534000 | 0x10 | 0x46 | 1,67 | — |
 | 5 | 0x6474e550 | R | 0x13226C | 0x52E26C | 0x4F34 | 0x4F34 | 5,56 | — |

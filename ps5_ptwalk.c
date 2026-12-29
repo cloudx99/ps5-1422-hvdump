@@ -155,13 +155,7 @@ int main(int argc, char **argv, char **envp) {
         return 1;
     }
 
-    unsigned long pmap = 0;
-    if (kernel_copyout(vmspace + KERNEL_OFFSET_VMSPACE_VM_PMAP,
-                       &pmap, sizeof(pmap))) {
-        send_str(fd, "FATAL pmap\n");
-        close(fd);
-        return 1;
-    }
+    unsigned long pmap = vmspace + KERNEL_OFFSET_VMSPACE_VM_PMAP;
 
     uint64_t cr3 = 0;
     if (kernel_copyout(pmap + 0x28, &cr3, sizeof(cr3))) {

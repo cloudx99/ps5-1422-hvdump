@@ -40,8 +40,8 @@
 
 #define MAX_PIDS 256
 #define PID_SCAN_MAX 2048
+#define FILE_DUMP_LEN 192
 #define FD_SCAN_MAX 64
-#define FILE_DUMP_LEN 64
 #define CDEV_PROBE_LEN 0x60
 
 static int send_all(int fd, const void *buf, size_t len) {

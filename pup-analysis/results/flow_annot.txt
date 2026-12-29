@@ -1,0 +1,181 @@
+﻿
+#### show:0x40a2c0-0x40a420 0x40a2c0..0x40a420
+  0x40a2c0: mov      qword ptr [r15 + 8], rax                   
+  0x40a2c4: call     0x40ba00                                   
+  0x40a2c9: test     eax, eax                                   
+  0x40a2cb: js       0x40a280                                   
+  0x40a2cd: cmp      byte ptr [r15 + 0x5a], 0                   
+  0x40a2d2: mov      edx, dword ptr [rbp - 0x74]                
+  0x40a2d5: mov      eax, 0                                     
+  0x40a2da: mov      rdi, r14                                   
+  0x40a2dd: mov      rsi, r12                                   
+  0x40a2e0: cmove    edx, eax                                   
+  0x40a2e3: call     0x40d100                                   
+  0x40a2e8: test     eax, eax                                   
+  0x40a2ea: js       0x40a40e                                   
+  0x40a2f0: mov      rdi, r14                                   
+  0x40a2f3: lea      rsi, [rbp - 0x60]                          
+  0x40a2f7: call     0x40d930                                   
+  0x40a2fc: movzx    eax, byte ptr [rbp - 0x48]                 
+  0x40a300: movzx    edx, byte ptr [rbp - 0x47]                 
+  0x40a304: mov      rcx, qword ptr [rbp - 0x70]                
+  0x40a308: mov      byte ptr [r15 + 0x1c], al                  
+  0x40a30c: mov      byte ptr [r15 + 0x1d], dl                  
+  0x40a310: cmp      byte ptr [rcx + 0x290], 0                  
+  0x40a317: jne      0x40a331                                   
+  0x40a319: lea      rsi, [r15 + 0x10]                          
+  0x40a31d: lea      rdx, [r15 + 0x18]                          
+  0x40a321: mov      rdi, r14                                   
+  0x40a324: call     0x410470                                   
+  0x40a329: test     eax, eax                                   
+  0x40a32b: js       0x40a471                                   
+  0x40a331: mov      rdi, r14                                   
+  0x40a334: call     0x40d080                                   
+  0x40a339: test     eax, eax                                   
+  0x40a33b: js       0x40a427                                   
+  0x40a341: mov      rax, qword ptr [rbp - 0x70]                
+  0x40a345: mov      byte ptr [r15 + 0x5b], 1                   
+  0x40a34a: inc      dword ptr [rax + 0x288]                    
+  0x40a350: jmp      0x40a28c                                   
+  0x40a355: lea      r14, [r12 + 0x58]                          
+  0x40a35a: mov      qword ptr [rbp - 0x60], 0                  
+  0x40a362: mov      qword ptr [rbp - 0x68], 0                  
+  0x40a36a: mov      rdi, r14                                   
+  0x40a36d: call     0x418f10                                   
+  0x40a372: test     eax, eax                                   
+  0x40a374: js       0x40a3ca                                   
+  0x40a376: lea      rdx, [rbp - 0x60]                          
+  0x40a37a: lea      rcx, [rbp - 0x68]                          
+  0x40a37e: mov      rdi, r14                                   
+  0x40a381: mov      esi, 1                                     
+  0x40a386: call     0x4193b0                                   
+  0x40a38b: test     eax, eax                                   
+  0x40a38d: js       0x40a3a9                                   
+  0x40a38f: mov      rsi, qword ptr [rbp - 0x60]                
+  0x40a393: mov      rdx, qword ptr [rbp - 0x68]                
+  0x40a397: lea      rdi, [r12 + 8]                             
+  0x40a39c: call     0x40b530                                   
+  0x40a3a1: test     eax, eax                                   
+  0x40a3a3: jns      0x40a212                                   
+  0x40a3a9: mov      rdi, r14                                   
+  0x40a3ac: mov      ebx, eax                                   
+  0x40a3ae: call     0x418ea0                                   
+  0x40a3b3: jmp      0x40a457                                   
+  0x40a3b8: add      rdi, 0x188                                 
+  0x40a3bf: mov      rsi, r12                                   
+  0x40a3c2: mov      edx, r13d                                  
+  0x40a3c5: call     0x40d100                                   
+  0x40a3ca: mov      ebx, eax                                   
+  0x40a3cc: jmp      0x40a457                                   
+  0x40a3d1: mov      rax, qword ptr [rbp - 0x70]                
+  0x40a3d5: xor      ebx, ebx                                   
+  0x40a3d7: mov      r15, qword ptr [rip + 0x10af3a]            ; ->0x515318
+  0x40a3de: cmp      dword ptr [rax + 0x288], 0                 
+  0x40a3e5: jne      0x40a457                                   
+  0x40a3e7: mov      rcx, qword ptr [rip + 0x10b152]            ; ->0x515540
+  0x40a3ee: mov      rdi, qword ptr [rip + 0x10af33]            ; ->0x515328
+  0x40a3f5: lea      rsi, [rip + 0x9de02]                       ; "UpkgGroupMgr::%s no PUP entries"
+  0x40a3fc: lea      rdx, [rip + 0x962fc]                       ; "OpenPupFile"
+  0x40a403: xor      eax, eax                                   
+  0x40a405: call     qword ptr [rcx]                            
+  0x40a407: mov      ebx, 0x80180003                            
+  0x40a40c: jmp      0x40a457                                   
+  0x40a40e: mov      r9, qword ptr [rip + 0x10b12b]             ; ->0x515540
+  0x40a415: mov      rdi, qword ptr [rip + 0x10af0c]            ; ->0x515328
+  0x40a41c: mov      ebx, eax                                   
+  0x40a41e: lea      rsi, [rip + 0xa3c00]                       ; "UpkgGroupMgr::%s Open %d failed: 0x%x"
+
+#### show:0x40bf40-0x40c040 0x40bf40..0x40c040
+  0x40bf40: push     rbp                                        
+  0x40bf41: mov      rbp, rsp                                   
+  0x40bf44: push     rbx                                        
+  0x40bf45: push     rax                                        
+  0x40bf46: mov      rbx, rdi                                   
+  0x40bf49: mov      edi, dword ptr [rdi]                       
+  0x40bf4b: test     edi, edi                                   
+  0x40bf4d: js       0x40bf5a                                   
+  0x40bf4f: call     0x45df80                                   
+  0x40bf54: mov      dword ptr [rbx], 0xffffffff                
+  0x40bf5a: xor      eax, eax                                   
+  0x40bf5c: add      rsp, 8                                     
+  0x40bf60: pop      rbx                                        
+  0x40bf61: pop      rbp                                        
+  0x40bf62: ret                                                 
+  0x40bf63: int3                                                
+  0x40bf64: int3                                                
+  0x40bf65: int3                                                
+  0x40bf66: int3                                                
+  0x40bf67: int3                                                
+  0x40bf68: int3                                                
+  0x40bf69: int3                                                
+  0x40bf6a: int3                                                
+  0x40bf6b: int3                                                
+  0x40bf6c: int3                                                
+  0x40bf6d: int3                                                
+  0x40bf6e: int3                                                
+  0x40bf6f: int3                                                
+  0x40bf70: push     rbp                                        
+  0x40bf71: mov      rbp, rsp                                   
+  0x40bf74: push     r14                                        
+  0x40bf76: push     rbx                                        
+  0x40bf77: cmp      dword ptr [rdi], 0                         
+  0x40bf7a: js       0x40bfa9                                   
+  0x40bf7c: mov      rbx, qword ptr [rip + 0x1095bd]            ; ->0x515540
+  0x40bf83: mov      rdi, qword ptr [rip + 0x10939e]            ; ->0x515328
+  0x40bf8a: lea      rsi, [rip + 0xa3f36]                       ; "EncryptService %s:%u already opened"
+  0x40bf91: lea      rdx, [rip + 0xa3e3d]                       ; "Initialize"
+  0x40bf98: mov      ecx, 0x56                                  
+  0x40bf9d: xor      eax, eax                                   
+  0x40bf9f: call     qword ptr [rbx]                            
+  0x40bfa1: mov      r14d, 0x80180869                           
+  0x40bfa7: jmp      0x40c00f                                   
+  0x40bfa9: mov      rbx, rdi                                   
+  0x40bfac: lea      rdi, [rip + 0x94758]                       ; "/dev/pup_update0"
+  0x40bfb3: mov      esi, 2                                     
+  0x40bfb8: xor      eax, eax                                   
+  0x40bfba: xor      r14d, r14d                                 
+  0x40bfbd: call     0x45e170                                   
+  0x40bfc2: mov      dword ptr [rbx], eax                       
+  0x40bfc4: test     eax, eax                                   
+  0x40bfc6: jns      0x40c00f                                   
+  0x40bfc8: call     0x45df10                                   
+  0x40bfcd: mov      esi, dword ptr [rax]                       
+  0x40bfcf: call     0x40c020                                   
+  0x40bfd4: mov      r9, qword ptr [rip + 0x109565]             ; ->0x515540
+  0x40bfdb: mov      rdi, qword ptr [rip + 0x109346]            ; ->0x515328
+  0x40bfe2: lea      rsi, [rip + 0x9cd88]                       ; "EncryptService %s:%u open failed: 0x%x"
+  0x40bfe9: lea      rdx, [rip + 0xa3de5]                       ; "Initialize"
+  0x40bff0: mov      ecx, 0x5c                                  
+  0x40bff5: mov      r8d, eax                                   
+  0x40bff8: mov      ebx, eax                                   
+  0x40bffa: xor      eax, eax                                   
+  0x40bffc: call     qword ptr [r9]                             
+  0x40bfff: cmp      ebx, 0x80180852                            
+  0x40c005: mov      r14d, 0x80180864                           
+  0x40c00b: cmovne   r14d, ebx                                  
+  0x40c00f: mov      eax, r14d                                  
+  0x40c012: pop      rbx                                        
+  0x40c013: pop      r14                                        
+  0x40c015: pop      rbp                                        
+  0x40c016: ret                                                 
+  0x40c017: int3                                                
+  0x40c018: int3                                                
+  0x40c019: int3                                                
+  0x40c01a: int3                                                
+  0x40c01b: int3                                                
+  0x40c01c: int3                                                
+  0x40c01d: int3                                                
+  0x40c01e: int3                                                
+  0x40c01f: int3                                                
+  0x40c020: push     rbp                                        
+  0x40c021: mov      rbp, rsp                                   
+  0x40c024: mov      ecx, esi                                   
+  0x40c026: lea      edx, [rcx - 1]                             
+  0x40c029: cmp      edx, 0x62                                  
+  0x40c02c: ja       0x40c04a                                   
+  0x40c02e: lea      rsi, [rip + 0xabc3b]                       ; ->0x4b7c70
+  0x40c035: mov      eax, 0x80180851                            
+  0x40c03a: movsxd   rdx, dword ptr [rsi + rdx*4]               
+  0x40c03e: add      rdx, rsi                                   
+callers of 0x40a2c0: []
+callers of 0x40bf40: ['0x40bc7e', '0x40d01a', '0x40d094', '0x40d1b6', '0x40d235', '0x40d2c3', '0x40d4c1', '0x40d53e', '0x40d5dd', '0x40d678', '0x40d751', '0x40d7c7']

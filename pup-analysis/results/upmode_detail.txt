@@ -1,0 +1,51 @@
+﻿ELF ident: 7f 45 4c 46 02 01 01 09 02 00 00 00 00 00 00 00
+e_type=0xfe00 e_machine=0x3e e_version=0x1 e_entry=0x400080 e_phoff=0x40 e_shoff=0x0 e_flags=0x0 e_ehsize=64 e_phentsize=56 e_phnum=6 e_shentsize=0 e_shnum=0 e_shstrndx=0
+ph0: type=0x1 flags=0x1 off=0x4000 vaddr=0x400000 paddr=0x400000 filesz=0x9dc7c memsz=0x9dc7c align=0x4000
+ph1: type=0x1 flags=0x4 off=0xa4000 vaddr=0x4a0000 paddr=0x4a0000 filesz=0x93200 memsz=0x93200 align=0x4000
+ph2: type=0x1 flags=0x6 off=0x138000 vaddr=0x534000 paddr=0x534000 filesz=0xa03344 memsz=0xabb530 align=0x4000
+ph3: type=0x61000001 flags=0x4 off=0x1371a0 vaddr=0x5331a0 paddr=0x5331a0 filesz=0x60 memsz=0x60 align=0x8
+ph4: type=0x7 flags=0x4 off=0x138000 vaddr=0x534000 paddr=0x534000 filesz=0x10 memsz=0x46 align=0x10
+ph5: type=0x6474e550 flags=0x4 off=0x13226c vaddr=0x52e26c paddr=0x52e26c filesz=0x4f34 memsz=0x4f34 align=0x4
+
+ph0 entropy per 64K: [6.45, 6.44, 6.49, 6.65, 6.64, 6.42, 6.38, 6.15, 6.39, 6.58]
+ph0 strings>=6: 2184
+ph0 wordy strings: 3
+  0x026ef3 }@PuNA9MDuH
+  0x08d53f long douH
+  0x08d9bd long lonH
+
+ph2 head 128: c0 ba 48 00 00 00 00 00 e0 ba 48 00 00 00 00 00 a0 00 00 00 00 00 00 00 0d 00 00 00 00 00 00 00 a8 74 ef 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 f8 40 53 00 00 00 00 00 70 41 53 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+ph2 entropy per 64K first 8: [6.88, 6.87, 6.65, 6.8, 6.86, 6.08, 5.65, 6.1]
+  ph2 pat b'PK\x03\x04' count 0 first -0x1
+  ph2 pat b'\x1f\x8b\x08' count 0 first -0x1
+  ph2 pat b'x\x9c' count 163 first 0x4194
+  ph2 pat b'x\xda' count 171 first 0xd35ab
+  ph2 pat b'\x89PNG' count 62 first 0x1a8f4d
+  ph2 pat b'SLB2' count 0 first -0x1
+  ph2 pat b'\x7fELF' count 0 first -0x1
+  ph2 pat b'DDS ' count 0 first -0x1
+  ph2 pat b'\xff\xd8\xff' count 1 first 0x634288
+  ph2 pat b'RIFF' count 0 first -0x1
+  ph2 pat b'OTTO' count 0 first -0x1
+  ph2 pat b'\x00\x01\x00\x00\x00' count 1698 first 0x53752
+
+Entry disasm @ 0x400080:
+  0x400080 push rbp
+  0x400081 mov rbp, rsp
+  0x400084 push r15
+  0x400086 push r14
+  0x400088 push rbx
+  0x400089 push rax
+  0x40008a mov r14d, dword ptr [rdi]
+  0x40008d mov rbx, rdi
+  0x400090 call 0x460cc0
+  0x400095 mov rdi, rbx
+ph0 start disasm:
+  0x400000 push rbp
+  0x400001 mov rbp, rsp
+  0x400004 push r14
+  0x400006 push rbx
+  0x400007 call 0x400160
+  0x40000c mov rbx, qword ptr [rip + 0x115bcd]
+  0x400013 cmp rbx, qword ptr [rip + 0x115bce]
+  0x40001a jae 0x400045

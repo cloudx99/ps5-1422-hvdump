@@ -1,0 +1,2608 @@
+000172a4	ascii	AWAVAUATSP1
+00018a74	ascii	AWAVSPE1
+0001e28b	ascii	<ntK<etG
+00026ef3	ascii	}@PuNA9MDuH
+00034236	ascii	AWAVATS1
+00034bb9	ascii	ApH+Ahj8^H
+0003cfb0	ascii	UAWAVAUATS1
+0003dcc0	ascii	6ffffff.
+00059850	ascii	u8fffff.
+00059dbf	ascii	u9ffffff.
+00064ad0	ascii	"ffffff.
+00068706	ascii	uJL;8uEH
+0007ad64	ascii	std::allH
+0007ae0a	ascii	std::iosH
+0007ae5c	ascii	std::ostH
+0007aea7	ascii	std::strH
+0007aeef	ascii	std::istH
+0007b245	ascii	V`I9VXtZH
+0008b4e8	ascii	r deleteH
+0008d43d	ascii	signed cH
+0008d53f	ascii	long douH
+0008d625	ascii	ned longH
+0008d7ee	ascii	__float1H
+0008d84e	ascii	ned charH
+0008d96c	ascii	ed shortH
+0008d9bd	ascii	long lonH
+0008da66	ascii	pe(auto)H
+0008daa2	ascii	decimal6H
+0008dae8	ascii	decimal1H
+0008db32	ascii	decimal3H
+0008dbc6	ascii	char32_tH
+0008dbff	ascii	std::nulH
+0008dc15	ascii	ullptr_tH
+0008dc56	ascii	char16_tH
+0008e2a8	ascii	++CGNLC@
+0008e2dc	ascii	++CGNLC1
+0008e74e	ascii	++CGNLCH92u
+0008e802	ascii	++CGNLCH9
+0008f6ef	ascii	M9u tHM9u(tBE
+0009d000	ascii	t\fffff.
+0009f154	ascii	AWAVATSE1
+000a0204	ascii	AWAVAUATSPE1
+000a0f57	ascii	tzL9c0utH
+000a4000	ascii	[INFO] initialize done.
+000a4019	ascii	[ERROR] CheckUpdateFileWaiting failed! (standby page is NULL)
+000a405b	ascii	ProgressLabel2
+000a4106	ascii	Nem lehet befejezni a friss
+000a412a	ascii	Connect the controller using the USB cable, and then press the PS button.
+000a4174	ascii	USB kablosunu kullanarak kontrol cihaz
+000a41b3	ascii	ndan PS d
+000a41c0	ascii	mesine bas
+000a41cf	ascii	No se puede completar la actualizaci
+000a41f5	ascii	n. Tu PS5 se reiniciar
+000a420d	ascii	 en modo seguro para que puedas comenzar de nuevo la actualizaci
+000a424f	ascii	n del software del sistema.
+000a429e	ascii	Konsolin tallennustilaa ei voida k
+000a42e4	ascii	tfen bekleyin...
+000a4301	ascii	o desligue a sua PS5. N
+000a431a	ascii	o insira nem ejete discos.
+000a4339	ascii	s a conclus
+000a4346	ascii	o da instala
+000a4356	ascii	o, a sua PS5 ser
+000a4368	ascii	 reiniciada automaticamente.
+000a4388	ascii	r installationen har slutf
+000a43a4	ascii	rts startas PS5-systemet om automatiskt.
+000a43cd	ascii	Uppdateringsfilen installeras...
+000a4403	ascii	ynnistyy uudelleen %d sekunnin kuluttua.
+000a442c	ascii	Seu PS5 ser
+000a4439	ascii	 reiniciado em %d segundos.
+000a44ec	ascii	marrer pendant que vous patientez, acc
+000a451a	ascii	 ce site Web sur votre t
+000a4537	ascii	phone intelligent en balayant le code.
+000a4566	ascii	 un cont.
+000a4604	ascii	[SceUpdater] updateinfo json parse failed. %#x
+000a4634	ascii	update error json file write failed. %#zx
+000a465f	ascii	[ERROR] create updater failed
+000a4685	ascii	[SieUpdater] DeciClient::%s: send failed: %d
+000a46b3	ascii	[SieUpdater] direct mem: start %#lx size %lu %lx
+000a46e5	ascii	%s: open failed: %d
+000a470b	ascii	/dev/pup_update0
+000a4733	ascii	[SceUpdaterCore] %s not permitted version 0x%016lx 0x%016lx
+000a4770	ascii	[SceUpdater] %s: unknown id %#x
+000a4795	ascii	ProgressManager::%s cancel event flag failed: 0x%x
+000a47c9	ascii	[SceUpdaterCore] FloydWriter::%s: sceKernelIccGetFloydVersion failed %#x
+000a4813	ascii	[SceUpdaterCore] PseudoProgress::%s sceKernelCreateEventFlag failed: %#x
+000a485d	ascii	[SieUpdater] NandPkgWriter::%s: nand is null
+000a488b	ascii	[SieUpdater] NandGroupWriter::%s: no memory
+000a48b8	ascii	BD_FIRM_507R.bix
+000a48ce	ascii	BD_FIRM_528R.bix
+000a48df	ascii	%s: sceKernelHwGetBdDriveInfo failed: %#x
+000a4918	ascii	[SceUpdaterCore] CpHandler::%s: CP Deep Reset
+000a4950	ascii	[SceUpdaterCore] PdcWriter::%s: fw is not found
+000a4992	ascii	set_manu_info
+000a49a0	ascii	[SieUpdater] FirstImgReader::%s ioctl error %d %#lx %lu
+000a49d9	ascii	invalid block type
+000a49f1	ascii	close error
+000a4a20	ascii	proto=0x%08x
+000a4a2e	ascii	PowerButtonListener::Terminate failed! (result:%#x)
+000a4a63	ascii	MemoryManager::Terminate failed! (result:%#x)
+000a4a92	ascii	Listener::Create failed! (result:%#x)
+000a4ab9	ascii	sceKernelWaitEventFlag failed! (result:%#x)
+000a4ae6	ascii	SettingsManager not initialized
+000a4b06	ascii	Unknown cursor key event! (event type:%#x)
+000a4b59	ascii	fpage_cancel
+000a4b66	ascii	IconObject::Create failed! (result:%#x)
+000a4b8f	ascii	ProgressAnimation::Update failed! (result:%#x)
+000a4bd1	ascii	SST W1G/Arabic
+000a4be0	ascii	SST(Vietnamese/Thai) GB18030 Hangul
+000a4c04	ascii	[ScePthread] Operation of a destroyed sync object causes memory corruption.
+000a4c51	ascii	covariant return thunk to 
+000a4c71	ascii	malformed DW_CFA_def_cfa DWARF unwind, reg too big
+000a4ca5	ascii	malformed DW_CFA_val_expression DWARF unwind, reg too big
+000a4ce0	ascii	No error
+000a4ce9	ascii	No such file or directory
+000a4d03	ascii	Exec format error
+000a4d15	ascii	Too many open files in system
+000a4d33	ascii	Numerical argument out of domain
+000a4d54	ascii	Address already in use
+000a4d6b	ascii	File name too long
+000a4d7e	ascii	Program version wrong
+000a4d94	ascii	Attribute not found
+000a4daf	ascii	[ERROR] system update failed. (result:%#x)
+000a4ddb	ascii	[ERROR] BaseUpdater::update failed! (result:%#x)
+000a4e0d	ascii	Nu se poate g
+000a4e23	ascii	ierul de actualizare.
+000a4e9d	ascii	Il file di aggiornamento 
+000a4eb8	ascii	 danneggiato.
+000a4ee8	ascii	Din PS5 vil genstarte om %d sekunder.
+000a4f16	ascii	jraindul %d m
+000a4f25	ascii	sodperc m
+000a4f35	ascii	Votre PS5 va s'
+000a4f46	ascii	teindre dans %d
+000a4fb9	ascii	m PS5 bude vypnut za %d sekund(y).
+000a4fdc	ascii	A sua PS5 ser
+000a4feb	ascii	 desligada dentro de 1 segundo.
+000a5031	ascii	Update nicht m
+000a5041	ascii	glich. Wirf die Disc aus und versuche es dann noch einmal.
+000a508a	ascii	vel atualizar. Ejete o disco e tente novamente.
+000a50ba	ascii	Nu se poate actualiza. Elimin
+000a50d9	ascii	 discul 
+000a50f4	ascii	 din nou.
+000a50fe	ascii	[SceUpdater] %s: set upd version failed: %#x (%#x)
+000a5132	ascii	[SceUpdater] update error json parse failed. %#x
+000a5164	ascii	[SieUpdater] UpcoreHander::%s: init failed: 0x%x
+000a5196	ascii	[SieUpdater] UpcoreHander::%s: GetProgress failed: %#x
+000a51ce	ascii	[SieUpdater] flex mem: size %lu %lx (%.1f GiB)
+000a522b	ascii	BlsHeader::%s short buffer %lu %lu
+000a524f	ascii	PupReader::%s::%u checkSegmentUpdate failed: 0x%x
+000a5295	ascii	ProgressManager::%s result of read size is wrong %lu %lu
+000a52cf	ascii	[SieUpdater] NandGroupWriter::%s: retry %d
+000a5318	ascii	BD_FIRM_513R.bix
+000a5329	ascii	BD_FIRM_519R.bix
+000a535d	ascii	[SieUpdater] FirstImgReader::%s pread error %d %#lx %lu
+000a5396	ascii	incorrect header check
+000a53ad	ascii	stat(/dev/ssd0.system_ex)
+000a53d1	ascii	/dev/geom.ctl
+000a53e4	ascii	page manager initialize failed! (result:%#x)
+000a5412	ascii	EventQueue failed! (no memory)
+000a543c	ascii	GraphicsManager failed! (already initialized)
+000a546a	ascii	sceGnmInitialize failed! (result:%#x)
+000a5491	ascii	renderTarget init failed. size=%u
+000a54b4	ascii	Invalid argument! size=%u align=%u
+000a54db	ascii	Listener::Destroy failed! (result:%#x)
+000a5503	ascii	scePadMiniInitialize failed! (result:%#x)
+000a552e	ascii	sceKernelCancelEventFlag failed:%#x
+000a5553	ascii	TextLayout::SetLayout failed! (result:%#x)
+000a557f	ascii	Handler::DoEvent invalid argument!
+000a55a2	ascii	IconImageObject failed! (no memory)
+000a55c6	ascii	Widget::ExecEvent failed! (name:%s result:%#x)
+000a55f6	ascii	[VideoOut error] %i, 0x%x
+000a5611	ascii	SST(Vietnamese/Thai/Arabic) GB18030 Hangul
+000a563c	ascii	SST(Vietnamese/Thai/JpPro) GB18030 Hangul
+000a5666	ascii	SST Vietnamese + JpGothic1
+000a5681	ascii	Warning: old _pthread_cleanup_push was called, stack unwinding is disabled.
+000a56ce	ascii	W:\Build\J03754363\sys\internal\usermode\src\libkernel\pthread\src\thread\thr_kern.c
+000a5723	ascii	Spinlock called when not threaded.
+000a5746	ascii	regex_error(error_complexity): The complexity of an attempted match against a regular expression exceeded a pre-set level.
+000a57c1	ascii	regex_error
+000a57cd	ascii	decltype(
+000a57e4	ascii	malformed DW_CFA_same_value DWARF unwind, reg too big
+000a581b	ascii	malformed DW_CFA_expression DWARF unwind, reg too big
+000a5852	ascii	Device not configured
+000a5868	ascii	[%s] Please use SCE_LIBC_INIT_MALLOC_MANAGED_SIZE() before sceLibcMspaceMallocStats().
+000a58cc	ascii	[ERROR] BaseUpdater::initialize failed! (result:%#x)
+000a5926	ascii	Algo deu errado.
+000a593e	ascii	r inte att hitta uppdateringsfilen.
+000a5962	ascii	Can't complete the update.
+000a5993	ascii	Kan ikke gennemf
+000a59a5	ascii	re opdateringen.
+000a5a20	ascii	Uppdatering av systemprogramvara
+000a5a5e	ascii	Nem lehet telep
+000a5a6f	ascii	teni a friss
+000a5afd	ascii	 katkaise PS5-j
+000a5b1c	ascii	 virtaa. 
+000a5b2a	ascii	 aseta asemaan levyj
+000a5b40	ascii	 tai poista niit
+000a5b54	ascii	Installiert ...
+000a5b72	ascii	After the installation is complete, your PS5 will automatically restart.
+000a5bf1	ascii	czeniu instalacji konsola PS5 zostanie automatycznie uruchomiona ponownie.
+000a5c40	ascii	s a instala
+000a5c4f	ascii	o ser conclu
+000a5c5d	ascii	da, seu PS5 ser
+000a5c6e	ascii	 reiniciado automaticamente.
+000a5c8b	ascii	Installazione del file di aggiornamento in corso...
+000a5cbf	ascii	Instalowanie pliku aktualizacji...
+000a5ce5	ascii	ncelleme tamamlanamad
+000a5cfc	ascii	. PS5 sisteminiz yeniden ba
+000a5d1e	ascii	lacak ve tekrar g
+000a5d31	ascii	ncellemeye ba
+000a5d49	ascii	Konsola PS5 zostanie wy
+000a5d64	ascii	czona za %d s.
+000a5dc5	ascii	ncellenemiyor. Diski 
+000a5de3	ascii	n ve sonra tekrar deneyin.
+000a5dfe	ascii	sceRegMgrGetBin() failed. %#x
+000a5e1d	ascii	phase2End
+000a5e27	ascii	[SceUpdaterCore] %s: pwrite failed: %d %ld
+000a5e53	ascii	[SceUpdaterCore] JsonHeapMgr::%s: no memory
+000a5e80	ascii	UpkgGroupManager::%s wrong type %d or flag %d
+000a5eaf	ascii	FileReader::%s too long filename %lu
+000a5eda	ascii	PupReader::%s::%u no memory %lu
+000a5efb	ascii	PupReader::%s invalid num %d
+000a5f27	ascii	ProgressManager::%s result of update size is wrong %lu %lu
+000a5f63	ascii	[SceUpdater][QA Test] waiting for timeout... %lu
+000a5f95	ascii	BlsBuffer::%s too large %lu
+000a5fb2	ascii	[SieUpdater] NandGroupWriter::%s: ioctl failed %d
+000a6003	ascii	BdWriter::%s: Json parse failed: %#x
+000a6043	ascii	%s: sceKernelOpen failed[%#x]
+000a6062	ascii	%s: nsid1_create_device failed[%#x]
+000a6087	ascii	AppFramework::ui::PageManager object is NULL
+000a60bd	ascii	renderTarget init failed. (%#x) width=%u,height=%u,tileMode=%x
+000a610c	ascii	cam_open_device(%s) failed! (errno:%#x)
+000a6135	ascii	getPadData failed! (result:%#x)
+000a6156	ascii	read failed! (errno:%#x)
+000a6170	ascii	scePngDecDelete() failed : %x
+000a618f	ascii	ButtonImageObject failed! (no memory)
+000a61b5	ascii	font argument invalid! (fontType:%d)
+000a61db	ascii	DrawObject::Unload failed! (name:%s result:%#x)
+000a6223	ascii	W:\Build\J03754363\sys\internal\usermode\src\libkernel\pthread\src\thread\thr_umtx.c
+000a6282	ascii	operator"" 
+000a6290	ascii	std::basic_string
+000a62a2	ascii	No such process
+000a62b2	ascii	Protocol not available
+000a62c9	ascii	[INFO] initialize...
+000a62e7	ascii	[ERROR] sceKernelOpenEventFlag(SCE_BOOT_EVF_NAME) : %x
+000a631f	ascii	ProgressLabel4
+000a6342	ascii	 verificato un errore.
+000a635c	ascii	ipojte ovlada
+000a636b	ascii	 kabelem USB a potom stiskn
+000a639a	ascii	Impossibile completare l'aggiornamento. La PS5 verr
+000a63cf	ascii	 riavviata in modalit
+000a63e6	ascii	 provvisoria per consentirti di iniziare di nuovo l'aggiornamento del software di sistema.
+000a6441	ascii	Kan de update niet voltooien. De PS5 wordt opnieuw gestart in de veilige modus, zodat je de update van de systeemsoftware opnieuw kunt starten.
+000a663e	ascii	Impossibile usare la memoria di archiviazione della console.
+000a6687	ascii	o do software do sistema
+000a6719	ascii	teindre votre PS5. N'ins
+000a673e	ascii	jectez pas de disques.
+000a6755	ascii	Opdateringen kan ikke gennemf
+000a6774	ascii	res. Din PS5 genstarter og starter opdateringen igen.
+000a67aa	ascii	Je PS5 wordt over %d seconden opnieuw gestart.
+000a6884	ascii	Pobierz aplikacj
+000a6896	ascii	 PlayStation
+000a68a4	ascii	App, aby 
+000a68af	ascii	atwiej si
+000a68ba	ascii	 wpisywa
+000a68d0	ascii	[SceUpdater] sceKernelGetGenuineProsperoSystemSwVersion failed. %#x
+000a6915	ascii	[SieUpdateMode] %s: Get Updatemode faield: %#x
+000a6955	ascii	/dev/iccnvs4
+000a6962	ascii	[SceUpdaterCore] ApiLock::%s mutex init failed: %#x
+000a6997	ascii	[SceUpdaterCore] JsonHeapMgr::%s: Initializer initialize failed: %#x
+000a69ee	ascii	PupReader::%s sceKernelIsGenuineCEX failed: 0x%x
+000a6a20	ascii	PupReader::%s Update failed: 0x%x %lu %lu
+000a6a4b	ascii	%s: wrong block size %u %lu
+000a6a6c	ascii	/dev/sflash0s0x32b
+000a6a7f	ascii	PartitionHandler::%s %u pkg is not found
+000a6abf	ascii	[SceUpdaterCore] PseudoProgress::%s scePthreadCreate failed: %#x
+000a6b0a	ascii	[SieUpdater] NandGroupWriter::%s: found difference %d
+000a6b41	ascii	[SieUpdater] NandGroupWriter::%s: kernel size   = %#x
+000a6b78	ascii	[SceUpdater] NandUtil::%s: no memory
+000a6bac	ascii	BdWriter::%s read failed %ld %d
+000a6bcd	ascii	BdWriter::%s stopDisc failed: 0x%x
+000a6bf1	ascii	BD_FIRM_508R.bix
+000a6c02	ascii	[SceUpdaterCore] CpWriter::%s: unknonw msgType %u
+000a6c3e	ascii	[SieUpdater] SFlashUtil::%s: write failed %lx %lu: %d
+000a6c7f	ascii	%s: Get Device Type CCB failed
+000a6ca5	ascii	Sequential Access
+000a6cbc	ascii	prepare_nsid1
+000a6cca	ascii	open fail 
+000a6cd6	ascii	[CPCOMM] write error: %d
+000a6cf0	ascii	write OK
+000a6cf9	ascii	EventQueue scePthreadMutexInit failed: %#x
+000a6d43	ascii	scePthreadMutexUnlock failed! (result:%#x)
+000a6d88	ascii	scePthreadMutexInit failed:%#x
+000a6da8	ascii	Shader::Terminate failed! (list size:%lu)
+000a6df1	ascii	PageLoader::Load failed! (result:%#x)
+000a6e18	ascii	Page::OnLoading failed! (result:%#x)
+000a6e3e	ascii	invalid argument
+000a6e4f	ascii	sceKernelAllocateDirectMemory() failed! (result:%#x)
+000a6e85	ascii	SST W1G/Arabic/JpPro + GB18030 + Hangul
+000a6eb1	ascii	[LIBNET] %s(unlock) -> %x
+000a6ecc	ascii	Internal Memory Wake-Address Error
+000a6eef	ascii	machdep.rcmgr_intdev_for_internal_libc
+000a6f16	ascii	machdep.bootparams.first_image_addr
+000a6f42	ascii	unsigned __int128
+000a6f54	ascii	malformed DW_CFA_offset_extended DWARF unwind, reg too big
+000a6f94	ascii	State not recoverable
+000a6faa	ascii	Too many processes
+000a6fbd	ascii	Protocol error
+000a700a	ascii	constraint handler: bad message
+000a7035	ascii	Something went wrong.
+000a7079	ascii	Noe gikk galt.
+000a7097	ascii	 a friss
+000a70ab	ascii	Tidak dapat menemukan file pembaruan.
+000a70d1	ascii	Branchez la manette de jeu 
+000a70ee	ascii	 l'aide du c
+000a70fc	ascii	ble USB, puis appuyez sur la touche
+000a7133	ascii	vel concluir a atualiza
+000a714e	ascii	o. A sua PS5 ser
+000a7160	ascii	 reiniciada no modo de seguran
+000a7180	ascii	a para ser poss
+000a7191	ascii	vel iniciar novamente a atualiza
+000a71b5	ascii	o do software do sistema.
+000a71cf	ascii	Can't use console storage.
+000a71ea	ascii	The update file is corrupted.
+000a7208	ascii	Vent litt
+000a7217	ascii	No apagues tu PS5. No insertes ni expulses ning
+000a7248	ascii	n disco.
+000a7278	ascii	Kurulum tamamland
+000a728b	ascii	ktan sonra PS5 sisteminiz otomatik olarak yeniden ba
+000a72d1	ascii	PS5-enheten starter p
+000a72e8	ascii	 nytt om %d sekunder.
+000a72fe	ascii	PS5 se va opri 
+000a730f	ascii	ntr-o secund
+000a731f	ascii	Schalte deine PS5 w
+000a7334	ascii	hrend der Installation nicht aus.
+000a7356	ascii	Create an account.
+000a7369	ascii	Impossibile eseguire l'aggiornamento. Espelli il disco e riprova.
+000a73b9	ascii	vel efetuar a atualiza
+000a73d3	ascii	o. Ejete o disco e, em seguida, tente novamente.
+000a740c	ascii	na zaktualizowa
+000a7425	ascii	 dysk i spr
+000a7432	ascii	buj ponownie.
+000a7440	ascii	[SceUpdater] Set error code failed. sceRegMgrSetInt %#x
+000a7479	ascii	[SceUpdater] updateinfo json telemetry type failed.
+000a74ad	ascii	[SieUpdater] UpcoreHander::%s: sceUpdaterGetBlsPupInformation: %#x
+000a7512	ascii	[SceUpdaterCore] JsonHeapMgr::%s: no memory %lu
+000a7543	ascii	UpkgGroupMgr::%s Open %s failed: 0x%x
+000a756a	ascii	FileReader::%s stat failed %d
+000a75be	ascii	[SieUpdater] NandGroupWriter::%s: rand failed %#x
+000a75f1	ascii	BdWriter::%s report key failed(keyID): 0x%lx
+000a7649	ascii	[SceUpdaterCore] PdcWriter::%s: open failed: %d %#x %#x
+000a7682	ascii	[SceUpdater] WlanBtWriter::%s: unknown type %d
+000a76b2	ascii	%s: Get Transfer Settings CCB failed
+000a76de	ascii	 (vendor-unique qualifier)
+000a76f9	ascii	Direct Access
+000a771b	ascii	Init failed(0x%08x).
+000a7756	ascii	padStateProc failed! (result:%#x)
+000a7779	ascii	MainthreadTaskList::Clear failed! (list size:%lu)
+000a77ac	ascii	/dev/dce
+000a77d3	ascii	(len+1) <= alloc.max_counter()
+000a780f	ascii	libnet_sync_wait
+000a7820	ascii	unlock error
+000a782d	ascii	regex_error(error_syntax)
+000a7847	ascii	typeinfo name for 
+000a7860	ascii	malformed DW_CFA_GNU_negative_offset_extended DWARF unwind, reg too big
+000a78a9	ascii	File positioning error
+000a78c0	ascii	Illegal seek
+000a78cd	ascii	RPC struct is bad
+000a78eb	ascii	[ERROR] sceKernelClockGettime() failed : %x
+000a7936	ascii	[ERROR] BaseUpdater::verify failed! (result:%#x)
+000a7968	ascii	[ERROR] onFinishedWaitPadCtrl failed! GuiUpdaterMain:NULL
+000a79a3	ascii	ProgressLabel3
+000a79b2	ascii	Une erreur s'est produite.
+000a79cd	ascii	Bir yanl
+000a79fd	ascii	No se ha podido completar la actualizaci
+000a7a2a	ascii	Impossibile completare l'aggiornamento.
+000a7a52	ascii	Connect the controller using the USB cable and then press the PS button.
+000a7a9b	ascii	Can't complete the update. Your PS5 will restart in safe mode so you can start the system software update again.
+000a7b0c	ascii	Impossible de terminer la mise 
+000a7b2d	ascii	 jour. Votre PS5 va red
+000a7b46	ascii	marrer en mode sans 
+000a7b5c	ascii	chec pour que vous puissiez relancer la mise 
+000a7b8b	ascii	 jour du logiciel syst
+000a7be6	ascii	vel usar o armazenamento do console.
+000a7c3e	ascii	eho syst
+000a7c48	ascii	mu PS5 nelze nainstalovat soubor aktualizace.
+000a7ce4	ascii	Installazione in corso...
+000a7d1d	ascii	Konsola PS5 zostanie uruchomiona ponownie za %d s.
+000a7d50	ascii	Votre PS5 va red
+000a7d62	ascii	marrer dans 1
+000a7d9a	ascii	PS5-enheten sl
+000a7daa	ascii	s av om %d sekunder.
+000a7dbf	ascii	Para prepararte mientras esperas, accede a este sitio web en tu smartphone escaneando el c
+000a7e21	ascii	Wenn du w
+000a7e2c	ascii	hrend des Wartens bereits etwas machen m
+000a7e56	ascii	chtest, scanne diesen Code auf deinem Smartphone, um diese Website aufzurufen.
+000a7ec3	ascii	rhetsz a webhelyhez a k
+000a7edc	ascii	d okostelefonnal val
+000a7ef2	ascii	 beolvas
+000a7f09	ascii	nnyebb bejelentkez
+000a7f25	ascii	ltsd le a PlayStation
+000a7f3c	ascii	App alkalmaz
+000a7f4e	ascii	No se puede actualizar. Expulsa el disco y luego vuelve a intentarlo.
+000a7f94	ascii	Nem lehet friss
+000a7fb3	ascii	tsd el a lemezt, 
+000a7fd9	ascii	[SieUpdater] direct mem failed: %#x
+000a7ffe	ascii	MemoryProfile::%s invalid count %p
+000a8022	ascii	%s: reboot 0x%x
+000a8033	ascii	FileReader::%s no memory
+000a804d	ascii	BlsHeader::%s enc init failed: 0x%x
+000a8081	ascii	NetworkUtil::%s sceNetInit failed: 0x%x
+000a80aa	ascii	NetworkUtil::%s sceNetSend failed: 0x%x
+000a80d3	ascii	PupReader::%s:%u update size is wrong %lu %lu
+000a8102	ascii	PupReader::%s::%u wrong pkg id %u
+000a8125	ascii	%s: missing PDC pkg
+000a8142	ascii	[SceUpdaterCore] PseudoProgress::%s sceKernelSetEventFlag failed: %#x
+000a8189	ascii	[SceUpdater] NandUtil::%s: GetNandVendorType failed: %#x
+000a81de	ascii	BD_FIRM_524R.bix
+000a8213	ascii	[SieUpdater] FirstImgReader::%s:%u no memory
+000a8241	ascii	[SceUpdater] WlanBtWriter::%s: nand is null
+000a826e	ascii	write ready
+000a827a	ascii	[libCpComm] read a packet
+000a8298	ascii	EventQueue::PushFront failed! (list size:%lu)
+000a8302	ascii	FramePage failed! (no memory)
+000a8339	ascii	scePngDecCreate() failed : %x
+000a8358	ascii	page_background
+000a8368	ascii	Create (left) failed! (result:%#x)
+000a838c	ascii	SST (Thai Vietnamese)
+000a83a2	ascii	SST (Vietnamese JpPro Thai), Hangle
+000a83eb	ascii	[LIBNET] scePthreadMutexUnlock -> %x
+000a8411	ascii	W:\Build\J03754363\sys\internal\usermode\src\libkernel\pthread\src\thread\thr_sleepq.c
+000a8468	ascii	stack guard
+000a8474	ascii	typeinfo for 
+000a8482	ascii	reference temporary for 
+000a849b	ascii	unsigned char
+000a84ab	ascii	std::basic_string<char, std::char_traits<char>, std::allocator<char> >
+000a84f2	ascii	__cxa_guard_acquire failed to release mutex
+000a851e	ascii	Not a stream
+000a852b	ascii	Read-only filesystem
+000a8540	ascii	Operation already in progress
+000a855e	ascii	Socket operation on non-socket
+000a857d	ascii	Too many users
+000a858c	ascii	No message of desired type
+000a85a7	ascii	Multihop attempted
+000a85ba	ascii	[INFO] %s
+000a85c4	ascii	[ERROR] scePthreadJoin failed : %x
+000a85e8	ascii	[ERROR] Framework::GetStandbyPage failed! (standby page is NULL)
+000a862a	ascii	string too long
+000a863a	ascii	Update-Datei nicht gefunden.
+000a86de	ascii	Can't install the update file on your PS5.
+000a8722	ascii	No apagues tu PS5. No insertes ni expulses discos.
+000a8772	ascii	Se instaleaz
+000a87d3	ascii	Din PS5 genstarter automatisk, n
+000a87f5	ascii	r installationen er gennemf
+000a8816	ascii	Instalando el archivo de actualizaci
+000a8841	ascii	Bezig met installatie van updatebestand...
+000a889d	ascii	marrer dans %d
+000a88b7	ascii	Deine PS5 wird in 1
+000a88cc	ascii	Sekunde neu gestartet.
+000a8924	ascii	Sekunde ausgeschaltet.
+000a893b	ascii	Untuk memulai sembari Anda menunggu, akses situs web ini di ponsel cerdas Anda dengan memindai kode.
+000a89a0	ascii	Crea una cuenta.
+000a89b1	ascii	Kan ikke oppdatere. L
+000a89c8	ascii	s ut disken, og pr
+000a89e8	ascii	[SceUpdater] %s: set system software version failed: %#x (%#lx)
+000a8a38	ascii	[SieUpdater] UpcoreHander::%s: wrong phase %d
+000a8a67	ascii	BlsHeader::%s Recovery PUP
+000a8aa0	ascii	[SceUpdaterCore] done updating %u (%d/%d)
+000a8acb	ascii	[SieUpdater] NandGroupWriter::%s: rng failed %d
+000a8afc	ascii	BdWriter::%s wrong fw [%4s]
+000a8b19	ascii	BdWriter::%s checkStatus failed: 0x%x
+000a8b40	ascii	BdWriter::%s sendCcb failed: 0x%x
+000a8b63	ascii	open(geom.ctl)
+000a8b72	ascii	gpart(get)
+000a8b84	ascii	[DFCPMUP] 
+000a8b8f	ascii	SdcFont::Initialize failed! (result:%#x)
+000a8bb9	ascii	Framework failed! (no memory)
+000a8bd7	ascii	Memory allocate all failed!
+000a8c0b	ascii	pixel shader program is NULL
+000a8c28	ascii	no GPU memory
+000a8c36	ascii	setFlipRate failed! (result:%#x)
+000a8c71	ascii	powerBtnStateProc failed! (result:%#x)
+000a8c99	ascii	PageLoader failed! (no memory)
+000a8ce1	ascii	SST W1G/Arabic + GB18030 + Hangul
+000a8d03	ascii	SONY-CC (Sans serif mono space)
+000a8d52	ascii	thr_exit() returned
+000a8d66	ascii	kern.init_safe_mode
+000a8d7a	ascii	W:\Build\J03754363\sys\internal\usermode\src\libkernel\pthread\src\thread\static_thr_mutex.c
+000a8de1	ascii	dynamic_cast<
+000a8def	ascii	operator delete[]
+000a8e09	ascii	std::string
+000a8e15	ascii	malformed DW_CFA_val_offset_sf DWARF unwind, reg too big
+000a8e4f	ascii	Argument list too long
+000a8e66	ascii	Bad message
+000a8e9c	ascii	writing system firmware phase %d (%d)
+000a8ec2	ascii	[ERROR] GetPadControllerState failed! (result:%#x)
+000a8ef6	ascii	[ERROR] CuiUpdaterMain::update failed. status=%d
+000a8f38	ascii	Der Konsolenspeicher kann nicht verwendet werden.
+000a8f6a	ascii	Nelze pou
+000a8f87	ascii	 konzole.
+000a8f91	ascii	Actualizare software de sistem
+000a8fb0	ascii	Pembaruan Perangkat Lunak Sistem
+000a8fe0	ascii	Cuando se haya completado la instalaci
+000a9008	ascii	n, tu PS5 se reiniciar
+000a90b1	ascii	Etter at installasjonen er fullf
+000a90d3	ascii	rt, startes PS5-enheten p
+000a90ee	ascii	 nytt automatisk.
+000a9197	ascii	jraindul, 
+000a91a7	ascii	jra elind
+000a91b2	ascii	tja a friss
+000a91db	ascii	ynnistyy uudelleen 1 sekunnin kuluttua.
+000a925a	ascii	Zet de PS5 niet uit tijdens de installatie.
+000a9289	ascii	o desligue a sua PS5 durante a instala
+000a92b6	ascii	Jos haluat p
+000a92ca	ascii	 alkuun odotellessasi, k
+000a92ed	ascii	 verkkosivustossa 
+000a9301	ascii	lypuhelimellasi skannaamalla koodi.
+000a9325	ascii	[ERROR] sceKernelGetGenuineProsperoSystemSwVersion failed: %#x
+000a9365	ascii	[SieUpdater] UpcoreHander::%s: GetBlsPupInformation failed: %#x
+000a93a6	ascii	[SieUpdater] UpcoreHander::%s: invalid total %d
+000a93da	ascii	/mnt/update/update_state.txt
+000a93f7	ascii	[SieUpdateMode] %s: write failed: %d, %ld
+000a944d	ascii	[SceUpdaterCore] ApiLock bad state %d
+000a947e	ascii	UpkgGroupMgr::%s Close %d failed: 0x%x
+000a94a8	ascii	BlsBuffer::%s no memory %lu
+000a94c5	ascii	[SieUpdater] NandGroupWriter::%s: invalid %#x %u %#x %u %#x %u
+000a950b	ascii	UncompressService::%s no memory %lu
+000a953f	ascii	BD_FIRM_517R.bix
+000a9550	ascii	[SceUpdaterCore] CpHandler::%s: sceCpUpdateInitialize failed %#x
+000a9592	ascii	[SceUpdaterCore] CpHandler::%s: %d
+000a95b6	ascii	[SieUpdater] SFlashUtil::%s: cmp failed: %d
+000a95e3	ascii	Simplified Direct Access
+000a95fc	ascii	errmsg='%s'
+000a9609	ascii	Open failed(0x%08x).
+000a961f	ascii	Exit event to read thread...
+000a964a	ascii	Font work buffer malloc failed!
+000a966a	ascii	EventQueue::PopFront failed! (list size:%lu)
+000a9698	ascii	Invalid argument!
+000a96aa	ascii	sceVideoOutSetFlipRate failed! (result:%#x)
+000a96eb	ascii	sce::Gnm::setVsShader() error: Invalid Modifier Mask -- The modifier mask is calculated by sce::Gnm::generateVsFetchShaderBuildState().
+000a977e	ascii	SONY-CC (Casual)
+000a978f	ascii	SST Vietnamese + JpGothicPr5N
+000a97ad	ascii	SST W1G/Arabic + JpGothic1 + Hangul
+000a97d1	ascii	[libSceJson] unknown notification[%#x]
+000a9806	ascii	[LIBNET] scePthreadMutexDestroy -> %x
+000a982d	ascii	Can't set session ID
+000a9842	ascii	unsigned short
+000a9856	ascii	static_cast<
+000a9863	ascii	'lambda'(
+000a9871	ascii	malformed DW_CFA_register DWARF unwind, reg2 too big
+000a98ab	ascii	FDE has zero length
+000a98bf	ascii	FDE is really a CIE
+000a98d3	ascii	Inappropriate ioctl for device
+000a98f2	ascii	Too many levels of symbolic links
+000a9914	ascii	Host is down
+000a9921	ascii	Identifier removed
+000a9962	ascii	[ERROR] Framework is NULL
+000a9990	ascii	Kan het updatebestand niet vinden.
+000a9a07	ascii	Tilslut controlleren ved hj
+000a9a24	ascii	lp af USB-kablet, og tryk derefter p
+000a9a4a	ascii	 PS-knappen.
+000a9a57	ascii	Nu se poate utiliza memoria consolei.
+000a9ae9	ascii	ncelleme dosyas
+000a9afa	ascii	 PS5 sisteminize kurulam
+000a9b19	ascii	Nu se poate instala fi
+000a9b31	ascii	ierul de actualizare pe PS5.
+000a9b80	ascii	Uppdateringsfilen 
+000a9b94	ascii	r skadad.
+000a9b9e	ascii	A instalar o ficheiro de atualiza
+000a9bc8	ascii	Installerer oppdateringsfilen
+000a9beb	ascii	Kan ikke fullf
+000a9bfb	ascii	re oppdateringen. PS5 starter p
+000a9c1c	ascii	 nytt, og oppdateringen startes.
+000a9c3d	ascii	Tu PS5 se apagar
+000a9c4f	ascii	 en 1 segundo.
+000a9c89	ascii	 sammuta PS5-j
+000a9ca5	ascii	 asennuksen aikana.
+000a9d0b	ascii	Hvis du vil i gang, mens du venter, kan du g
+000a9d39	ascii	 til dette websted p
+000a9d4f	ascii	 din smartphone ved at scanne koden.
+000a9d79	ascii	rz konto
+000a9dba	ascii	Hol dir die PlayStation
+000a9dd3	ascii	App, um die Anmeldung zu vereinfachen.
+000a9e2b	ascii	[ERROR] sceKernelIccSetPriorityBuzzerEx(SCE_KERNEL_BUZZER_PATTERN_SHORT3) error : %x
+000a9e81	ascii	/update/updateinfo.json
+000a9e99	ascii	phase1Start
+000a9ea5	ascii	phase1End
+000a9eaf	ascii	phase2Start
+000a9ec3	ascii	[SieUpdater] UpcoreHander::%s: Not NoKeyX PUP File.
+000a9f3b	ascii	[SceUpdaterCore] JsonHeapMgr::%s: sceLibcPafMspaceMallocStatsFast failed: %#x
+000a9f8a	ascii	UpkgGroupMgr::%s Verify %s failed: 0x%x
+000aa030	ascii	%s: sceKernelGetSubsysSubid failed: %#x
+000aa059	ascii	PartitionHandler::%s::%u write failed: 0x%x
+000aa086	ascii	ProgressManager::%s unknown type %d
+000aa0b6	ascii	BlsBuffer::%s short buffer %lu %lu
+000aa0e8	ascii	Uncompress::%s::%u there are no data to uncompress
+000aa11c	ascii	Uncompress::%s: inflateInit failed: %d
+000aa144	ascii	BdWriter::%s no memory
+000aa166	ascii	BD_FIRM_512R.bix
+000aa177	ascii	BD_FIRM_514R.bix
+000aa188	ascii	BD_FIRM_521R.bix
+000aa199	ascii	BD_FIRM_527R.bix
+000aa1b6	ascii	AlignedBuffer::%s bad call
+000aa1d2	ascii	[SceUpdaterCore] CpHandler::%s: sceCpUpdateFinalize failed %#x
+000aa225	ascii	[SceUpdaterCore] PdcWriter::%s: ioctl failed: %d %#x %#x
+000aa25f	ascii	%s: couldn't open passthrough device %s
+000aa28e	ascii	get version 
+000aa29b	ascii	[CPCOMM] read error: %d
+000aa2bc	ascii	[CPCOMM] invalid deci5s header, ignore
+000aa2e3	ascii	SdcFont::Initialize failed! (already initialized)
+000aa315	ascii	Graphics::Initialize failed! (result:%#x)
+000aa340	ascii	LOCK ERROR
+000aa358	ascii	sceVideoOutRegisterBuffers2 failed! (result:%#x)
+000aa39e	ascii	Start Page load (name:%s)
+000aa3b9	ascii	button_text
+000aa3d3	ascii	[VideoOut] Call ScalerCalculateFilterParameter(). attribute_id:%d, setup_handle:%lx
+000aa430	ascii	Medium Italic
+000aa457	ascii	SST W1G/Arabic/JpPro + Hangul
+000aa47b	ascii	W:\Build\J03754363\sys\internal\usermode\src\libjson2\paf_json\src\string.cpp
+000aa4d7	ascii	regex_error(error_collate): The expression contained an invalid collating element name.
+000aa538	ascii	Input/output error
+000aa54b	ascii	Permission denied
+000aa55d	ascii	Operation now in progress
+000aa57f	ascii	invalid string position
+000aa597	ascii	[ERROR] updaterCheckThread failed! GuiUpdaterMain:NULL
+000aa5cf	ascii	[ERROR] BaseUpdater::setup failed! (result:%#x)
+000aa600	ascii	[ERROR] update failed! (result:%#x)
+000aa625	ascii	ProgressLabel1
+000aa634	ascii	Ceva nu a mers cum trebuie.
+000aa650	ascii	No se ha podido encontrar el archivo de actualizaci
+000aa694	ascii	 ei voida suorittaa. PS5-j
+000aa6be	ascii	ynnistyy uudelleen vikasietotilassa, ja voit aloittaa k
+000aa70e	ascii	ivityksen uudelleen.
+000aa723	ascii	No se puede usar el almacenamiento de la consola.
+000aa755	ascii	Oppdatering av systemprogramvare
+000aa776	ascii	Aktualizace syst
+000aa78d	ascii	ho softwaru
+000aa799	ascii	Die Update-Datei kann nicht auf deiner PS5 installiert werden.
+000aa7db	ascii	ivitystiedosto on vioittunut.
+000aa7fc	ascii	o desligue o seu PS5. N
+000aa815	ascii	o insira nem ejete nenhum disco.
+000aa836	ascii	Menginstal file pembaruan...
+000aa853	ascii	La PS5 verr
+000aa860	ascii	 riavviata tra %d secondi.
+000aa8c3	ascii	sodpercen bel
+000aa8d2	ascii	l kikapcsol.
+000aa8df	ascii	Nu opri PS5 
+000aa8ed	ascii	n timpul instal
+000aa909	ascii	 komme i gang mens du venter kan du g
+000aa930	ascii	 til denne nettsiden p
+000aa948	ascii	 smarttelefonen din ved 
+000aa962	ascii	 skanne koden.
+000aaa5f	ascii	te si aplikaci PlayStation
+000aaa7b	ascii	App pro snaz
+000aab8a	ascii	[SceUpdater] updateinfo file open failed. %#x
+000aabb9	ascii	[SceUpdater] updateinfo json serialize failed. %#x
+000aabed	ascii	[SieUpdater] UpcoreHander::%s: finalize failed: %#x
+000aac35	ascii	[SieUpdater] UpcoreHander::%s: num %d
+000aac76	ascii	%s: GetGenuineProsperoSystemSwVersion failed: %#x
+000aaca9	ascii	%s: GetProsperoSystemSwVersion failed: %#x
+000aacd5	ascii	/dev/ssd0.system_b
+000aace8	ascii	[SceUpdaterCore] JsonHeapMgr::%s: sceLibcPafMspaceCreate failed
+000aad40	ascii	%s: wrong group id %d
+000aad7d	ascii	BD_FIRM_505R.bix
+000aad93	ascii	BdWriter::%s getccb failed
+000aadb7	ascii	[SceUpdaterCore] CpWriter::%s: transferCpBin failed %#x
+000aadf0	ascii	[SieUpdater] FirstImgReader::%s: sceKernelReleaseFlexibleMemory failed: %#x
+000aae3d	ascii	 (offline)
+000aae50	ascii	Automation/Drive Interface
+000aae6b	ascii	too many length or distance symbols
+000aae94	ascii	%s[%s]: version=%d, serial=%d, lerror=%d, narg=%d
+000aaec7	ascii	open error /dev/driveauth 
+000aaee2	ascii	SceDeci5CpCommMtx
+000aaef4	ascii	[CPCOMM] kevent write error: %d
+000aaf15	ascii	/dev/deci/deci5s/big/big_deci
+000aaf33	ascii	[CPCOMM] kevent read error: %d
+000aaf5f	ascii	PadListener::Initialize error (result:%#x)
+000aaf8b	ascii	already mutex name:%s
+000aafa2	ascii	DrawObjectList failed! (no memory)
+000aafd6	ascii	texture init failed. (%#x) width=%u,height=%u
+000ab013	ascii	scePadMiniTerminate failed! (result:%#x)
+000ab03d	ascii	MainthreadTaskList::Add failed! (list size:%lu)
+000ab06e	ascii	Text::GetArgString invalid arg! (index:%d)
+000ab0a4	ascii	label_text
+000ab0af	ascii	BackgroundImageObject failed! (no memory)
+000ab0d9	ascii	Create (center) failed! (result:%#x)
+000ab12b	ascii	ProgressFrame::Create failed! (result:%#x)
+000ab157	ascii	SIE Kaku Gothic JpPr5N
+000ab16e	ascii	SST (W1G JpPro GB18030 Hangul)
+000ab18d	ascii	thread exits with resources held!
+000ab1af	ascii	%s: failed to open default direct memory device: %s
+000ab1e4	ascii	regex_error(error_backref): The expression contained an invalid back reference.
+000ab234	ascii	regex_error(error_parse)
+000ab24f	ascii	signed char
+000ab261	ascii	sizeof...(
+000ab26c	ascii	std::ostream
+000ab279	ascii	basic_ostream
+000ab287	ascii	std::iostream
+000ab298	ascii	Resource deadlock avoided
+000ab2b2	ascii	Software caused connection abort
+000ab2d3	ascii	Bad procedure for program
+000ab33d	ascii	[ERROR] BaseUpdater::setCallback failed! (result:%#x)
+000ab374	ascii	Det uppstod ett fel.
+000ab3b7	ascii	vel localizar o ficheiro de atualiza
+000ab3e2	ascii	Kan de update niet voltooien.
+000ab400	ascii	Nem haszn
+000ab411	ascii	 a konzolalap
+000ab442	ascii	Sistem Yaz
+000ab50e	ascii	Po dokon
+000ab51c	ascii	 instalace bude v
+000ab538	ascii	m PS5 automaticky restartov
+000ab59e	ascii	m PS5 bude restartov
+000ab5b4	ascii	n za %d sekund(y).
+000ab5d4	ascii	 reiniciado em 1 segundo.
+000ab5ee	ascii	PS5 Anda akan dimulai ulang dalam 1 detik.
+000ab62a	ascii	teindre dans 1
+000ab643	ascii	Je PS5 wordt over 1 seconde uitgezet.
+000ab669	ascii	Hesap olu
+000ab6b2	ascii	Nelze aktualizovat. Vysu
+000ab6cc	ascii	te disk a pot
+000ab6db	ascii	 to zkuste znovu.
+000ab6ed	ascii	[SieUpdater] UpcoreHander::%s: SetPupFilePath failed: %#x
+000ab732	ascii	/system_tmp/Decid_Updater_Ipc1
+000ab75f	ascii	FileReader::%s lseek failed: %d
+000ab780	ascii	FileReader::%s:%u no memory
+000ab79d	ascii	NetworkUtil::%s sceNetConfigUpInterface failed: 0x%x
+000ab7d3	ascii	NetworkUtil::%s sceNetConnect failed: 0x%x
+000ab7ff	ascii	PupReader::%s compressed last block %u
+000ab827	ascii	%s: SetIdStorage failed: %#x
+000ab845	ascii	%s: unsupported pkg 0x%x
+000ab85f	ascii	%s: sceKernelGetSubsysId failed: %#x
+000ab8b3	ascii	BlsBuffer::%s wrong offset and size %u %u %lu
+000ab90a	ascii	Uncompress::%s: inflateEnd failed: %d
+000ab931	ascii	BD_FIRM_501R.bix
+000ab947	ascii	BD_FIRM_509R.bix
+000ab958	ascii	BdWriter::%s ERROR Invalid firmeware
+000ab998	ascii	AlignedBuffer::%s too large %lu %lu
+000ab9bd	ascii	/dev/usbc
+000ab9c7	ascii	[SieUpdater] SFlashUtil::%s: open failed: %d
+000ab9f5	ascii	invalid code -- missing end-of-block
+000aba1a	ascii	incorrect length check
+000aba47	ascii	gpart(commit)
+000aba55	ascii	Max packet size is exceeded!.(size: %d)
+000aba7e	ascii	SceDeci5CpCommRecv%d
+000aba9b	ascii	[AppFramework2][ERROR %s:%d]
+000abacb	ascii	%s():mutexLockStatus[%s]
+000abaf3	ascii	Handler::AddCallBack failed! (callback is NULL)
+000abb23	ascii	Destroy (left) failed! (result:%#x)
+000abb48	ascii	DHEI-SONY(GB18030)
+000abb5b	ascii	SST W1G + JpGothic1
+000abb6f	ascii	SST (Vietnamese Thai), JpGothic1
+000abb93	ascii	SceNetAddrconfig6Sync
+000abbb3	ascii	reinterpret_cast<
+000abbc5	ascii	std::basic_ostream<char, std::char_traits<char> >
+000abbf7	ascii	malformed DW_CFA_register DWARF unwind, reg too big
+000abc2c	ascii	malformed DW_CFA_def_cfa_sf DWARF unwind, reg too big
+000abc67	ascii	Network dropped connection on reset
+000abc8b	ascii	Stale NFS file handle
+000abca1	ascii	Not permitted in capability mode
+000abcc2	ascii	[%s] Please use SCE_LIBC_INIT_MALLOC_MANAGED_SIZE() before malloc_stats().
+000abd0e	ascii	segment out of range.
+000abd24	ascii	[ERROR] scePthreadDetach failed! (result:%#x)
+000abd5b	ascii	 un problema.
+000abda4	ascii	Anslut handkontrollen med USB-kabeln och tryck p
+000abf0b	ascii	Aktualizaci nelze dokon
+000abf4a	ascii	n do bezpe
+000abf60	ascii	imu, tak
+000abf71	ascii	ete znovu spustit aktualizaci syst
+000abf9a	ascii	ho softwaru.
+000abfe4	ascii	Harap tunggu...
+000ac009	ascii	 aktualizacji. PS5 uruchomi si
+000ac029	ascii	 ponownie i rozpocznie si
+000ac044	ascii	 aktualizacja.
+000ac053	ascii	Nu se poate finaliza actualizarea. PS5 va reporni 
+000ac087	ascii	i actualizarea va 
+000ac09b	ascii	ncepe din nou.
+000ac0aa	ascii	Deine PS5 wird in %d
+000ac0c0	ascii	Sekunden neu gestartet.
+000ac0e5	ascii	 riavviata tra 1 secondo.
+000ac154	ascii	PS5 va reporni 
+000ac175	ascii	Kan niet updaten. Werp de disc uit en probeer het dan opnieuw.
+000ac1b9	ascii	[SceUpdaterCore] JsonHeapMgr::%s: Initializer terminate failed: %#x
+000ac1fe	ascii	UpkgGroupMgr::%s no PUP entries
+000ac24c	ascii	ProgressManager::%s mutex init failed: 0x%x
+000ac279	ascii	[SceUpdaterCore] PseudoProgress::%s sceKernelDeleteEventFlag failed: %#x
+000ac2c3	ascii	[SieUpdater] NandGroupWriter::%s: exceed size %lu, %hu
+000ac2fb	ascii	[SieUpdater] NandGroupWriter::%s: version = %d
+000ac32b	ascii	[SieUpdater] NandGroupWriter::%s: sec ldr start = %#x
+000ac370	ascii	BdWriter::%s GetIdps failed %#x
+000ac3b5	ascii	[SieUpdater] FirstImgReader::%s: open %s failed %d
+000ac3f1	ascii	/update/mnt/system
+000ac42f	ascii	version ioctl ret %d
+000ac444	ascii	Minimum packet size should be header!.(size: %d)
+000ac476	ascii	SceDeci5CpCommState
+000ac48a	ascii	PageManager failed! (no memory)
+000ac4bf	ascii	DrawObject::Update failed! (name:%s result:%#x)
+000ac4f0	ascii	sce::GpuAddress::computeSurfaceTileMode failed! (result:%#x)
+000ac52e	ascii	scePadMiniReadState failed! (result:%#x)
+000ac558	ascii	BusyIndicatorObject3::Create failed! (result:%#x)
+000ac58b	ascii	TextLayout::setTextStyle failed! (result:%#x)
+000ac5c2	ascii	IconObject::Destroy failed! (result:%#x)
+000ac5ec	ascii	Progressbar::SetProgress failed! (result:%#x)
+000ac61b	ascii	GnmDriver Error: dcbSizesInBytes must not be NULL.
+000ac64e	ascii	SIE-EXT (HANGUL&WON)
+000ac663	ascii	SST W1G + JpGothic1 + Hangul
+000ac68d	ascii	rotate_left
+000ac699	ascii	!x->left->nil
+000ac6a7	ascii	[LIBNET] scePthreadCondDestroy -> %x
+000ac6e6	ascii	locklevel <= 0
+000ac6f5	ascii	regex_error(error_stack): There was insufficient memory to determine whether the regular expression could match the specified character sequence.
+000ac792	ascii	::string literal
+000ac7a7	ascii	Address family not supported by protocol family
+000ac7d7	ascii	Too many references: can't splice
+000ac7f9	ascii	[ERROR] BaseUpdater::finalize failed : %x
+000ac853	ascii	 bulunam
+000ac8c2	ascii	Conecta el control mediante el cable USB y luego pulsa el bot
+000ac907	ascii	Impossible d'utiliser le stockage sur console.
+000ac93d	ascii	r inte att anv
+000ac94d	ascii	nda konsollagringen.
+000ac970	ascii	vel instalar o ficheiro de atualiza
+000ac9ac	ascii	r inte att installera uppdateringsfilen p
+000ac9d7	ascii	 PS5-systemet.
+000ac9e6	ascii	Die Update-Datei ist besch
+000acb11	ascii	 instalace souboru aktualizace...
+000acb3a	ascii	r inte att slutf
+000acb4c	ascii	ra uppdateringen. PS5-systemet startas om och uppdateringen p
+000acb8e	ascii	rjas igen.
+000acbc2	ascii	o. Seu PS5 ser
+000acbd2	ascii	 reiniciado e iniciar
+000acbe9	ascii	 a atualiza
+000acbf8	ascii	o novamente.
+000acc05	ascii	Tu PS5 se reiniciar
+000acc1a	ascii	 en %d segundos.
+000acc61	ascii	 ce site Web sur votre smartphone en scannant le code.
+000acc9c	ascii	ez un compte.
+000accaa	ascii	[SceUpdater] %s: set auto version failed: %#x (%#hhx %#hhx)
+000acce7	ascii	update error json serialize failed. %#x
+000acd10	ascii	%s: wrong flag %d
+000acd23	ascii	%s: sceFsIsActiveBankSystemEx failed: %#x
+000acd4e	ascii	FileReader::%s too big offset %lu
+000acd71	ascii	EncryptService %s:%u open failed: 0x%x
+000acd99	ascii	PupReader::%s:%u no memory %lu
+000acdb9	ascii	PupReader::%s::%u wrong size %lu %d
+000acdde	ascii	ProgressManager::%s create event flag failed: 0x%x
+000ace21	ascii	BdWriter::%s sceSblDriveAuthGetVersionInfo failed: %#x
+000ace61	ascii	[SceUpdaterCore] CpWriter::%s GetEntery failed: %#x
+000ace96	ascii	[SceUpdaterCore] CpHandler::%s: CP not supported
+000acec8	ascii	[SieUpdater] SFlashUtil::%s: read failed %lx %lu: %d
+000acefe	ascii	[SieUpdater] SFlashUtil::::writeStandbyMbr
+000acf29	ascii	Sony Computer Entertainment Inc.
+000acf4a	ascii	[SieUpdater] FirstImgReader::%s: already opened
+000acf7b	ascii	[SieUpdater] FirstImgReader::%s: not initialize
+000acfd3	ascii	nonce error %d, sence_code, %08x
+000acff5	ascii	open error
+000ad000	ascii	Invalid packet size (0x%04x, %u).
+000ad032	ascii	invalid argument!
+000ad044	ascii	PageManager::Update failed! (result:%#x)
+000ad074	ascii	list<T> too long
+000ad085	ascii	MemoryManager::ReleaseDirectMemory failed! release system shared memory (result:%#x)
+000ad0db	ascii	Shader::Initialize failed! (list size:%lu)
+000ad107	ascii	Shader::SetSprite Invalid argument!
+000ad12b	ascii	/dev/notification2
+000ad13e	ascii	invalid call in bad status
+000ad159	ascii	Page load finished (name:%s)
+000ad177	ascii	TextObject failed! (no memory)
+000ad196	ascii	ProgressbarObject failed! (no memory)
+000ad1bc	ascii	GnmDriver Error: ccbSizesInBytes[%d] (%d) is limited to (2*20)-1 DWORDS
+000ad204	ascii	SST (W1G JpPro)
+000ad214	ascii	SST Typewriter (W1G JpPro)
+000ad244	ascii	/dev/dipsw
+000ad24f	ascii	%s: failed to choose direct memory pool: %s
+000ad27c	ascii	Can't allocate initial thread
+000ad29a	ascii	mutex is on list
+000ad2ab	ascii	mutex is not on list
+000ad2c0	ascii	regex_error(error_brack): The expression contained mismatched [ and ].
+000ad307	ascii	regex_error(error_range): The expression contained an invalid character range, such as [b-a] in most encodings.
+000ad37f	ascii	const_cast<
+000ad38b	ascii	(anonymous namespace)
+000ad3a1	ascii	 complex
+000ad3aa	ascii	CIE version is not 1 or 3
+000ad3c7	ascii	sprintf_s: bad argument
+000ad3df	ascii	Operation not permitted
+000ad3f7	ascii	Cross-device link
+000ad409	ascii	RPC version wrong
+000ad41b	ascii	Inappropriate file type or format
+000ad43d	ascii	Authentication error
+000ad452	ascii	Programming error
+000ad46f	ascii	Fichier de mise 
+000ad481	ascii	 jour introuvable.
+000ad494	ascii	Conecte o controle usando o cabo USB e pressione o bot
+000ad4d2	ascii	Csatlakoztasd a vez
+000ad4f7	ascii	bellel, majd nyomd meg a PS gombot.
+000ad619	ascii	Aktualizacja oprogramowania systemu
+000ad672	ascii	ierul de actualizare este corupt.
+000ad69d	ascii	 av PS5-enheten. Ikke sett inn eller ta ut disker.
+000ad6d0	ascii	Ne kapcsold ki a PS5 konzolt. Ne helyezz be vagy vegy
+000ad707	ascii	l ki lemezeket.
+000ad717	ascii	Your PS5 will restart in %d seconds.
+000ad7c1	ascii	Din PS5 vil genstarte om 1 sekund.
+000ad820	ascii	s av om 1 sekund.
+000ad836	ascii	teignez pas votre PS5 pendant l'installation.
+000ad8c6	ascii	Per iniziare mentre attendi, accedi a questo sito web sul tuo smartphone eseguendo la scansione del codice.
+000ad936	ascii	li chcesz rozpocz
+000ad94b	ascii	 proces podczas oczekiwania, uzyskaj dost
+000ad976	ascii	p do tej witryny na smartfonie, skanuj
+000ad9a5	ascii	Last ned PlayStation
+000ad9bb	ascii	App for enklere p
+000ada29	ascii	[SceUpdater] updateinfo json start time type failed.
+000ada65	ascii	[SieUpdater] DeciClient::%s: invalid percent %d
+000adaab	ascii	[SceUpdaterCore] %s: invalid arg %#x
+000adad1	ascii	/dev/wlanbt
+000adadd	ascii	[SceUpdaterCore] %s busy
+000adaf7	ascii	FileReader::%s read error %d
+000adb15	ascii	%s: Flush %d failed: %#x
+000adb5e	ascii	BdWriter::%s requestSense failed 0x%x, 0x%lx
+000adb8c	ascii	BdWriter::%s size is wrong %lu
+000adbb1	ascii	BdWriter::%s ignore error and get version by normal way
+000adbea	ascii	BdWriter::%s report key failed: 0x%lx
+000adc2b	ascii	%s: DDD is not power on %hd
+000adc48	ascii	BdWriter::%s version size wrong %lu ([%s][%s][%s]
+000adc85	ascii	[SceUpdaterCore] CpHandler::%s: sceCpUpdateRequestDeepReset failed %#x
+000adccd	ascii	[SceUpdater] EfcWriter::%s: unknown type %d
+000adcfa	ascii	[SceUpdater] WlanBtWriter::%s: fw is not found
+000add2a	ascii	%s: passthrough device does not exist!
+000add51	ascii	SPC-%d SCSI
+000add5d	ascii	invalid distance too far back
+000add82	ascii	code=%08x
+000add8d	ascii	Framework main loop start!
+000adda8	ascii	sdcImageFontSetup get size failed! (size:%d)
+000addd6	ascii	GraphicsManager failed! (no memory)
+000addfa	ascii	MemoryManager::ReleaseDirectMemory failed! release video shared memory (result:%#x)
+000ade4f	ascii	scePadMiniGetUsbDriverReady failed:time out!
+000ade7c	ascii	PageLoader Initialize failed! (result:%#x)
+000adea8	ascii	RequestPageQueue failed! (no memory)
+000adecd	ascii	TextObject::SetTextInfo TextInfo is NULL
+000adef6	ascii	DrawObject::Load failed! object name:%s (result:%#x)
+000adf44	ascii	GnmDriver Error: ccbGpuAddrs must not be NULL if ccbSizesInBytes is non-NULL.
+000adf92	ascii	SCE-EXT (HANGUL&WON)
+000adfa7	ascii	SONY-CC (Small capital)
+000adfee	ascii	machdep.auto_update_version
+000ae00a	ascii	Cannot get kern.usrstack from sysctl
+000ae02f	ascii	vtable for 
+000ae03b	ascii	VTT for 
+000ae050	ascii	alignof (
+000ae05a	ascii	noexcept (
+000ae06d	ascii	sprintf_s: buffer overflow
+000ae08a	ascii	Socket is not connected
+000ae0a2	ascii	Too many levels of remote in path
+000ae0c4	ascii	%s-- Address for free (or delete) --
+000ae0ea	ascii	[INFO] verifying data phase done.
+000ae125	ascii	Er is iets fout gegaan.
+000ae13d	ascii	Kan ikke finde opdateringsfilen.
+000ae15e	ascii	Das Update kann nicht abgeschlossen werden.
+000ae18a	ascii	Sluit de controller aan met de USB-kabel en druk vervolgens op de PS-toets.
+000ae2d8	ascii	No se puede instalar el archivo de actualizaci
+000ae315	ascii	Een ogenblik geduld...
+000ae344	ascii	 instalace...
+000ae35e	ascii	s befejez
+000ae376	ascii	en a PS5 automatikusan 
+000ae46e	ascii	n za 1 sekundu.
+000ae4ae	ascii	 desligado em %d segundos.
+000ae4f3	ascii	Don't turn off your PS5 during installation.
+000ae542	ascii	Ne kapcsold ki a PS5 eszk
+000ae55d	ascii	zt telep
+000ae645	ascii	Opprett en konto.
+000ae657	ascii	Buat akun.
+000ae662	ascii	Download PlayStation
+000ae678	ascii	App om je makkelijker aan te melden.
+000ae69d	ascii	Daha kolay giri
+000ae6ae	ascii	 yapmak i
+000ae6b9	ascii	in PlayStation
+000ae6cf	ascii	i edinin.
+000ae6d9	ascii	[ERROR] sceRegMgrSetInt(SCE_REGMGR_ENT_KEY_SYSTEM_UDPATE_reboot_flag, %x) failed : %x
+000ae730	ascii	[SieUpdater] UpcoreHander::%s: unknown phase %#x
+000ae780	ascii	[SceUpdaterCore] nmount %s to %s
+000ae7a2	ascii	[SceUpdaterCore] ApiLock unlock failed: %#x
+000ae7e2	ascii	[SceUpdaterCore] FileReader::%s short file %lu %lu %lu %lu
+000ae81e	ascii	ProgressManager::%s mutex destroy failed: 0x%x
+000ae84e	ascii	ProgressManager::%s create thread failed: 0x%x
+000ae88a	ascii	[SceUpdaterCore] PseudoProgress::%s: sceKernelWaitEventFlag failed: %#x
+000ae8ea	ascii	BdWriter::%s startStopUnit failed: 0x%x, 0x%lx
+000ae933	ascii	BdWriter::%s %d
+000ae944	ascii	[SceUpdaterCore] CpWriter::%s: Received error ntf %#x
+000ae97b	ascii	[SceUpdaterCore] CpHandler::%s: not required
+000ae9b2	ascii	/dev/sflash0s0
+000ae9c1	ascii	[SieUpdater] SFlashUtil::%s: init bls failed: %#x
+000ae9f4	ascii	%s: device name cannot begin with a number
+000aea27	ascii	stat(/dev/ssd0)
+000aea37	ascii	gpart(unset)
+000aea44	ascii	Unknown deci5 protocol number, ignore
+000aea87	ascii	scePthreadJoin failed! (result:%#x)
+000aeaac	ascii	sceKernelCreateEventFlag failed:%#x
+000aead1	ascii	invalid call in bad status:m_status=%d
+000aeaf9	ascii	TextLayout::setTextStyleForIdText failed! (result:%#x)
+000aeb31	ascii	GraphicsManager::CreateObject failed! (name:%s result:%#x)
+000aeb6d	ascii	name is empty!
+000aeb7c	ascii	Bold Italic
+000aeb88	ascii	SST(Vietnamese/Thai) GB18030
+000aebae	ascii	_Unwind_ForcedUnwind returned
+000aebcc	ascii	W:\Build\J03754363\sys\internal\usermode\src\libkernel\pthread\src\thread\thr_spinlock.c
+000aec69	ascii	malformed DW_CFA_restore_extended DWARF unwind, reg too big
+000aeca6	ascii	printf_s: %n disallowed
+000aecbe	ascii	%s-- Mspace Name --
+000aed08	ascii	Nu se poate efectua actualizarea.
+000aedc0	ascii	Konsol depolama alan
+000aee42	ascii	No se ha podido instalar el archivo de actualizaci
+000aeee2	ascii	Opdateringsfilen er beskadiget.
+000aef02	ascii	Oppdateringsfilen er 
+000aef2f	ascii	teignez pas votre PS5. N'ins
+000aef4d	ascii	rez pas/n'
+000aef70	ascii	Sluk ikke for din PS5. Is
+000aef8b	ascii	t eller udtag ikke discs.
+000af044	ascii	Din PS5 bliver slukket om 1 sekund.
+000af078	ascii	Opret en konto.
+000af090	ascii	tre egy fi
+000af0a6	ascii	n PlayStation
+000af0b5	ascii	App para iniciar sesi
+000af0e7	ascii	 jour impossible. 
+000af0fb	ascii	jectez le disque, puis r
+000af11e	ascii	/mnt/update/PS5UPDATE.PUP
+000af141	ascii	[SieUpdater] UpcoreHander::%s: total %d
+000af16a	ascii	[SieUpdater] DeciClient::%s: already finished
+000af1b1	ascii	[SieUpdater] flex mem failed: %#x
+000af1f4	ascii	[SceUpdaterCore] %s: invalid %lu %lu
+000af220	ascii	BlsHeader::%s too small %lu
+000af23d	ascii	[SceUpdaterCore][PPRBUG-67017] dump verify data
+000af290	ascii	NetworkUtil::%s sceNetInetPton failed: 0x%x
+000af2fd	ascii	[SceUpdaterCore] FloydWriter::%s: enc is null
+000af335	ascii	[SieUpdater] NandGroupWriter::%s: no memory %u
+000af365	ascii	[SieUpdater] NandGroupWriter::%s: sceSfmt216091InitGenRand failed %#x
+000af3ac	ascii	[SieUpdater] NandGroupWriter::%s: magic = (%s)
+000af3e4	ascii	[SieUpdater] NandGroupWriter::%s: total sector  = %#x
+000af429	ascii	BdWriter::%s no memory %u
+000af44e	ascii	BD_FIRM_520R.bix
+000af45f	ascii	[SceUpdaterCore] CpHandler::%s
+000af494	ascii	[SieUpdater] SFlashUtil::::updaterSwitchBankEmc
+000af4d4	ascii	floyd_key
+000af4de	ascii	[SieUpdater] FirstImgReader::%s: failed %d
+000af50a	ascii	[SieUpdater] FirstImgReader::%s: sceKernelMapFlexibleMemory failed: %#x %#lx
+000af579	ascii	Storage Array
+000af5a2	ascii	error %d, sence_code, %08x
+000af5be	ascii	getversion size error %d
+000af5d8	ascii	Invalid payload size(%u).
+000af5f3	ascii	Over recv limit.
+000af605	ascii	SceDeci5CpCommRead
+000af618	ascii	[Read Thread] Exit event received
+000af647	ascii	SettingsManager::Initialize error (result:%#x)
+000af677	ascii	not initialize!
+000af687	ascii	PageManager::Terminate failed! (result:%#x)
+000af6b4	ascii	scePthreadMutexDestroy failed! (result:%#x)
+000af701	ascii	GraphicsManager::DestroyObject failed! (name:%s result:%#x)
+000af73e	ascii	GnmDriver Error: Submitting a null DCB: %i/%i
+000af76d	ascii	SST(Vietnamese/Thai/Arabic) JpGothic1 Hangul
+000af79f	ascii	grow_buffer
+000af7b9	ascii	regex_error(error_badbrace): The expression contained an invalid range in a { expression }.
+000af815	ascii	guard variable for 
+000af83b	ascii	Can't assign requested address
+000af867	ascii	DisplayErrorScreen: status fail. m_status=%d
+000af8a7	ascii	o nie tak.
+000af8ce	ascii	Connectez la manette 
+000af8ea	ascii	aide du c
+000af8f5	ascii	ble USB, puis appuyez sur la touche PS.
+000af91d	ascii	Can't complete the update. The PS5 will restart in safe mode so you can start the system software update again.
+000af99b	ascii	vel utilizar o armazenamento da consola.
+000af9c4	ascii	Tidak dapat menggunakan penyimpanan konsol.
+000af9f0	ascii	Plik aktualizacji jest uszkodzony.
+000afa13	ascii	Soubor aktualizace je po
+000afa36	ascii	Instalando o arquivo de atualiza
+000afa5f	ascii	Can't complete the update. Your PS5 will restart and start the update again.
+000afaac	ascii	Das Update kann nicht durchgef
+000afacc	ascii	hrt werden. Deine PS5 wird neu gestartet und startet das Update erneut.
+000afb52	ascii	 y volver
+000afb5d	ascii	 a comenzar la actualizaci
+000afbb9	ascii	 nytt om 1 sekund.
+000afbcc	ascii	Your PS5 will be turned off in %d seconds.
+000afc11	ascii	Chcete-li b
+000afc3d	ascii	te na tuto webovou str
+000afc69	ascii	m telefonu naskenov
+000afcf0	ascii	Skaffa PlayStation
+000afd0b	ascii	r enklare inloggning.
+000afd27	ascii	/update/PROSPEROUPDATE.PUP
+000afd42	ascii	update error json file open failed. %#x
+000afd6b	ascii	[ERROR] create gui updater failed
+000afdd8	ascii	%s: sceSysCoreSetRebootFlag failed: 0x%x
+000afe02	ascii	/dev/ssd0
+000afe0c	ascii	[SceUpdaterCore] %s: wrong type %d
+000afe44	ascii	PupReader::%s:%u update %u
+000afe60	ascii	PupReader::%s:%u wrong rsize %lu %lu
+000afe91	ascii	ProgressManager::%s set event failed: 0x%x
+000afecb	ascii	BlockDeviceWriter::%s open failed %s: %d
+000afef5	ascii	Uncompress::%s::%u inflate failed: %d
+000aff2d	ascii	BdWriter::%s cannot update (require system software update)
+000aff7d	ascii	%s: not support DDD %#hx
+000affa0	ascii	[SieUpdater] SFlashUtil::%s: cmp failed
+000affc9	ascii	/update/mnt/system/priv/bd
+000affe4	ascii	invalid literal/lengths set
+000b0014	ascii	ccb status:%u
+000b0023	ascii	DEVLAN inactive.
+000b0035	ascii	Start failed(0x%08x).
+000b004c	ascii	Read failed(0x%08x).
+000b0062	ascii	scePthreadCreate failed! (result:%#x)
+000b009d	ascii	scePngDecParseHeader() failed : %x
+000b00c1	ascii	ButtonImage::Update failed! (result:%#x)
+000b00eb	ascii	ProgressAutoUpdate::Initialize failed! (result:%#x)
+000b0120	ascii	Unknown focus move type! (type:%d)
+000b015b	ascii	SST(Vietnamese/Thai) JpGothicPr5N Hangul
+000b0184	ascii	new_size <= alloc.max_counter()
+000b01b4	ascii	wrlock error
+000b01c1	ascii	machdep.tsc_freq
+000b01d2	ascii	Thread %p has exited with leftover thread-specific data after %d destructor iterations
+000b022e	ascii	virtual thunk to 
+000b024e	ascii	__cxa_guard_release failed to broadcast condition variable
+000b02af	ascii	[INFO] system update start.
+000b02cc	ascii	[ERROR] CheckingUpdateWaiting failed : %x
+000b02f7	ascii	[ERROR] onLoadedChk failed! GuiUpdaterMain:NULL
+000b0328	ascii	Ocorreu um erro.
+000b0339	ascii	Ligue o comando utilizando o cabo USB e, em seguida, prima o bot
+000b03a0	ascii	res. Din PS5 genstartes i fejlsikret tilstand, s
+000b03d2	ascii	 du kan starte opdateringen af systemsoftwaren igen.
+000b041f	ascii	ci konsoli.
+000b0431	ascii	System Software Update
+000b0448	ascii	Opdateringsfilen kan ikke installeres p
+000b047b	ascii	O arquivo de atualiza
+000b049b	ascii	 corrompido.
+000b04a8	ascii	File pembaruan rusak.
+000b04e1	ascii	Zet de PS5 niet uit. Geen discs plaatsen of uitwerpen.
+000b0518	ascii	PS5 sisteminizi kapatmay
+000b0532	ascii	n. Disk takmay
+000b056b	ascii	Al termine dell'installazione, la PS5 si riavvier
+000b059e	ascii	 automaticamente.
+000b0613	ascii	 reiniciada dentro de %d segundos.
+000b074e	ascii	Obtenez PlayStation
+000b0763	ascii	App pour faciliter votre connexion.
+000b0787	ascii	Ei voida p
+000b079c	ascii	. Poista levy ja yrit
+000b07b3	ascii	 sitten uudelleen.
+000b07c6	ascii	[ERROR] sceKernelSetSafemode(%x) failed : %x
+000b07f4	ascii	[ERROR] sceKernelUnlink PupFile faild. %#x
+000b0836	ascii	/dev/console
+000b0843	ascii	[SieUpdateMode] %s: Set Updatemode failed: %#x
+000b0888	ascii	FileReader::%s read failed %d %ld
+000b08ab	ascii	PupReader::%s wrong magic
+000b08c6	ascii	PupReader::%s no memory %lu
+000b08e3	ascii	%s: Restore failed: %#x
+000b08fc	ascii	ProgressManager::%s detach failed: 0x%x
+000b0925	ascii	[SceUpdaterCore] FloydWriter::%s: too small %lu
+000b0992	ascii	BD_FIRM_511R.bix
+000b09a8	ascii	BdWriter::%s send_ccb failed: %d
+000b09ca	ascii	BdWriter::%s unknown sense key 0x%x
+000b09ef	ascii	%s: sceKernelHwGetBdDriveInfo failed: %#x (ignore temporally)
+000b0a2e	ascii	%s: DDD is not attached %d
+000b0a4a	ascii	%s: sceKernelIccGetBDPowerState failed %#x
+000b0a76	ascii	[SceUpdaterCore] CpWriter::%s exceed progress %lu
+000b0ab2	ascii	[SieUpdater] FirstImgReader::%s: sceKernelGetFirstImageAddr failed: %#x
+000b0afb	ascii	[SieUpdater] FirstImgReader::%s: read error %#x, %lu %lu
+000b0b35	ascii	cam_get_device
+000b0b44	ascii	%s: device structure malloc failed
+000b0b6e	ascii	invalid distance code
+000b0b84	ascii	gpart(set fixguid)
+000b0b97	ascii	[CPCOMM] sendto error: %d
+000b0bb2	ascii	psize=%u 
+000b0bc4	ascii	Framework::eventLoop error (result:%#x)
+000b0bed	ascii	PowerButtonListener::Initialize error (result:%#x)
+000b0c21	ascii	sdc font is not initialized!
+000b0c3e	ascii	scePthreadMutexInit failed! (result:%#x)
+000b0c68	ascii	VideoOutputter::IsFlipPendding failed! (result:%#x)
+000b0c9d	ascii	Invalid argument! align=%u
+000b0cda	ascii	Shared gpu no memory!
+000b0d02	ascii	EventHandlerList::Add failed! (list size:%lu)
+000b0d31	ascii	sceKernelMapNamedDirectMemory() failed! (result:%#x)
+000b0d67	ascii	sce::Gnm::setPsShader() error: Invalid Shader Address -- Make sure the GPU Address is patched with patchShaderGpuAddress().
+000b0df1	ascii	SST (ARIB-STD-B24)
+000b0e16	ascii	SONY-CC (Serif)
+000b0e26	ascii	/dev/hid
+000b0e33	ascii	W:\Build\J03754363\sys\internal\usermode\src\libjson2\paf_json\include\string
+000b0e81	ascii	ScePthread: Fatal error '%s' (errno = %d)
+000b0eac	ascii	[ScePthread] Error: This condvar is already destroyed. - Bug90260
+000b0eef	ascii	regex_error(error_space): There was insufficient memory to convert the expression into a finite state machine.
+000b0f5e	ascii	construction vtable for 
+000b0f88	ascii	 imaginary
+000b0f93	ascii	unsigned long long
+000b0faa	ascii	printf_s: bad %ls argument
+000b0fc5	ascii	No message available
+000b0fda	ascii	Block device required
+000b0ff0	ascii	Operation not supported
+000b1008	ascii	Value too large to be stored in data type
+000b1032	ascii	Link has been severed
+000b1076	ascii	W:\Build\J03754363\sys\internal\usermode\src\libc\lib\dinkumware_cxx11\work-orbis\source\dlmalloc\malloc_sce.c
+000b10e5	ascii	[ERROR] scePthreadCreate failed! (result:%#x)
+000b1114	ascii	[ERROR] SetWaitingPageWidget failed! (standby page is NULL)
+000b116d	ascii	Etwas ist schiefgelaufen.
+000b1267	ascii	 jour. La PS5 va red
+000b12ef	ascii	vel instalar o arquivo de atualiza
+000b1323	ascii	Tidak dapat menginstal file pembaruan di PS5 Anda.
+000b136c	ascii	Non spegnere la PS5. Non inserire o espellere dischi.
+000b13e3	ascii	czaj konsoli PS5. Nie wk
+000b13fd	ascii	adaj ani nie wyjmuj dysk
+000b1427	ascii	Kan de update niet voltooien. Je PS5 wordt opnieuw opgestart, waarna het updaten opnieuw wordt gestart.
+000b14ce	ascii	n a znovu spust
+000b14df	ascii	 aktualizaci.
+000b1576	ascii	 desligada dentro de %d segundos.
+000b159c	ascii	ng inte av PS5-systemet under installationen.
+000b15cd	ascii	hem instalace nevyp
+000b15e2	ascii	nejte sv
+000b15fb	ascii	Obtenha o PlayStation
+000b1612	ascii	App para um in
+000b1622	ascii	cio de sess
+000b162f	ascii	o mais f
+000b163e	ascii	No es posible actualizar. Expulsa el disco y luego vuelve a intentarlo.
+000b1686	ascii	[SieUpdater] DeciClient::%s: connect failed: %d
+000b16d8	ascii	[SceUpdaterCore] %s: nmount failed: %d
+000b1709	ascii	PROSPEROUPDATE1.PUP
+000b171d	ascii	FileReader::%s no memory %lu
+000b173b	ascii	%s: not supported update pkg id %x
+000b1766	ascii	ProgressManager::%s pkg %u update is not finished %lu %lu
+000b17a3	ascii	[SceUpdaterCore] PseudoProgress::%s sceKernelCancelEventFlag failed: %#x
+000b17f4	ascii	[SieUpdater] NandGroupWriter::%s: wrong id %d
+000b1831	ascii	BlockDeviceWriter::%s:%u: write failed: 0x%x
+000b185f	ascii	BdWriter::%s unknown product %s
+000b1880	ascii	BD_FIRM_523R.bix
+000b18a3	ascii	BdWriter::%s getccb failed:
+000b18c0	ascii	%s: sceKernelIccIsExtBDDriveAttached failed %#x
+000b1905	ascii	/update/mnt
+000b192f	ascii	invalid distances set
+000b1945	ascii	Invalid payload size(%u, %u).
+000b1992	ascii	scePadMiniGetUsbDriverReady failed! (result:%#x)
+000b19c4	ascii	handler is invalid!
+000b19d8	ascii	Widget::OnUnloading failed! (name:%s result:%#x)
+000b1a0a	ascii	current_focus
+000b1a18	ascii	GnmDriver Error: submit mode error error (mode:%d).
+000b1a4d	ascii	SST Arabic
+000b1a58	ascii	SST Vietnamese
+000b1a67	ascii	SST W1G + JpGothicPr5N + Hangul
+000b1a87	ascii	SST (Vietnamese Thai), JpGothicPr5N
+000b1aab	ascii	SST(Vietnamese/Thai) JpGothic1 Hangul
+000b1ad8	ascii	%s:%d: %s: Assertion `%s' failed.
+000b1b18	ascii	hw.config.bd_drive
+000b1b2b	ascii	/dev/icc_floyd
+000b1b3a	ascii	W:\Build\J03754363\sys\internal\usermode\src\libkernel\pthread\src\thread\static_thr_init.c
+000b1b96	ascii	Can't set controlling terminal
+000b1bb5	ascii	Fatal error during phase 2 unwinding
+000b1bf0	ascii	Is a directory
+000b1bff	ascii	Result too large
+000b1c10	ascii	No locks available
+000b1c5a	ascii	[INFO] verifying data phase...
+000b1cb5	ascii	cz kontroler za pomoc
+000b1ccc	ascii	 przewodu USB, a nast
+000b1ce3	ascii	pnie naci
+000b1cee	ascii	nij przycisk PS.
+000b1cff	ascii	Kan ikke bruke konsoll-lagring.
+000b1d4b	ascii	Installation en cours...
+000b1d64	ascii	Installation du fichier de mise 
+000b1d86	ascii	 jour en cours...
+000b1d98	ascii	PS5-systemet startas om om %d
+000b1de9	ascii	 spenta tra 1 secondo.
+000b1e11	ascii	 sammutetaan 1 sekunnin kuluttua.
+000b1e33	ascii	Sluk ikke for din PS5 under installationen.
+000b1e5f	ascii	Kan ikke opdateres. Skub disken ud, og pr
+000b1e8a	ascii	v derefter igen.
+000b1e9b	ascii	Tidak dapat memperbarui. Keluarkan disk, lalu coba lagi.
+000b1edf	ascii	[SieUpdater] UpcoreHander::%s: SetRebootFlag failed: %#x
+000b1f1e	ascii	[SieUpdateMode] %s: invalid size %lu
+000b1f44	ascii	[SieUpdateMode] %s: state [%s] total [%u]
+000b1f8e	ascii	MemoryProfile::%s no space for record %u
+000b1fd7	ascii	%s sceFsPartitionSwitchBank failed %#x
+000b1fff	ascii	[SceUpdaterCore] %s: open failed: %d
+000b2025	ascii	UpkgGroupMgr::%s Open %d failed: 0x%x
+000b204c	ascii	%s:%u maybe use wrong i or e
+000b2082	ascii	NetworkUtil::%s sceNetConfigSetIfaddr failed: 0x%x
+000b20b6	ascii	PupReader::%s wrong size %lu
+000b20d4	ascii	%s: already used 0x%hx
+000b20ec	ascii	%s: unknown cpuid %#x
+000b2103	ascii	ProgressManager::%s wait event failed: 0x%x
+000b2130	ascii	BlsBuffer::%s wrong magic 0x%x
+000b2159	ascii	BD_FIRM_529R.bix
+000b216a	ascii	BdWriter::%s wrong progress %d
+000b218a	ascii	%s: no BD Drive %#hx
+000b21a0	ascii	[SieUpdater] FirstImgReader::%s: wrong id %d
+000b21ce	ascii	[SieUpdater] FirstImgReader::%s: exceed buffer %lu %lu
+000b2206	ascii	[SieUpdater] FirstImgReader::%s: no memory %lu
+000b2236	ascii	%s: couldn't open %s
+000b2256	ascii	Invalid version header
+000b226e	ascii	SettingsManager::Terminate failed! (result:%#x)
+000b229f	ascii	EventQueue::Clear failed! (list size:%lu)
+000b22ca	ascii	scePthreadMutexDestroy failed: %#x
+000b22ee	ascii	Init shader failed! (result:%#x)
+000b2310	ascii	vertex shader program is NULL
+000b232e	ascii	open failed! (errno:%#x)
+000b235f	ascii	Page::OnUnloading failed! (name:%s result:%#x)
+000b238f	ascii	fpage_title
+000b239b	ascii	Create (right) failed! (result:%#x)
+000b23c0	ascii	sceKernelReleaseDirectMemory failed! (result:%#x)
+000b23f3	ascii	SST W1G + JpGothicPr5N
+000b240a	ascii	SST W1G/Arabic + JpGothicPr5N
+000b2444	ascii	libnet_sync_signal
+000b247a	ascii	 restrict
+000b2488	ascii	malformed DW_CFA_undefined DWARF unwind, reg too big
+000b24d4	ascii	No space left on device
+000b24ec	ascii	Network is down
+000b253e	ascii	hrt werden. Deine PS5 wird im abgesicherten Modus neu gestartet, damit du das Systemsoftware-Update erneut starten kannst.
+000b25e7	ascii	kkentett 
+000b25f8	ascii	dban indul 
+000b2605	ascii	jra, hogy ism
+000b261d	ascii	thasd a rendszerszoftver friss
+000b267a	ascii	n modul de siguran
+000b2690	ascii	, astfel 
+000b26af	ascii	ncepe actualizarea software-ului de sistem.
+000b270c	ascii	Impossible d'installer le fichier de mise 
+000b2738	ascii	 jour sur votre PS5.
+000b274d	ascii	Warte bitte ...
+000b2766	ascii	Jangan matikan PS5 Anda. Jangan sisipkan atau mengeluarkan disk.
+000b27f0	ascii	 reiniciada e iniciar
+000b28ba	ascii	No apagues tu PS5 durante la instalaci
+000b28e5	ascii	Para come
+000b28f0	ascii	ar enquanto est
+000b2901	ascii	 esperando, acesse este site em seu smartphone digitalizando o c
+000b29cc	ascii	/update/update_state.txt
+000b29fb	ascii	[SceUpdaterCore] JsonHeapMgr::%s: unknown %d %lu
+000b2a2d	ascii	[SceUpdaterCore] JsonHeapMgr::%s: %lu %lu
+000b2a58	ascii	BlsHeader::%s short header %lu
+000b2a78	ascii	BlsHeader::%s not initialized
+000b2aa4	ascii	PupReader::%s failed %d %ld
+000b2acb	ascii	[SieUpdater] NandGroupWriter::%s: wrong size %lu
+000b2afd	ascii	[SieUpdater] NandGroupWriter::%s: sec ldr size  = %#x
+000b2b43	ascii	BD_FIRM_503R.bix
+000b2b72	ascii	[SceUpdaterCore] CpHandler::%s: CP Deep Reset Done
+000b2ba6	ascii	[SceUpdater] EfcWriter::%s: nand is null
+000b2bda	ascii	%s: either the pass driver isn't in your kernel
+000b2c0a	ascii	%s: or %s%d doesn't exist
+000b2c24	ascii	%s: device %s%d does not exist!
+000b2c44	ascii	header crc mismatch
+000b2c58	ascii	%s: invalid device(%s)
+000b2c70	ascii	GraphicsManager initialize failed! (result:%#x)
+000b2ca1	ascii	PadListener::Terminate failed! (result:%#x)
+000b2cce	ascii	MainthreadTaskList failed! (no memory)
+000b2d1b	ascii	TextObject::Update failed! (result:%#x)
+000b2d44	ascii	EventHandlerList::Clear failed! (list size:%lu)
+000b2d81	ascii	ProgressFrame::Update failed! (result:%#x)
+000b2dc1	ascii	GnmDriver Error: Not enough memory -- Try to reduce the number of command buffers submitted at once.
+000b2e26	ascii	SST(Vietnamese/Thai/Arabic) JpGothicPr5N Hangul
+000b2e56	ascii	SceJson_internal
+000b2e67	ascii	exception should be rethrown
+000b2e84	ascii	Pthread Internal Memory Error
+000b2ea2	ascii	/dev/icc_bddrive
+000b2eb6	ascii	non-virtual thunk to 
+000b2ecf	ascii	std::basic_istream<char, std::char_traits<char> >
+000b2f04	ascii	pixel vector[
+000b2f12	ascii	__cxa_guard_acquire failed to acquire mutex
+000b2f3e	ascii	__cxa_guard_acquire condition variable wait failed
+000b2f71	ascii	File too large
+000b2f80	ascii	Connection reset by peer
+000b2f99	ascii	Capabilities insufficient
+000b2fb3	ascii	%sA heap error is detected.
+000b2fd0	ascii	[ERROR] sceSysCoreSetRebootFlag failed : %x
+000b2ffd	ascii	ProgressLabel6
+000b3069	ascii	 ohjain USB-kaapelilla ja paina sitten PS-n
+000b311d	ascii	n %d secunde.
+000b312b	ascii	PS5 sisteminiz 1 saniye sonra yeniden ba
+000b31b2	ascii	Beklerken ba
+000b31d3	ascii	in kodu okutarak ak
+000b31ec	ascii	 telefonunuzdan bu web sitesine eri
+000b324b	ascii	Erstelle ein Konto.
+000b327f	ascii	[SieUpdater] mode: %x, state: %x
+000b32b9	ascii	%s: ioctl failed: %d
+000b331c	ascii	NetworkUtil::%s sceNetSocket failed: 0x%x
+000b3347	ascii	%s: unknown pkg id %x
+000b337c	ascii	%s: updateSegment failed: %#x, 0x%x
+000b33a1	ascii	PupSegment::%s no memory %lu
+000b33c8	ascii	[SieUpdater] NandGroupWriter::%s: too big %lu, %#x %#x %d
+000b3407	ascii	/dev/rng
+000b341e	ascii	BlockDeviceWriter::%s:%u: read failed %d, %lu, %lu
+000b3452	ascii	BD_FIRM_506R.bix
+000b3468	ascii	BD_FIRM_516R.bix
+000b34d5	ascii	[SieUpdater] SFlashUtil::%s: wrong header
+000b3510	ascii	Optical Card Read/Write
+000b3528	ascii	invalid bit length repeat
+000b3562	ascii	[AppFramework2]
+000b3572	ascii	GraphicsManager::Terminate failed! (result:%#x)
+000b35b7	ascii	Framework already initialized
+000b35d5	ascii	GraphicsManager init failed! (ret=%#x)
+000b35fd	ascii	Graphics::Terminate failed! (result:%#x)
+000b3627	ascii	GraphicsManager not initialize!
+000b3647	ascii	AlignedAllocSharedGpu failed
+000b3670	ascii	Set text update callback is NULL
+000b3691	ascii	[PageManager] Activating page: %s
+000b36c0	ascii	IconObject::Update failed! (result:%#x)
+000b36e9	ascii	sce::Gnm::setVsShader() error: Null pointer passed as argument.
+000b372f	ascii	SONY-CC (Serif Mono space)
+000b375b	ascii	Thread %p has called pthread_exit() from a destructor. POSIX 1003.1 1996 s16.2.5.2 does not allow this!
+000b37c8	ascii	regex_error(error_brace): The expression contained mismatched { and }.
+000b3825	ascii	Resource temporarily unavailable
+000b3846	ascii	Operation canceled
+000b3864	ascii	[Updater][PPRBUG-7817] 
+000b387c	ascii	[ERROR] sceKernelWaitEventFlag(SCE_BOOT_STAT_DISPLAY, SCE_KERNEL_EVF_WAITMODE_AND) result %lx : %x
+000b38e0	ascii	[ERROR] onFinishedUpddate failed! GuiUpdaterMain:NULL
+000b3936	ascii	Ada masalah.
+000b3978	ascii	ivitystiedostoa ei l
+000b3993	ascii	Connetti il controller mediante il cavo USB, quindi premi il tasto PS.
+000b39da	ascii	Sambungkan controller menggunakan kabel USB, lalu tekan tombol PS.
+000b3a78	ascii	Merci de patienter...
+000b3a8e	ascii	Odota hetki...
+000b3af5	ascii	Setelah penginstalan selesai, PS5 akan dimulai ulang secara otomatis.
+000b3b3b	ascii	Installing the update file...
+000b3b59	ascii	Die Update-Datei wird installiert ...
+000b3bbe	ascii	Je PS5 wordt over %d seconden uitgezet.
+000b3bf3	ascii	 desligado em 1 segundo.
+000b3c0c	ascii	No apagues la PS5 durante la instalaci
+000b3c37	ascii	Om du vill s
+000b3c4d	ascii	ng medan du v
+000b3c5c	ascii	ntar kan du komma 
+000b3c79	ascii	r webbplatsen p
+000b3c8a	ascii	 din smarttelefon genom att skanna koden.
+000b3cb4	ascii	Pentru a 
+000b3cc7	ascii	n timp ce a
+000b3cd9	ascii	i, acceseaz
+000b3ce6	ascii	 acest site de pe smartphone scan
+000b3d09	ascii	nd codul.
+000b3d13	ascii	Maak een account.
+000b3d25	ascii	Get PlayStation
+000b3d36	ascii	App for easier sign-in.
+000b3d4e	ascii	Hanki PlayStation
+000b3d61	ascii	App -sovellus sis
+000b3d76	ascii	nkirjautumisen helpottamiseksi.
+000b3d9d	ascii	r inte att uppdatera. Mata ut skivan och f
+000b3deb	ascii	[SieUpdateMode] %s: unknown state %#x
+000b3e15	ascii	%s sceFsPartitionSwitchBank failed %#x %s
+000b3e40	ascii	%s: sceKernelHwHasWlanBt failed: %#x
+000b3e6d	ascii	UpkgGroupMgr::%s seek %s failed: 0x%x
+000b3e94	ascii	%s: already opened
+000b3ea8	ascii	FileReader:%s close failed %d
+000b3ec7	ascii	EncryptService %s:%u already opened
+000b3efa	ascii	%s: updateSegment failed: %#x, %d, 0x%x
+000b3f5a	ascii	BdWriter::%s couldn't find fw file %s
+000b3f95	ascii	[SceUpdaterCore] CpWriter::%s: numPhases is 0
+000b3fc4	ascii	cam_real_open_device
+000b3fde	ascii	get nonce error %d
+000b3ff2	ascii	time=%lu
+000b3ffc	ascii	draw error (result:%#x)
+000b4015	ascii	EventQueue::PushBack failed! (list size:%lu)
+000b4043	ascii	DrawObject::Create failed! (name:%s result:%#x)
+000b4074	ascii	VideoOutputter failed! (no memory)
+000b409c	ascii	PngDecorder Initialize failed! (result:%#x)
+000b40c9	ascii	scePngDecQueryMemorySize(%d) failed
+000b40ee	ascii	TextObject::Create failed! (result:%#x)
+000b4117	ascii	ButtonImage::Create failed! (result:%#x)
+000b4141	ascii	Progressbar::Create failed! (result:%#x)
+000b4174	ascii	SST Thai
+000b417d	ascii	SST (Vietnamese JpPro Thai)
+000b41b1	ascii	SST W1G/Arabic + JpGothic1
+000b41cc	ascii	[libSceJson] Allocation Fail. size = %lu
+000b41fd	ascii	rotate_right
+000b4213	ascii	[ScePthread] abort() is called.
+000b4234	ascii	regex_error(error_ctype): The expression contained an invalid character class name.
+000b4288	ascii	regex_error(error_badrepeat): One of *?+{ was not preceded by a valid regular expression.
+000b42e2	ascii	 of type %s
+000b42f2	ascii	_GLOBAL__N
+000b42fd	ascii	std::basic_iostream<char, std::char_traits<char> >
+000b4336	ascii	Cannot allocate memory
+000b434d	ascii	Text file busy
+000b435c	ascii	Protocol not supported
+000b4373	ascii	Socket is already connected
+000b438f	ascii	Operation timed out
+000b43a3	ascii	No route to host
+000b43bc	ascii	[ERROR] initialize: status fail. m_status=%d
+000b442c	ascii	 en modo seguro para que puedas iniciar de nuevo la actualizaci
+000b44be	ascii	 w trybie bezpiecznym, by umo
+000b44e3	ascii	 ponowne rozpocz
+000b44f5	ascii	cie aktualizacji oprogramowania systemu.
+000b4538	ascii	. PS5 sisteminiz, sistem yaz
+000b4560	ascii	ncellemesini tekrar ba
+000b4578	ascii	latabilmeniz i
+000b458e	ascii	venli modda yeniden ba
+000b45d4	ascii	Het updatebestand is beschadigd.
+000b4612	ascii	ierul de actualizare...
+000b4727	ascii	PS5-systemet startas om om 1
+000b4782	ascii	 spenta tra %d secondi.
+000b479a	ascii	PS5 Anda akan dimatikan dalam %d detik.
+000b47c6	ascii	 ikke av PS5-enheten under installasjonen.
+000b47f1	ascii	Ottieni PlayStation
+000b4806	ascii	App per un accesso pi
+000b481d	ascii	 semplice.
+000b482d	ascii	/update/PS5UPDATE.PUP
+000b4843	ascii	[SceUpdater] Get error code failed. sceRegMgrGetInt %#x
+000b488a	ascii	/dev/ssd0.system_ex_b
+000b48a0	ascii	%s: stat error %d
+000b48b3	ascii	FileReader::%s:%u: already opened
+000b48f9	ascii	%s:%u ioctl failed: 0x%x
+000b494c	ascii	NetworkUtil::%s sceNetRecv failed: 0x%x
+000b4989	ascii	PupReader %s: %lu, %lu
+000b49a1	ascii	PupReader::%s::%u unexpeced pkg %u
+000b49cd	ascii	[SceUpdaterCore] PseudoProgress::%s scePthreadDetach failed: %#x
+000b4a1d	ascii	ParitionHandler::%s:%u open failed %s: %d
+000b4a58	ascii	BdWriter::%s open failed %s
+000b4a7f	ascii	BD_FIRM_510R.bix
+000b4a9a	ascii	BdWriter::%s unknown drive (%s)
+000b4abb	ascii	[SieUpdater] FirstImgReader::%s: total size %lu
+000b4af4	ascii	%s: no text after slash
+000b4b0c	ascii	cam_lookup_pass
+000b4b1c	ascii	[libCpComm] write a packet
+000b4b37	ascii	ssize=%u 
+000b4b41	ascii	vector<T> too long
+000b4b54	ascii	DrawObject::Destroy failed! (name:%s result:%#x)
+000b4ba7	ascii	Shared GPU memory size over (base:%lx max:%lx current:%lx)
+000b4bf3	ascii	sceRegMgrGetInt SCE_REGMGR_ENT_KEY_SYSTEM_language failed! (result:%#x)
+000b4c3c	ascii	ParentWidget::ExecEventInactiveWidget failed! (result:%#x)
+000b4c95	ascii	BusyIndicatorObject3 failed! (no memory)
+000b4cbe	ascii	SdcFont object is NULL
+000b4cd5	ascii	ButtonImage::Destroy failed! (result:%#x)
+000b4d00	ascii	Destroy (center) failed! (result:%#x)
+000b4d27	ascii	Light Italic
+000b4d34	ascii	W:\Build\J03754363\sys\internal\usermode\src\libjson2\paf_json\include/__tree__
+000b4d8a	ascii	std::istream
+000b4d97	ascii	basic_istream
+000b4da5	ascii	malformed DW_CFA_def_cfa_register DWARF unwind, reg too big
+000b4de2	ascii	printf_s: bad %s argument
+000b4dfc	ascii	Stream timeout
+000b4e0b	ascii	Device busy
+000b4e17	ascii	Destination address required
+000b4e34	ascii	Protocol wrong type for socket
+000b4e81	ascii	[ERROR] finalize: status fail. m_status=%d
+000b4eb9	ascii	ProgressBullet1
+000b4ec9	ascii	ProgressLabel7
+000b4f29	ascii	Conecta el mando mediante el cable USB, y luego pulsa el bot
+000b4fa6	ascii	 reiniciado em modo de seguran
+000b4fc6	ascii	a para que voc
+000b4fd6	ascii	 possa iniciar a atualiza
+000b4ff3	ascii	o do software do sistema novamente.
+000b5017	ascii	Tidak dapat menyelesaikan pembaruan. PS5 Anda akan dimulai ulang dalam mode aman, sehingga Anda dapat memulai lagi pembaruan perangkat lunak sistem.
+000b50f9	ascii	Nu opri consola PS5. Nu introduce sau scoate discuri.
+000b51bb	ascii	Je PS5 wordt over 1 seconde opnieuw gestart.
+000b51e8	ascii	PS5-systemet st
+000b5211	ascii	Ga, als je aan de slag wilt gaan terwijl je wacht, naar deze website op je smartphone door de code te scannen.
+000b5280	ascii	Can't update. Eject the disc, and then try again.
+000b52cd	ascii	[ERROR] sceUpdaterInitializeJson failed (result:%#x)
+000b5303	ascii	[SieUpdateMode] %s: state %#x total %u
+000b535f	ascii	[SceUpdaterCore][%s] Time: %lu Size %lu (%lu B/s)
+000b5392	ascii	BlsBuffer::%s size is zero
+000b53cf	ascii	Uncompress::%s::%u WARNING there are some data remained in %d out %d
+000b5415	ascii	BdWriter::%s stat %s failed: %d
+000b5436	ascii	BdWriter::%s timeout %lu
+000b5450	ascii	BD_FIRM_504R.bix
+000b5466	ascii	BD_FIRM_515R.bix
+000b5481	ascii	[SceUpdaterCore] CpWriter::%s: recvCpUpdateNft failed %#x
+000b54bc	ascii	[SceUpdaterCore] CpWriter::%s: wrong phase %u %u
+000b54ee	ascii	[SceUpdater] EfcWriter::%s: fw is not found
+000b551b	ascii	[SceUpdater] EfcWriter::%s: GetNandVendorType failed %#x
+000b5555	ascii	%s: CAMGETPASSTHRU ioctl failed
+000b5584	ascii	unknown compression method
+000b55b1	ascii	[CPCOMM] invalid deci5s packet, ignore
+000b55e7	ascii	no memory
+000b5614	ascii	ShaderProgram::Term failed! stype:%d ptype:%d (result:%#x)
+000b5650	ascii	registerBuff failed! (result:%#x)
+000b56ac	ascii	[PageManager] Activated page: %s
+000b56ce	ascii	TextObject::Destroy failed! (result:%#x)
+000b5704	ascii	ProgressAnimation::Create failed! (result:%#x)
+000b5734	ascii	Progressbar::Update failed! (result:%#x)
+000b575e	ascii	sce::Gnm::setVsShader() error: Invalid Shader Address -- Make sure the GPU Address is patched with patchShaderGpuAddress().
+000b57db	ascii	sceVideoOut fatal error: scePthreadMutexInit(%s) failed (%x)
+000b5819	ascii	SST Typewriter (W1G)
+000b5861	ascii	machdep.upd_version
+000b5875	ascii	/dev/icc_indicator
+000b5888	ascii	Can't revoke console
+000b589d	ascii	regex_error(error_paren): The expression contained mismatched ( and ).
+000b58ee	ascii	invocation function for block in 
+000b5910	ascii	 vector[
+000b5919	ascii	__cxa_guard_release failed to acquire mutex
+000b5949	ascii	sprintf_s: bad format argument
+000b5968	ascii	Too many links
+000b5977	ascii	Message too long
+000b5988	ascii	[%s] Sum of the Size of Chunks:
+000b59a9	ascii	%s-- Segments --
+000b59bb	ascii	[ERROR] displayUpdate failed : %x
+000b59fb	ascii	vel localizar o arquivo de atualiza
+000b5a67	ascii	 controlerul utiliz
+000b5a7c	ascii	nd cablul USB 
+000b5a8c	ascii	i apoi apas
+000b5a99	ascii	 butonul PS.
+000b5aa6	ascii	Konsollageret kan ikke bruges.
+000b5b2d	ascii	Impossibile installare il file di aggiornamento sulla PS5.
+000b5bd4	ascii	 y comenzar
+000b5be1	ascii	 de nuevo la actualizaci
+000b5c1f	ascii	Your PS5 will restart in 1 second.
+000b5c42	ascii	Din PS5 bliver slukket om %d sekunder.
+000b5c94	ascii	Non spegnere la PS5 durante l'installazione.
+000b5cc1	ascii	Can't update. Eject the disc and then try again.
+000b5cf2	ascii	[SceUpdater] sceRtcFormatRFC3339 failed. %#x
+000b5d7d	ascii	[SceUpdaterCore] ApiLock lock failed: %#x
+000b5da8	ascii	UpkgGroupMgr::%s not ready %d
+000b5dcd	ascii	PupReader::%s initialize failed: 0x%x
+000b5df4	ascii	PupReader::%s Update failed: 0x%x %hu %d %lu
+000b5e30	ascii	BlsBuffer::%s entry %s is not found
+000b5e5c	ascii	BdWriter::%s open failed %s, %d
+000b5e9b	ascii	[SieUpdater] SFlashUtil::%s: close failed: %d
+000b5eca	ascii	 (LUN not supported)
+000b5ee7	ascii	/dev/nsid1.ctl
+000b5ef6	ascii	GraphicsManager::Draw failed! (result:%#x)
+000b5f22	ascii	Framework::Initialize start.
+000b5f4d	ascii	Shader::SetSprite Invalid argument! (%s is NULL)
+000b5f7f	ascii	Shader::Initialize failed! (no memory)
+000b5fa6	ascii	sceKernelDeleteEventFlag failed:%#x
+000b5fcb	ascii	PageManager::changePage failed! (result:%#x)
+000b5ff9	ascii	%s load failed! (result:%#x)
+000b6017	ascii	scePthreadMutexDestroy failed:%#x
+000b603a	ascii	Page::OnPreparing failed! (result:%#x)
+000b6062	ascii	BusyIndicatorObject3::Update failed! (result:%#x)
+000b6095	ascii	GnmDriver Error: dcbGpuAddrs must not be NULL.
+000b60c4	ascii	SST (JpPro)
+000b60d9	ascii	!x->right->nil
+000b60f3	ascii	[LIBNET] scePthreadMutexInit -> %x
+000b6117	ascii	[LIBNET] scePthreadCondWait -> %x
+000b613f	ascii	rdlock error
+000b614c	ascii	regex_error(error_escape): The expression contained an invalid escaped character, or a trailing escape.
+000b61b9	ascii	No stream resources
+000b61cd	ascii	Interrupted system call
+000b61e5	ascii	Connection refused
+000b61f8	ascii	Directory not empty
+000b620c	ascii	RPC prog. not avail
+000b626d	ascii	ProgressBullet2
+000b627d	ascii	[ERROR] %s: Invalid argument!
+000b629c	ascii	Algo ha salido mal.
+000b62b0	ascii	Jokin meni pieleen.
+000b62c4	ascii	Can't find the update file.
+000b62e8	ascii	na znale
+000b62f4	ascii	 pliku aktualizacji.
+000b6315	ascii	 ei voida suorittaa.
+000b632a	ascii	Tidak dapat menyelesaikan pembaruan.
+000b63e7	ascii	Kan het updatebestand niet installeren op de PS5.
+000b641c	ascii	ivitystiedostoa ei voida asentaa PS5-j
+000b6453	ascii	Kan ikke installere oppdateringsfilen p
+000b647c	ascii	 PS5-enheten.
+000b648a	ascii	Don't turn off your PS5. Don't insert or eject discs.
+000b64c4	ascii	ng inte av PS5-systemet. S
+000b64e0	ascii	tt inte i eller mata ut skivor.
+000b6505	ascii	 finalizarea instal
+000b651a	ascii	rii, PS5 va reporni automat.
+000b65bf	ascii	 kuruluyor...
+000b6632	ascii	 riavviata e l'aggiornamento inizier
+000b6658	ascii	 di nuovo.
+000b668a	ascii	Konsola PS5 zostanie uruchomiona ponownie za 1 s.
+000b6799	ascii	 smartphone 
+000b67e2	ascii	Crie uma conta.
+000b67f2	ascii	[SieUpdater] DeciClient::%s: sceKernelOpenEventFlag failed: %#x
+000b6833	ascii	[SieUpdater] DeciClient::%s: sceKernelWaitEventFlag failed: %#x
+000b6874	ascii	[SieUpdater] libc heap corrupted: %#x
+000b689b	ascii	[SceUpdaterCore] unknown id %u
+000b68d4	ascii	%s: unknown update type %d
+000b68f0	ascii	FileReader::%s too big size %lu
+000b6930	ascii	PupReader::%s wrong num %d %d
+000b694f	ascii	%s: invalid idx %u
+000b6963	ascii	checkInterMajorMinorUpdate4BetaPreview
+000b698a	ascii	/dev/ssd0.preinst
+000b69c4	ascii	BlockDeviceWriter::%s:%u: write failed %d, %lu, %lu
+000b6a03	ascii	BD_FIRM_526R.bix
+000b6a14	ascii	AlignedBuffer::%s no memory %lu
+000b6a35	ascii	[SceUpdaterCore] PdcWriter::%s: unknown type %d
+000b6a75	ascii	Object-Based Storage
+000b6a8a	ascii	Host Managed Zoned Block
+000b6aa3	ascii	gpart(set)
+000b6ab6	ascii	Write failed(0x%08x)
+000b6acc	ascii	[CPCOMM] invalid deci5 header, ignore
+000b6af2	ascii	decidsize=%u 
+000b6b00	ascii	SdcFont::Terminate failed! (result:%#x)
+000b6b40	ascii	MemoryManager::Initialize failed! (result:%#x)
+000b6b70	ascii	DrawContext::Init invalid argument!
+000b6b94	ascii	sceKernelSetEventFlag failed! (result:%#x)
+000b6bcd	ascii	PageLoader::Terminate failed! (result:%#x)
+000b6c0e	ascii	malloc(%d) failed
+000b6c21	ascii	Widget::OnPreparing failed! (name:%s result:%#x)
+000b6c53	ascii	Decoded Image Height Error!(%u)
+000b6c74	ascii	GnmDriver Error: Internal submit error (%d).
+000b6ca2	ascii	SST W1G + JpPro + Hangul
+000b6cc1	ascii	Warning: exceeded max spinlocks
+000b6ce1	ascii	%s: failed to initialize blockpool: %s
+000b6d09	ascii	/dev/icc_nvs
+000b6d16	ascii	Cannot allocate red zone for initial thread
+000b6d49	ascii	delete[] 
+000b6d5d	ascii	Owner dead
+000b6d68	ascii	Socket type not supported
+000b6d82	ascii	Protocol family not supported
+000b6db2	ascii	[ERROR] Framework::Run failed! (result:%#x)
+000b6ddf	ascii	[ERROR] Framework object NULL!
+000b6e32	ascii	[ERROR] onFinishedUpdChk failed! GuiUpdaterMain:NULL
+000b6e85	ascii	re oppdateringen.
+000b6ff5	ascii	Aggiornamento software di sistema
+000b7017	ascii	Espera un momento...
+000b702e	ascii	ekejte pros
+000b70a1	ascii	Wenn die Installation abgeschlossen ist, wird deine PS5 automatisch neu gestartet.
+000b70f4	ascii	Opdateringsfilen installeres...
+000b7121	ascii	jl telep
+000b7159	ascii	Podczas instalacji nie wy
+000b7176	ascii	czaj konsoli PS5.
+000b7188	ascii	Jangan matikan PS5 selama penginstalan berlangsung.
+000b71bc	ascii	Crea un account.
+000b71cd	ascii	Dapatkan PlayStation
+000b71e3	ascii	App untuk masuk lebih mudah.
+000b7200	ascii	[SceUpdater] updateinfo file write failed. %#zx
+000b7231	ascii	[SieUpdateMode] %s: open failed: %d
+000b7256	ascii	[SieUpdater] DeciClient::%s: socket failed: %d
+000b7286	ascii	%s: unsupported index %hu
+000b72b2	ascii	UpkgGroupManager::%s wrong flag %d
+000b72d6	ascii	BlsHeader::%s no memory %lu
+000b72fa	ascii	ProgressManager::%s delete event flag failed: 0x%x
+000b732e	ascii	ProgressManager::%s read size is wrong %lu %lu
+000b735e	ascii	[SceUpdaterCore] start updating %u (%d/%d)
+000b7394	ascii	[SieUpdater] NandGroupWriter::%s: invalid magic
+000b73c5	ascii	[SieUpdater] NandGroupWriter::%s: open failed %d
+000b7412	ascii	[SieUpdater] SFlashUtil::%s: make mbr failed: %#x
+000b7445	ascii	[SieUpdater] FirstImgReader::%s: no memory
+000b7485	ascii	unknown header flags set
+000b749e	ascii	invalid literal/length code
+000b74ba	ascii	incorrect data check
+000b74cf	ascii	debug_gctl_req
+000b74e2	ascii	Framework::update error (result:%#x)
+000b750d	ascii	scePthreadMutexTimedlock failed! (result:%#x)
+000b7555	ascii	GetEventStatusNotification() failed! (result:%#x)
+000b75aa	ascii	Current page ExecEvent failed! (result:%#x)
+000b75ef	ascii	busy_indicator
+000b75fe	ascii	Progressbar::Destroy failed! (result:%#x)
+000b7629	ascii	GnmDriver Error: dcbSizesInBytes[%d] (%d) is limited to (2*20)-1 DWORDS
+000b767a	ascii	/dev/dmem%d
+000b7694	ascii	Can't open console
+000b76a7	ascii	operator 
+000b76b8	ascii	basic_string
+000b76c5	ascii	No child processes
+000b76d8	ascii	Operation not supported by device
+000b76fa	ascii	Not a directory
+000b772d	ascii	[INFO] updating system firmware done.
+000b7754	ascii	[INFO] system update succeeded.
+000b7775	ascii	[ERROR] sceKernelCloseEventFlag() : %x
+000b77de	ascii	ra uppdateringen.
+000b77f0	ascii	Schalte deine PS5 nicht aus. Du darfst Discs weder einlegen noch entnehmen.
+000b7898	ascii	marrer et relancer la mise 
+000b793b	ascii	ynnistyy uudelleen, p
+000b7952	ascii	ivitys alkaa uudelleen.
+000b7a8c	ascii	PS5 sisteminiz %d saniye sonra yeniden ba
+000b7ac3	ascii	PS5 Anda akan dimulai ulang dalam %d detik.
+000b7aef	ascii	PS5 sisteminiz %d saniye sonra kapat
+000b7b1c	ascii	Your PS5 will be turned off in 1 second.
+000b7b45	ascii	PS5 Anda akan dimatikan dalam 1 detik.
+000b7be3	ascii	Skapa ett PlayStation-konto.
+000b7c04	ascii	sceKernelSetRebootflag failed. %#x
+000b7c28	ascii	[SceUpdaterCore] ApiLock::%s mutex destroy failed: %#x
+000b7c7e	ascii	BlsHeader::%s Auto PUP
+000b7c9f	ascii	%s: invalid id %u
+000b7cb2	ascii	PartitionHandler::%s no memory
+000b7cd2	ascii	ProgressManager::%s lock failed: 0x%x
+000b7cf9	ascii	ProgressManager::%s unlock failed: 0x%x
+000b7d22	ascii	[SieUpdater] NandGroupWriter::%s: sceSfmt216091FillArray32 failed %#x
+000b7d85	ascii	[SceUpdater] NandUtil::%s: unknown id
+000b7db8	ascii	BD_FIRM_502R.bix
+000b7dc9	ascii	BD_FIRM_518R.bix
+000b7dfc	ascii	%s: device pathname was NULL
+000b7e19	ascii	invalid code lengths set
+000b7e43	ascii	Invalid header(%u:%u).
+000b7e5b	ascii	SceDeci5CpCommConsume%d
+000b7e73	ascii	SceDeci5CpCommPrt
+000b7e85	ascii	user=%u 
+000b7e8e	ascii	EjectButtonListener::Terminate failed! (result:%#x)
+000b7ee4	ascii	getMediaEventData failed! (result:%#x)
+000b7f0c	ascii	Texture failed! (no memory)
+000b7f39	ascii	Update (right) failed! (result:%#x)
+000b7f74	ascii	PS VITA (Sans serif)
+000b7f89	ascii	SST(Vietnamese/Arabic/Thai/JpPro) GB18030 Hangul
+000b7fba	ascii	/usr/bin:/bin:/usr/sbin:/sbin
+000b7fd8	ascii	Spinlocks not initialized.
+000b7ff3	ascii	[ScePthread]     (status : 0x%lx)
+000b8016	ascii	vm.budgets.mlock_avail
+000b8047	ascii	Can't set login to root
+000b805f	ascii	bad allocation
+000b8076	ascii	__cxa_guard_release failed to release mutex
+000b80a2	ascii	CIE ID is not zero
+000b80d6	ascii	[%s] A too large request for the heap.
+000b80fe	ascii	%s-- Error reason --
+000b8114	ascii	[ERROR] GuiUpdaterMain::initialize failed! (result:%#x)
+000b814d	ascii	[ERROR] Framework::PageOpenSync failed! (result:%#x)
+000b8183	ascii	Der gik noget galt.
+000b81c3	ascii	Koble til kontrolleren ved 
+000b81e0	ascii	 bruke USB-kabelen, og trykk deretter PS-knappen.
+000b822b	ascii	ra uppdateringen. PS5-systemet startar om i fels
+000b826b	ascii	 att du kan starta uppdateringen av systemprogramvaran igen.
+000b82b5	ascii	n del software del sistema
+000b82d8	ascii	na zainstalowa
+000b82e8	ascii	 pliku aktualizacji na konsoli PS5.
+000b830c	ascii	O ficheiro de atualiza
+000b8391	ascii	Asennetaan p
+000b83b2	ascii	Tidak dapat menyelesaikan pembaruan. PS5 akan dimulai ulang dan memulai pembaruan lagi.
+000b841b	ascii	 sammutetaan %d sekunnin kuluttua.
+000b843e	ascii	A PS5 kikapcsol %d m
+000b8464	ascii	PS5 sisteminiz 1 saniye sonra kapat
+000b8493	ascii	o desligue o seu PS5 durante a instala
+000b8500	ascii	Obtenha a PlayStation
+000b8517	ascii	App para usufruir de um in
+000b8566	ascii	App pentru conectare mai u
+000b8589	ascii	https://www.playstation.com/ps5/setuponweb
+000b85b4	ascii	[SieUpdater] UpcoreHander::%s: VerifySign failed: %#x
+000b85eb	ascii	[SieUpdateMode] %s: read [%s]
+000b860a	ascii	MemoryProfile::%s not found for %p
+000b8633	ascii	/dev/ssd0.system
+000b8644	ascii	/dev/ssd0.system_ex
+000b8658	ascii	PS5UPDATE2.PUP
+000b8667	ascii	PROSPEROUPDATE2.PUP
+000b86a3	ascii	[SceUpdater] NandUtil::%s: unknown
+000b86c7	ascii	BlockDeviceWriter::%s:%u lseek failed: %d
+000b86f2	ascii	BdWriter::%s failed: 0x%x, 0x%lx, %u, %lu
+000b871d	ascii	BdWriter::%s inquiry failed: 0x%lx %d
+000b8744	ascii	BD_FIRM_525R.bix
+000b8755	ascii	[SceUpdaterCore] CpHandler::%s: sceCpUpdateSendEvent failed %#x
+000b879f	ascii	[SceUpdaterCore] BdUpdater::%s: mkdir mnt failed: %d
+000b87d5	ascii	%s: unable to find device unit number
+000b87fb	ascii	/dev/xpt0
+000b8805	ascii	Enclosure Services
+000b8818	ascii	invalid window size
+000b882c	ascii	invalid stored block lengths
+000b8849	ascii	%s: sceKernelOpen failed[%#x], device(%s)
+000b8874	ascii	%s: ioctl failed[%#x], device(%s)
+000b889d	ascii	/dev/driveauth
+000b88c1	ascii	get version info data error %d
+000b88e1	ascii	cam send error %d
+000b8912	ascii	EjectButtonListener::Initialize error (result:%#x)
+000b8967	ascii	VideoOutputter::SubmitFlip failed! (result:%#x)
+000b8998	ascii	Gnm::submitCommandBuffers called after page is changed.
+000b89df	ascii	scePadMiniReadState failed:time out!
+000b8a04	ascii	Page::OnUnloading failed! (result:%#x)
+000b8a39	ascii	fpage_enter
+000b8a5b	ascii	Destroy (right) failed! (result:%#x)
+000b8a81	ascii	Update (left) failed! (result:%#x)
+000b8aa5	ascii	Update (center) failed! (result:%#x)
+000b8acb	ascii	scePthreadMutexInit failed: %#x
+000b8b0d	ascii	[VideoOut] Buffer Size Error: The size of new buffer is bigger than the original
+000b8b5e	ascii	SST Arabic/Persian
+000b8b71	ascii	SST (Vietnamese Thai Arabic JpPro), Hangle
+000b8b9c	ascii	SONY-CC (Cursive)
+000b8bc6	ascii	hw.sce_subsys_subid
+000b8bda	ascii	hw.sce_main_socid
+000b8bec	ascii	/dev/iccnvs1
+000b8bf9	ascii	thread-local wrapper routine for 
+000b8c1b	ascii	thread-local initialization routine for 
+000b8c44	ascii	sizeof (
+000b8c4d	ascii	'unnamed
+000b8c59	ascii	objc_object<
+000b8c66	ascii	File exists
+000b8c72	ascii	No buffer space available
+000b8c8c	ascii	Function not implemented
+000b8cee	ascii	[INFO] updating system firmware...
+000b8d1e	ascii	[ERROR] scePthreadJoin failed! (result:%#x)
+000b8d4b	ascii	[ERROR] %s failed! (standby page is NULL)
+000b8d76	ascii	Impossibile trovare il file di aggiornamento.
+000b8da4	ascii	Finner ikke oppdateringsfilen.
+000b8dee	ascii	 aktualizacji.
+000b8e05	ascii	e den Controller mit dem USB-Kabel an und dr
+000b8e33	ascii	cke dann die PS-Taste.
+000b8e4a	ascii	Kan de consoleopslag niet gebruiken.
+000b8e6f	ascii	Le fichier de mise 
+000b8e84	ascii	 jour est corrompu.
+000b8ee3	ascii	m PS5. Nevkl
+000b8ef1	ascii	dejte ani nevyj
+000b8f02	ascii	mejte disky.
+000b8f0f	ascii	Une fois l'installation termin
+000b8f2f	ascii	e, votre PS5 red
+000b8f41	ascii	marrera automatiquement.
+000b8f88	ascii	Kun asennus on valmis, PS5-j
+000b8fb4	ascii	ynnistyy automaattisesti uudelleen.
+000b901b	ascii	Sekunden ausgeschaltet.
+000b903f	ascii	m PS5 bude vypnut za 1 sekundu.
+000b905f	ascii	To get started while you're waiting, access this website on your smartphone by scanning the code.
+000b90c1	ascii	Luo tili.
+000b90cb	ascii	Utilisez PlayStation
+000b90e1	ascii	App pour une connexion plus facile.
+000b9140	ascii	/update/update_error.json
+000b915a	ascii	%s: trim failed %s: %#x
+000b9173	ascii	[SceUpdaterCore] %s: pread failed: %d %ld
+000b919e	ascii	PS5UPDATE1.PUP
+000b91b2	ascii	%s: unknown errno %d
+000b91c8	ascii	/dev/sflash0s0x41b
+000b91db	ascii	PartitionHandler::%s::%u write failed: 0x%x, %lu
+000b9228	ascii	[SceUpdaterCore] FloydWriter::%s: fw is not found
+000b927d	ascii	[SieUpdater] NandGroupWriter::%s: invalid pkgid %hu
+000b92b2	ascii	[SieUpdater] NandGroupWriter::%s: kernel start  = %#x
+000b92f7	ascii	BlockDeviceWriter::%s:%u: incorrect write data %lu %lu
+000b933f	ascii	BdWriter::%s not found %s (require system software update)
+000b938d	ascii	%s: must have both device name and unit number
+000b93e5	ascii	%s: Path Inquiry CCB failed
+000b9411	ascii	gpart(undo)
+000b941d	ascii	Framework::Initialize end.
+000b9438	ascii	Framework main loop end!
+000b9451	ascii	SdcFont failed! (no memory)
+000b946d	ascii	EventQueue scePthreadMutexDestroy failed: %#x
+000b949c	ascii	initAs2d
+000b94a5	ascii	Invalid frame id : %d
+000b94d2	ascii	AppFramework::font::SdcFont object is NULL
+000b94fd	ascii	scePngDecDecode() failed : %x
+000b951c	ascii	Widget::OnLoading failed! (name:%s result:%#x)
+000b95aa	ascii	SST (Vietnamese JpPro)
+000b95c1	ascii	SST (W1G Arabic JpPro)
+000b95e6	ascii	[ScePthread]   - Address : 0x%lx
+000b9619	ascii	[WARNING] map(addr=0, flags=MAP_FIXED)
+000b9640	ascii	kern.sdk_version
+000b9651	ascii	W:\Build\J03754363\sys\internal\usermode\src\libkernel\pthread\src\thread\static_thr_list.c
+000b96b0	ascii	malformed DW_CFA_offset_extended_sf DWARF unwind, reg too big
+000b96ef	ascii	unknown register
+000b9700	ascii	printf: bad %n argument
+000b9718	ascii	Bad file descriptor
+000b972c	ascii	Invalid argument
+000b973d	ascii	Too many open files
+000b9751	ascii	Broken pipe
+000b975d	ascii	Network is unreachable
+000b9774	ascii	Can't send after socket shutdown
+000b9795	ascii	Disc quota exceeded
+000b97a9	ascii	Need authenticator
+000b97bc	ascii	Illegal byte sequence
+000b97d9	ascii	[%s] The requested size cannot be allocated.
+000b9807	ascii	[%s] System Size:
+000b981a	ascii	[ERROR] Framework is NULL!
+000b9836	ascii	ProgressLabel5
+000b984d	ascii	ilo se naj
+000b9859	ascii	t soubor aktualizace.
+000b9920	ascii	re oppdateringen. PS5-enheten startes p
+000b9949	ascii	 nytt i sikker modus, slik at du kan starte oppdateringen av systemprogramvaren p
+000b99fd	ascii	El archivo de actualizaci
+000b9a29	ascii	Please wait...
+000b9a4e	ascii	A efetuar instala
+000b9a68	ascii	Nadat de installatie is voltooid, wordt je PS5 automatisch opnieuw gestart.
+000b9aed	ascii	 reiniciada dentro de 1 segundo.
+000b9b4f	ascii	czona za 1 s.
+000b9b5d	ascii	Kurulum s
+000b9b6d	ascii	nda PS5 sisteminizi kapatmay
+000b9b8e	ascii	Para poder come
+000b9bb0	ascii	 a aguardar, aceda a este site no seu telem
+000b9bdd	ascii	vel inteligente digitalizando o c
+000b9c5b	ascii	Hent PlayStation
+000b9c6d	ascii	App for nemmere log ind.
+000b9d25	ascii	[ERROR] sceKernelIccSetBuzzer(0x2) error : %x
+000b9d54	ascii	[SieUpdater] UpcoreHander::%s: already initialized
+000b9d88	ascii	[SieUpdateMode] %s: read failed: %d, %ld
+000b9db2	ascii	[SieUpdater] libc heap size: free %lu max sys %lu cur sys %lu max use %lu cur use %lu
+000b9e09	ascii	BlsHeader::%s not bls header 0x%x
+000b9e3e	ascii	PupReader::%s no memory %d
+000b9e5a	ascii	ProgressManager::%s update size is wrong %lu %lu
+000b9e93	ascii	[SceUpdaterCore] FloydWriter::%s: header is broken %#x
+000b9ecb	ascii	[SieUpdater] NandGroupWriter::%s: wrong bufsize %lu
+000b9f24	ascii	BlockDeviceWriter::%s: ioctl failed: %d
+000b9f4d	ascii	BlockDeviceWriter::verifyWrite
+000b9f71	ascii	BD_FIRM_522R.bix
+000b9f82	ascii	BdWriter::%s stopDisc failed: %#x
+000b9fbf	ascii	[SieUpdater] FirstImgReader::%s: offset %#x
+000b9ff7	ascii	[SceUpdaterCore] BdUpdater::%s: mkdir system failed: %d
+000ba030	ascii	/update/priv/bd
+000ba040	ascii	 (reserved qualifier)
+000ba05c	ascii	reserved=%u
+000ba078	ascii	Texture object is NULL!
+000ba098	ascii	sceVideoOutOpen failed! (result:%#x)
+000ba0be	ascii	malloc(%d * %d) failed
+000ba0d6	ascii	button_image
+000ba0ec	ascii	icon_image
+000ba11c	ascii	progressbar_text
+000ba12d	ascii	GnmDriver Error: switch_buffer error (%d).
+000ba161	ascii	SONY-CC (Sans serif)
+000ba176	ascii	SST W1G/Arabic + JpGothicPr5N + Hangul
+000ba1a0	ascii	/dev/icc_device_power
+000ba1b6	ascii	Fatal error during phase 1 unwinding
+000ba1dc	ascii	Terminating due to uncaught exception
+000ba202	ascii	 volatile
+000ba217	ascii	basic_iostream
+000ba226	ascii	Bad address
+000c472e	ascii	!1234ABCD5ERS`deD
+00116f60	ascii	_thr_rtld_lock_create failed
+00117081	ascii	St11regex_error
+00117091	ascii	St9exception
+0011709e	ascii	St13bad_exception
+001170b0	ascii	St11logic_error
+001170c0	ascii	St16invalid_argument
+001170d5	ascii	St12length_error
+001170e6	ascii	St12out_of_range
+001170f7	ascii	St13runtime_error
+00117109	ascii	St14overflow_error
+0011711c	ascii	St9bad_alloc
+00118070	ascii	N10__cxxabiv116__shim_type_infoE
+00118091	ascii	N10__cxxabiv117__class_type_infoE
+001180b3	ascii	N10__cxxabiv120__si_class_type_infoE
+001180d8	ascii	St9type_info
+00118fc0	ascii	0123456789abcdefghijklmnopqrstuvwxyz
+0013b47a	ascii	waK64ANk
+0014d7a9	ascii	0NPSUWZ\^`o
+0014da68	ascii	hznbVJ>2B
+0014e5e7	ascii	:=?BEGJMORUWZ]_begjm
+0014edab	ascii	)2<FPYcmv
+0014ef20	ascii	kZK;08EUw
+0014ef4e	ascii	5KValk_TF&
+0014f0b3	ascii	ocVIEP]}
+0014f6ed	ascii	EGIKMOQSU/
+0014fe23	ascii	\ZYXVUSRPOMLJ
+001508a9	ascii	m{uoic]WQKw
+001508b7	ascii	HKNQTWZ]ep{
+00151362	ascii	&>VnwhY:
+00153359	ascii	;PV[`fkpuvlcYPF=3*
+0015420d	ascii	%4AEINRVZ^bgkosw{
+0015738e	ascii	v{sfVE5%
+00167499	ascii	{vqkf[K;+
+00168feb	ascii	fYXXZ\`emz
+00175bc1	ascii	vme`\ZXXZ]ais}
+00175fe2	ascii	yoga^[YXY\_cmv
+001766c0	ascii	:IMQUY]aejnrvz~
+00177c0b	ascii	GW\[XTQMH>3(
+0017a4e3	ascii	3HKNQTWZ]`
+0017dfb9	ascii	5@CFILORUXZ
+0017e70e	ascii	!KNRUY\`cfjnu
+0017edba	ascii	{xtqmicWK>1$
+00180e0f	ascii	Z`]ZWTQNJGDA9)
+00180ef6	ascii	VZ]adhkorvy}
+001cd723	ascii	8HS^imaVJ>3#
+001f3921	ascii	zaI2/:FXx
+001f752a	ascii	zrkc[SLD<4-%
+001f78b3	ascii	omkigeb`^\ZXVTRPNLIGc
+001f9344	ascii	aUI>BRcs
+001f9484	ascii	~pf]SIHOV^es
+001f9915	ascii	|ywtromjgeb`][XUSPNKIFCA><9741/
+001f9d47	ascii	!,7ALValv
+001f9d69	ascii	$.9CMWaw
+001f9f39	ascii	0?IRZRF9
+001fa1dc	ascii	 '-4:=@CGJMQTWZ^_\YWTQN
+001fa475	ascii	%6GU[`ejnnic^XSNG;.!
+001fa9f2	ascii	ztnhb[N>.
+001faaa6	ascii	!)19AIQYaiqy
+001fabcd	ascii	%BR\egYK=*
+001fb3bc	ascii	!,6ALWalw
+001fbf60	ascii	YZ\^`aceghjlm
+001fcf5f	ascii	QRTVWYZ\^_abdfgiklnoqstvwy{
+001fd6ca	ascii	PONLKJIHFEDCB@?>
+001fdbbd	ascii	+049=BFKOTX]afjnoqrstuwxyz{}~
+001fdc85	ascii	'*,/258;=@CFILOQTWZ]`behknqsv
+001fe843	ascii	*HKORUX[^adhknqtwz}
+0020076e	ascii	"-9DOZfq|
+00200d70	ascii	~{wtqmjgd`]ZW
+00202e1a	ascii	%sfZMA4'
+00207480	ascii	*9HWgptwz}
+0021f642	ascii	<WcozzocW<
+00223d1d	ascii	xkc]ZXX\cp
+00223dc0	ascii	->O_fkpuwuqkaTA#
+00227272	ascii	3CMXa^TB%
+002274bf	ascii	)<KRZaX@
+0022c7db	ascii	|rke`\YXZ]_bdhnu{
+0022c886	ascii	"2?LV_gmrvx
+0022f420	ascii	#<LYbjoruwxxwwutrpmid^UI5
+00230923	ascii	xndZNA4&
+002324f9	ascii	);HS]glpsvx
+00233558	ascii	|tle]VNC6(
+0023cb24	ascii	-FR[dmujW(
+0023f5c8	ascii	#+3<ENWaku
+002439a1	ascii	)<HRZ^aca]VK6
+002464dc	ascii	#@WirulV2
+00248c1f	ascii	~xsniec`^[ZYYXXY[]`ejpx
+002497ff	ascii	{vpkgda_\[ZYXXZ[]afjqx
+00249d2a	ascii	)7FTbp~L
+00249d38	ascii	$.8CMWalv
+00249db2	ascii	xmcYNA4'
+00249dc4	ascii	}zwtqmjfb^ZVQLGB=83.)#
+0024c5c9	ascii	UVXZ\^aeks
+0024d927	ascii	!*3;AGLRUX\^`abcd
+0024e869	ascii	mid`\WNA4'
+002507b4	ascii	KPONMLKJJIGC>94/*% 
+00250e6f	ascii	?BEILPSVZ]adhknru{
+00251141	ascii	~|ywusqnljdXK>1$
+002517f7	ascii	{vqkdWJ=0#
+002543d2	ascii	ACEGHJLNPQSU]
+00258852	ascii	{tngaZSJ:+
+0025966d	ascii	*6AMXdp{
+00259941	ascii	G\`dgkorvy}
+0025dc0b	ascii	'1;DNXak
+0025e3e1	ascii	I]`dhlptw{
+0025e450	ascii	{peYNC8-!
+0025ea68	ascii	spmjgda^[WTMC9/%
+0025f0e3	ascii	TRQPNMLJIHFEDA;60+% 
+00260b75	ascii	TX[^adgjmpsvy|
+002642b7	ascii	th\ODLYl
+0027323d	ascii	kXJ<5BQe
+002ac116	ascii	xmaVJ?@N]n
+002bafbd	ascii	znaUI=AO]r
+002c4fe9	ascii	1FSZa[M;
+002cf749	ascii	qeYLDO]u
+002e4125	ascii	'WidVN[jGQ
+002e91e1	ascii	*ThEf8SixG
+002e9ac3	ascii	"zMlAjbP
+002eb99f	ascii	Rf(#(qcur
+002ef6cb	ascii	:Sztrn.L
+002ef9a4	ascii	ORvGFDk>F
+002f3d8b	ascii	VAxr:/^n:
+002f5ce1	ascii	9SXcI. IJ
+002f62b1	ascii	)l!&bD/LCFt
+00301b81	ascii	 fqqUz_W
+00303266	ascii	X#{HrvK_
+00303491	ascii	W(CpgbuO
+003091eb	ascii	\)gkTT#J
+0030ba59	ascii	va>-Q{HFsl}
+0031548a	ascii	J9ALuocB
+00318869	ascii	Aa*lBou 
+0031cdcd	ascii	(eZNY,d:
+0031e990	ascii	RRJht%WN
+003220e5	ascii	hsGQvyZ@
+0032966f	ascii	AMLx]ArI}
+0032c137	ascii	d31$YMjLb
+0032d17d	ascii	IDAT[C&)
+0032df32	ascii	$]OZgd;fB
+0032e33a	ascii	clHiUQp4*
+0032f891	ascii	166PmsTVa
+00333ebd	ascii	E0]o:QNiZ=
+0033840e	ascii	sLdC|y43t
+0033f1e9	ascii	IDATv/NQ}
+0033f4bf	ascii	0TJiW,"o
+0034bd62	ascii	GDRrzm\f-r
+0034c5aa	ascii	duqs5cOr
+0034d46b	ascii	JH\KKpAE
+0034e393	ascii	MqG7VLfV
+0034ee5c	ascii	I]fNaaa7
+003577ae	ascii	x3SxbGP[
+0035809f	ascii	samLH134
+00359285	ascii	IDAToq4C
+0035a8cd	ascii	U:ajWrOw
+0035f370	ascii	z'BrG9wIi
+00360c09	ascii	LnVDhv=6
+00366019	ascii	? TaFtu#KJ
+003747be	ascii	 ^ph'!QdHCd\
+0037602c	ascii	D)6BonA0
+00383381	ascii	IDATy6x0
+00385f10	ascii	[MpLeyICv)H".
+00386692	ascii	&e7gx+A,NlaP
+00398a33	ascii	I'KhmPc^<
+003992cf	ascii	FjYpf0qB
+0039ee95	ascii	-TV6kmVITF
+0039fdd1	ascii	VTXr".-h5
+003a9c7f	ascii	Y|2`FxyN
+003af8ca	ascii	Z8EFMIzX
+003b169a	ascii	rryPr[F}
+003b25fd	ascii	 bySD\Os
+003bbb04	ascii	95ez=ZSkE4
+003becd6	ascii	WowT[gj'[m
+003c2642	ascii	 /%VFRSK
+003c425c	ascii	hYvEQ>&T
+003c61e3	ascii	,gwHUl31
+003c94e0	ascii	,faINKr":}
+003cb3f3	ascii	l@4nL[dTbgK
+003cb701	ascii	@D<zCHC!m
+003d0dd4	ascii	TR|_oiPS1
+003d2a76	ascii	]J9hNCO/
+003d8a82	ascii	k{HVxM/[%
+003d9fc8	ascii	pSF9qYzt
+003dc2e3	ascii	Zg0"Caen,
+003e050d	ascii	[KWcXO!j
+003e32c7	ascii	m-ZcJQa%
+003e5114	ascii	agcqOs]~
+003f9be8	ascii	tBoM/m[Sg
+003f9ed8	ascii	FeMGc8tk
+003fe7ee	ascii	'QcGhWYS
+0041739f	ascii	qzeI"m~u
+00423741	ascii	IDAT8i`]
+00426afa	ascii	NxLNML0V
+0042cad0	ascii	f$6qIN3aqo
+0043261c	ascii	5_=NNoZU
+0043984a	ascii	s2Lvmd }
+00445ef1	ascii	2bktFHm7
+0044971a	ascii	m5^BFiu 
+0044a0df	ascii	PIiA_EG)}
+0045502c	ascii	 !6WUXac
+0045a514	ascii	:pLRnHlj
+0045d724	ascii	oUAB{X50F=q
+00467178	ascii	MlfMc#[^
+004699d0	ascii	9VYgY=^p
+0046df9c	ascii	j-.crvK:j
+0046e096	ascii	=svvAMcQ
+00472001	ascii	T6Tbx{ZOk<
+00479aed	ascii	WqRG3I[&Ix
+0048188e	ascii	TvkOjAy\
+004827ae	ascii	H~Sop"GdX
+004862f9	ascii	MOEV'-Lg
+004898a1	ascii	TcNId, ?
+0048edcd	ascii	gL/7fVvj
+0048fee0	ascii	s6sjgp~0
+0049362b	ascii	9bwWMwW-
+004979f9	ascii	IDATl:'!
+004b61a1	ascii	NfmHn2ur
+004bb29f	ascii	NfHCFmE#J2
+004cb40f	ascii	UACQ;?M'
+004cc789	ascii	yWHjN">J
+004cfb49	ascii	IDATqp{<
+004d2c6d	ascii	+%M>VwpG
+004d4dc1	ascii	z!4oSKo]
+004d84bb	ascii	,loXa6?U
+004dc7f9	ascii	gRaQhrK >
+004df483	ascii	TmfH,Ss\
+004e0ad2	ascii	}ySp|S.Otf Z^)K8
+004ebbf1	ascii	IDAT?\=f
+004f37dd	ascii	:#PrGU4a
+004f6f51	ascii	pIAT5f9`'
+004f9f59	ascii	>vVNn,l}
+004ffd1f	ascii	mRuSJA-3
+00500e6c	ascii	]8e<qpyG
+00501d1e	ascii	Jhanl4>=
+00509207	ascii	QlIJ xRG
+0050d392	ascii	1`Dh%eSzY
+00510853	ascii	2fGvNwRF
+0051ba3c	ascii	AjRrYa!65
+005215df	ascii	9P+oI&ygke
+00523613	ascii	TqzA%(f;
+005242b9	ascii	l2BkxCB^jP
+00525a23	ascii	ds~%jtad
+005279b1	ascii	d"FF`UxIi{W
+0052a4db	ascii	 mTC7Rjo
+0052c14f	ascii	Aok5&Zfn
+005301a0	ascii	?S8LFwmx@
+00535865	ascii	}b/]YJPXv
+0053607c	ascii	dzuiYP`$=x
+00536ec1	ascii	N=SIKCoZ
+00537106	ascii	rBif^*]*i
+0053f0e5	ascii	=JJ]6dqUZ
+0053f15d	ascii	n=rTRa],T
+005426e5	ascii	]/%LURiF
+0054a439	ascii	06!tKxGL
+0054efe6	ascii	(:aYAETb&
+00550514	ascii	2JUfVrN[r
+00551525	ascii	MXfgy[+p
+00553e3b	ascii	A8YhPrLtr
+00559e85	ascii	IDAT*q03D
+0055aed7	ascii	>!Kc+iwwXG
+0055ebec	ascii	+iYTS("U
+0055ec40	ascii	u6)BvRzx
+0056345b	ascii	m>#kyEe1S%
+00566945	ascii	dyixr\y$
+00567cb0	ascii	]p>fOBPI
+0056db21	ascii	SPjP/&gW
+005730bf	ascii	c 2eMvH$go
+00573f3a	ascii	k lxf^rmu
+00582a7b	ascii	)iV:hytx7P
+00585045	ascii	lSDHlC[c
+00590fbc	ascii	IGNd]i2X
+00592831	ascii	5Vmri/vKkHb\
+00596b0a	ascii	KJvR/A6O
+0059a005	ascii	IDATn631
+0059b84e	ascii	*IneRd8U$
+005a3733	ascii	\Fis_IyG
+005ae5d1	ascii	Eb+bGlX75[
+005affd8	ascii	Vf?@9expY
+005b21b2	ascii	8csNwv#XU
+005b53b7	ascii	Mx>;RUdW
+005b9e42	ascii	}Np7bfSU
+005bb5aa	ascii	WWi16WE}ZZey
+005c32ed	ascii	DD>yiADi
+005c4223	ascii	#0%eQdO7T
+005c7f8a	ascii	7aLlc/MH
+005c8c73	ascii	h=$KQSSt
+005cf3be	ascii	%msby}IWE
+005d867a	ascii	K@,fJRlb3xR
+005db362	ascii	PK4LYyvcrx
+005dddf3	ascii	uuNDp]P1
+005decdb	ascii	r&ehWt00
+005e0087	ascii	LkCMMm&[X_
+005e1801	ascii	&Q\KTjWA8
+005e369a	ascii	gpZQQG5;s
+005ef4c7	ascii	W(NegJs>
+005f48fc	ascii	1k}i^oIBe
+005f580c	ascii	:lwnN2"y
+005ffab0	ascii	g1f-rnqA
+006028c4	ascii	/\q JQYZ4a
+00605060	ascii	OVD[MedL
+0060ce19	ascii	C&zdUb ;
+006142e1	ascii	IDAT9RW6
+0061c786	ascii	F$uivu_"
+00634a63	ascii	HEIhm%ZnA
+00635149	ascii	ok&\@cEPuc
+00635e93	ascii	}2nMsi`O
+0063fc06	ascii	0utyNmgjL
+0064b619	ascii	GqaQ'XPI
+0064d43b	ascii	VxTagK!"z
+0064ead5	ascii	>qMnV:{{B
+0064eb83	ascii	p$aKDX7*u
+00652551	ascii	&[b4Vcmt
+00654b9c	ascii	N_pSll03
+00659c82	ascii	fefW%NXDpp
+0065cb24	ascii	p>i=lluEm/
+0065cb81	ascii	NEuVl7&V;
+00672bdb	ascii	UnrwcJb:m(
+006750d5	ascii	joFb.P7!
+00677fc4	ascii	nqUl]orj
+00685cc5	ascii	Kld?Kj-8XfM>C
+00686980	ascii	bHd?JyK&[
+006880e2	ascii	%~Khy<RFh
+006891d9	ascii	t"MNoz#*L
+0068daad	ascii	sTgkEE3[a
+0068fd5d	ascii	nV$nBmJ 
+00690c5a	ascii	GqezWo[(7
+006928fe	ascii	LxP35zUy
+006958c9	ascii	[DNMdwgD
+00695bf1	ascii	RVmFp|pk8
+00698760	ascii	1MvoQWO?
+006a1dfb	ascii	(lvabJX2
+006ab001	ascii	YLqI"'4Id
+006abbb8	ascii	VCuI1vYW
+006b013c	ascii	VK)4WuJd
+006b553b	ascii	0\$uUcGr
+006b7dc4	ascii	QKf7Kcws
+006bceed	ascii	_M+Sg1|fQuT<
+006bdef7	ascii	eql9ztcY
+006be614	ascii	<Ej77Qord
+006c00d8	ascii	aAObU@jl
+006c8e57	ascii	{OPCTg4-
+006ca3c5	ascii	y,1lFECU,
+006cf81c	ascii	b<ernVID;
+006d05d4	ascii	hhlYbOR6
+006d46f7	ascii	SvHXTe`*1
+006d4b8f	ascii	@MTFT+gx
+006d619b	ascii	)~]fbSlKo
+006de4a5	ascii	;S'Og0lDcm
+006df790	ascii	htHO~]9OLG
+006eadfb	ascii	4GmqRo3}q>cD
+006eb0f6	ascii	}Hlhy#T+8
+006ecf3d	ascii	zyUBOAy+7`l?
+006f8c5b	ascii	n(tSW]lMa
+00700fd0	ascii	FgsF3llp
+007036a8	ascii	VK]bVzfNs
+0070a06c	ascii	"I)kz:exINh
+0070e253	ascii	rUuwuuC4xI
+00713172	ascii	tcMly'PQ
+00716710	ascii	e1oVJFRJaG
+00717804	ascii	6*<MtXu0H
+0071b500	ascii	beaW%jETE
+007253b3	ascii	h>l7AoRG
+0072d200	ascii	gsUt8*2X
+00730a74	ascii	[u8-sZia!
+0073514e	ascii	LdeH[WR)
+0073d338	ascii	}U57ojJV
+007422ab	ascii	,nZOEK6H$2
+00742313	ascii	d/RwhC^z
+0074405f	ascii	LUPS3Cft
+00746f18	ascii	0gI%0iflW
+0074777f	ascii	:Uxlg{bG
+0074e49f	ascii	'M$Zl0jqhPvz$2
+0075073f	ascii	1iSZLU &
+00767370	ascii	7urN<vLw 
+00769941	ascii	rMiH%wXnH?
+00794527	ascii	1KpLCW.'
+007953c4	ascii	q}VJCZ!:Sh'
+00795b88	ascii	vV}vUUA#\
+0079ba44	ascii	0FAKAmK6
+0079d76d	ascii	rY09\nhmul
+0079ea39	ascii	T^LbEG`7
+0079ea55	ascii	1@oWWazZH
+007a6ded	ascii	ilzSCL%~8_
+007b8959	ascii	{q\CqoXV
+007b9550	ascii	BiNG`| Yh_S
+007c0554	ascii	=EvwyMt^
+007c4581	ascii	b=MnFsa`
+007c7e05	ascii	{VNOb$#VRk>
+007d0306	ascii	UxsU;XH3
+007e1ca0	ascii	F8<ilLfw[
+007e46a9	ascii	@zIBCrtF
+007eeb70	ascii	U[YyEv{H
+007f0b8a	ascii	|>nkmxS#
+007f1b12	ascii	tw^tJCl[|
+007f8948	ascii	G1Edtj!9
+007f95b7	ascii	}VZ8_tsmD
+00801505	ascii	BuSYGW'lb
+008025d0	ascii	Sf.IkOAK6
+008036a9	ascii	]GlJEC(_x
+0080caea	ascii	czOX~<#Q
+0081762b	ascii	y!}iQEbq<
+0081af05	ascii	IDATT=^ T
+0081af1a	ascii	2jjLM9T$P
+0081edb3	ascii	PxNWG!5h
+008207ab	ascii	z1#VBGUL
+0082945c	ascii	 ~cVsW=z
+008297ef	ascii	Hnca=g7N
+0082be7f	ascii	>=PkXc"q
+0082c4ed	ascii	-FzCN{2h&
+00834a01	ascii	b%}bszrl
+0083885b	ascii	^Z?yq%@6piBq
+0083d15f	ascii	z:zsTr6C
+00846861	ascii	bAflM4$25
+0084883f	ascii	qD1TEwdKa
+00849214	ascii	vDYDE07uA
+0084ac9f	ascii	hoB7y]XKg
+0084c070	ascii	1fs&&ozxQei
+0084f28d	ascii	vtBZf*8n
+008544a8	ascii	S2IUrBB;-(
+008597ed	ascii	Cxj>arrm
+0085d79c	ascii	D'NEaET4
+0085f65e	ascii	ryz0yRhr}J
+0087512c	ascii	5AHhS8K-
+0087578d	ascii	[.zeETu3
+0087fbe4	ascii	G\MyvO|7
+008814b7	ascii	fJan~]H)
+00882273	ascii	:qPlq8ZL/
+00882a01	ascii	dEKh,]/O
+0088332f	ascii	E>(TqKoq
+0088a5e8	ascii	Pkmlc,W4{
+0088e93a	ascii	yUijle@S9
+0089458f	ascii	bvhW:Gn|>_
+0089d8f7	ascii	sPl<<Ghs
+008a0e3e	ascii	/1CbWfQi
+008a1b8f	ascii	ylD`mek0
+008b2e36	ascii	QUcf<|Wczq
+008b346f	ascii	W>d)iXUq
+008b5124	ascii	Y`p-idQg%
+008b6c89	ascii	<n>~uerB
+008c32e5	ascii	SOJ5 txyJ
+008d064e	ascii	jlGg6=@FL
+008db762	ascii	]UEVAw69~
+008dfaec	ascii	n5IMyb6\_
+008e2fc5	ascii	{E\CgXa4
+008eba4a	ascii	PYtM<j,~QwK
+008ed3e1	ascii	xfKGRv1Lb
+008edd0f	ascii	r,h/BnML
+008f288c	ascii	VcwHt'|T
+008f4e24	ascii	0dYbh7kr
+008f8ec3	ascii	V/oBIU|}
+009029c7	ascii	NYpS,o^]
+00907a07	ascii	8YbmS>ix
+0090b114	ascii	u2zSV>qJm
+0090d0a3	ascii	KKp=naCcdhe{b
+0090dcf3	ascii	!$vOMv(H
+0092fa6f	ascii	>mW^ymJtD
+00938ceb	ascii	3hI4Wxad'
+0093ab0d	ascii	[algf~l,
+0093cc70	ascii	?ANI2VfF
+009515cb	ascii	jBaB:gl{
+00959eeb	ascii	8<dFkvRYut
+00959fde	ascii	CTN]mSL`
+009636b5	ascii	IDAT%bzo
+00966ac5	ascii	QzFI%kYW!+hkB(:
+0096a51f	ascii	SYVn7 2M
+0096b6e5	ascii	IDAT4ljE
+0096c30a	ascii	"vuvhg&.
+0096d886	ascii	'^OkYVG=E
+00974729	ascii	VpRe6GG,
+009793e5	ascii	&qEjS7E8
+00979f8e	ascii	<ZFUNrcr
+00986f4b	ascii	CiCCPICC profile
+009879a8	ascii	Adobe ImageReadyq
+0098ff4d	ascii	M#iTIQ'H
+0099119d	ascii	Xcov*N5Q[|
+0099dc96	ascii	V:49FKXbX
+009aa14e	ascii	AU]UQqk*9V
+009aa9fc	ascii	GqgE@vUK<
+009afb06	ascii	!FMZy`f"_mt
+009b4faa	ascii	xNz izMa.
+009bd75e	ascii	M=+#DfnwMe{
+009bfba1	ascii	J>OEFim"y
+009c30ea	ascii	%lCoZ_w'4V
+009c48e2	ascii	FbIv4~YWV
+009cba8d	ascii	.osqL'_Eyl~
+009cd3ce	ascii	s|wAbd]9
+009ce813	ascii	oDil}J9%
+009cfd8d	ascii	w=5v>SvmL
+009d33c4	ascii	GJKp)\zG"
+009d49c2	ascii	KCV'T- DAE
+009de04d	ascii	!x)PCKY_/
+009e2859	ascii	ZJTs}bY"9
+009eec0d	ascii	zlv\qKG1
+009f7888	ascii	nIsA471y
+009f7f18	ascii	4wp=CCAk
+009f8109	ascii	mtln4Z6?
+009f82be	ascii	6P(^WXYw
+009f9126	ascii	41ArleS=
+00a03dd1	ascii	6ofUg^iD9
+00a04ae3	ascii	+5}xiaCi<P
+00a0ec9b	ascii	M/uzqvh4
+00a1adf8	ascii	u~@SJcB$f
+00a1c159	ascii	XC6.FjXy
+00a1db81	ascii	@uBUfe.v
+00a1fb2f	ascii	?pAl/mMY
+00a20e19	ascii	f2[AClll
+00a21a92	ascii	LQ^8lioj
+00a2551e	ascii	D6{uiIDE
+00a26a55	ascii	BpDSH*"T
+00a2af18	ascii	<]ZyO)!sFe
+00a2c98f	ascii	J>uJCd?g
+00a30423	ascii	;f vmNuB
+00a3226b	ascii	]qJv}fML
+00a3b87f	ascii	bThd63|h1
+00a4743a	ascii	UoOMA3$f
+00a485d3	ascii	3;5oArRg
+00a4869e	ascii	[MpAZIzj
+00a48abb	ascii	7~AoKq2l
+00a4aae2	ascii	GnC4(cnH:
+00a4ce20	ascii	,jnjOM\R
+00a55d9a	ascii	Jntr$OY=
+00a56efb	ascii	4tNCid.M)9
+00a578f8	ascii	$nkXSs]y
+00a57ed6	ascii	7NrXpA-Y
+00a5a4e6	ascii	2vjIA$Bkh
+00a5a7dd	ascii	>t^FGUHi-
+00a5c300	ascii	hbD3MIw!
+00a61413	ascii	tZTQ/g{3
+00a628b9	ascii	xbph)AA#7
+00a63956	ascii	tEX2DMH[
+00a6b78e	ascii	%5xAlc\4A
+00a6e4b7	ascii	pInw]grB(
+00a71628	ascii	%AGsww*7C
+00a76eeb	ascii	KLCl_m5'
+00a79055	ascii	XTLy6NX2
+00a7a12a	ascii	'aDbPPK]
+00a7f70b	ascii	/%3]Khxrl
+00a81af7	ascii	K7<9JpfT
+00a8480e	ascii	rJpS5WJ7
+00a89e02	ascii	>8^LEUGLC
+00a94d1e	ascii	pE<pqlmz
+00a9719e	ascii	<]dbBxh`
+00a9bf24	ascii	<LyIhbY-
+00aa035f	ascii	xtN0Mtk6
+00aa4b64	ascii	&GJY\fLDD
+00aa505b	ascii	JXAutK'^
+00ab46ed	ascii	!?z\atHe
+00ab6b19	ascii	T\i0iCBO
+00ab8057	ascii	ZSHoM_wc
+00abb222	ascii	@U{FZkV-
+00abb511	ascii	!!vyrH%D)k
+00abd3ff	ascii	&=e]hveq
+00ac2266	ascii	VDjohi6E3
+00ac234c	ascii	@%wbqVot*
+00ac3fb0	ascii	ft3PKYE^
+00ac734b	ascii	E`EmnrR1
+00acc051	ascii	Str;UvM[
+00acd36f	ascii	}eNor^3v
+00aced97	ascii	Yf[KKqa&
+00ad20a9	ascii	UiNP/.E+r>
+00ad22f7	ascii	h5T9tmqI&
+00ad2ce4	ascii	v,?IaOu6
+00adbc4c	ascii	P]4!itTN
+00add0c9	ascii	DQg IHeh
+00add9d2	ascii	/Qet-bofZ
+00ae2fee	ascii	<)kMhC>I
+00ae4b6c	ascii	3h#enB"BUp
+00ae77f7	ascii	6#v8CxuG
+00ae91be	ascii	xFJsTb@hJ
+00ae9b6a	ascii	jzzxftB1
+00aeabbb	ascii	cF~:myhD$
+00af6372	ascii	-B:a5hojr1c+G
+00af8c10	ascii	fnprF\`q
+00afc631	ascii	(no_name)
+00afc640	ascii	S_TARGET_OUTPUT
+00afcb84	ascii	vs.texCoord2d
+00afd0da	ascii	S_VERTEX_ID
+00afd0f4	ascii	S_POSITION
+00afd2e0	ascii	main.texCoord2d
+00afee32	ascii	T1Pq{bobw
+00b044bd	ascii	Wggg[yyyTppp
+00b0581d	ascii	4wqqYD[z
+00b06620	ascii	3Nkkk/HKKC
+00b070c6	ascii	Q[P>CRRR
+00b07913	ascii	mA)nsss/
+00b07af1	ascii	M8QQQ{lmm{DN
+00b07e74	ascii	]XXx[TTT
+00b089cc	ascii	RRRF(6UVV&HJJ"
+00b08d15	ascii	TSS#]pDDDx}
+00b0916a	ascii	baa1LTTT
+00b09189	ascii	V]]]}rrrRK
+00b0996b	ascii	DGGO533C
+00b0a8c0	ascii	8LUUU_PPP 77
+00b0a970	ascii	+DDDT8ex
+00b0ad9b	ascii	R:0dKII!=
+00b0b31a	ascii	KG333gvPf
+00b0c196	ascii	hJJJ:chhH)#
+00b0c9cc	ascii	%wWWWR2:
+00b0e3e8	ascii	tYXX8 .TYY
+00b0ef9b	ascii	aQQQc<y8
+00b0f019	ascii	.NJJB:=av
+00b0f2b8	ascii	L[[[gzzz
+00b0f3c6	ascii	f[%%%EVVV
+00b0f727	ascii	uggg_SVVf
+00b0f80c	ascii	x0=EEEAP
+00b0f86b	ascii	9XNNn|aaa;
+00b0fdc3	ascii	cVZZz@TT
+00b0ff9f	ascii	#bgMLL\0l
+00b101da	ascii	m666RgggmYYY
+00b1030d	ascii	laooo+**:
+00b103fc	ascii	cq3xnoo/
+00b10523	ascii	IOOwVUU]
+00b10c46	ascii	'@&ibb2FOO
+00b112f5	ascii	o=cccgkii
+00b11424	ascii	>JOOwQUUud
+00b120b2	ascii	u@,MWWw"#
+00b12150	ascii	I!#8dee]VQQAr
+00b12f79	ascii	3eddFspp
+00b13745	ascii	"]IGGG{hhh
+00b13b8f	ascii	ZZZ*rss_
+00b13f7e	ascii	O@GGgTeee
+00b14430	ascii	@C%SSSSx
+00b145b4	ascii	/kq>'%Qkkkuzzz
+00b14f9d	ascii	577wTPP0jooo
+00b159da	ascii	B!oyyyzw%
+00b15ac7	ascii	WUUUwal\
+00b16253	ascii	pUUUs999
+00b1626b	ascii	'[CCC^aaa
+00b171d9	ascii	REEE5---m
+00b17781	ascii	yBBBJ%%%
+00b179eb	ascii	ruuu_EEE
+00b18318	ascii	SDBgd4]d
+00b18619	ascii	"1A4Xqqq
+00b1898b	ascii	/bbbLJ"d
+00b1a6ae	ascii	)Zr\IIITccc
+00b1a747	ascii	VUU%ikko
+00b1ad19	ascii	Q>?jDnnn
+00b1b2e6	ascii	rrrV---5III7
+00b1bfd7	ascii	Z^UUuV\\
+00b1c1ff	ascii	#gdd\VSSs
+00b1c4f1	ascii	abWWW7ee
+00b1ce08	ascii	chhh]QQQ
+00b1d647	ascii	5F<AEfnn>UNNN)///
+00b20f73	ascii	Z_ZWvSq2E
+00b212f5	ascii	<,S56vIFQ
+00b3a5b8	ascii	[SceLibc] 
+00b3b330	ascii	Service unavailable

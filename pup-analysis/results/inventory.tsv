@@ -1,0 +1,45 @@
+relpath	size	sha256	entropy	format	summary
+PS5UPDATE1.PUP/11_titania.bls	21249024	1c6493acec18c3c8895c1406b3e170a05c9bdefa668ae65ab3c5034fe073ee60	7.9948	bls2	BLS2 v3 files=15 blocks=41502
+PS5UPDATE1.PUP/12_version_name.xml	134	bb03627502af41a2b802d4907aaa3f779b223e5a3b11cef1ca471ce4fa1c2853	4.765	text	text
+PS5UPDATE1.PUP/14_eap_kbl.bin	358400	3f8a45e82c3d3ef995b4aa43ce42f45fedbc32535bc0728d73bb0f5567e2c50a	7.9517	eap	EAP kind=0xff0200 hdr=10240 body=348160 ver=None code=None
+PS5UPDATE1.PUP/15_bd_firm_info.json	424	60c3a8686bf43b0605f9725c41993ba21398a93edf032e00c8298aadb32cc5a3	3.7959	text	text
+PS5UPDATE1.PUP/16_emc_salina_c.bls	477696	5daba716925209f7f7b8686ddee5cb459f33a6c3f5c15468a5f0a8c23c90c848	7.9985	bls2	BLS2 v3 files=2 blocks=933
+PS5UPDATE1.PUP/17_floyd_salina_c.bls	240128	65c51aa8990f1cac3ce1fa6aab4350f44c1c099f3b47336f2bc105f06ac5eff0	7.9984	bls2	BLS2 v3 files=2 blocks=469
+PS5UPDATE1.PUP/18_usb_pdc_salina_c.bls	47616	cdb7d84b0fdceb57f168b53858d31127d3d80a9d6c43bf855b90ba6003d891da	6.5031	bls2	BLS2 v3 files=2 blocks=93
+PS5UPDATE1.PUP/1_eula.xml	2191045	ef4451de37ad41be300d957aabd28cba2a293b57baea02852af597468492b282	6.2847	text	text
+PS5UPDATE1.PUP/20_emc_salina_d.bls	477696	45e0a21b57ed8aeb3b1b9ed44b8403c041553a6dc8877cd33a47d641b8a453c3	7.9985	bls2	BLS2 v3 files=2 blocks=933
+PS5UPDATE1.PUP/21_eap_kbl_2.bin	358400	44086b32ff332ade6baaebe39d1ae2c9b5f53bbc55a003989462437b8652d48d	7.951	eap	EAP kind=0xff0200 hdr=10240 body=348160 ver=None code=None
+PS5UPDATE1.PUP/22_font.zip	10627489	c15d609b1dbaf820b48e11acf305c1cde7ad933f86d06926b881c646cc6cd636	7.9993	zip	zip entries=2
+PS5UPDATE1.PUP/22_font/DFHEI5-SONY2022.ttf	8393676	3f6631e092dfaf223a25cd3ac2f92902b4d6b7caaea04740c426088b2629edaf	6.7196	font	font names=['*FNV', '%)-5', '*.26']
+PS5UPDATE1.PUP/22_font/SIE-EmojiStyle-PS5.ttf	6701216	94240cfcab350e245cb03a343948fc0d25eb7370e7d69f5ab45ff463c602cc03	7.7495	font	font names=['<#*9', 'Copyright ', ' 2024 Sony Interactive Entertainment Inc.SIE-EmojiStyleRegularSIE-EmojiStyle RegularVersion 1.000']
+PS5UPDATE1.PUP/259_oberon_sec_ldr_c.bin	443136	089a3a36fe173b71854977975d78be4457af4055f1ea1e3d247ec95f7687d31e	7.9996	secldr	sec_ldr hdr=1024 body=442112 flag_f0=0x80
+PS5UPDATE1.PUP/260_oberon_sec_ldr_d.bin	443472	0918f6b665aac605f2d180ac24a67114f2168f0093cbf36a3348ec07db709d1e	7.9995	secldr	sec_ldr hdr=1024 body=442448 flag_f0=0x80
+PS5UPDATE1.PUP/262_oberon_sec_ldr_f.bin	443472	5697e2f60d1eb803d09fa1a92a4960e66124c020b0c089c932e031b5884c0f77	7.9995	secldr	sec_ldr hdr=1024 body=442448 flag_f0=0x80
+PS5UPDATE1.PUP/2_updatemode.self	11776836	5914c6bdf93e73dc56c0373cd95b623d2f39aa8e0051f8deb635827055414332	7.8299	elf/self	ELF/SELF type=0xfe00 machine=0x3e phnum=6 self=True
+PS5UPDATE1.PUP/4_mbr.bin	512	5504133f0eafab4406048b75c3e966b007a806e4dd2b6c52b296b0d3fd1ff2ca	0.8385	raw	raw
+PS5UPDATE1.PUP/5_kernel.bin	32699392	f72c6b0dcff3b00d4c1dafa7f8754dddf4313a3e5b45f42c9c7a61bb038a217d	8.0	kernel-layer2	kernel-layer2
+PS5UPDATE1.PUP/dev/513_wlanbt.bin	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	0.0	raw	raw
+PS5UPDATE1.PUP/dev/515_ssd0.system_b	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	0.0	raw	raw
+PS5UPDATE1.PUP/dev/516_ssd0.system_ex_b	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	0.0	raw	raw
+PS5UPDATE1.PUP/tables/16_for_5.img	2016	1b064b1112ab5132606f3de937d5a867afce7d325981ed7b21c0dd1f73b01bd3	7.9005	pup-table	table hash32 blocks=63 owner=5 bs=[524288]
+PS5UPDATE1.PUP/tables/18_for_14.img	40	1977efa1773de55c24595b9bf6cacc0255763bd5703c18e4df56fc8549e54c68	4.9317	pup-table	table hash32+info8 blocks=1 owner=14 bs=[524288, 1048576, 2097152, 4194304]
+PS5UPDATE1.PUP/tables/20_for_21.img	40	38df712c9c8d1d8976d1a06f108fe9ac6999e666f3d1560652e4df4759a91cf4	4.8817	pup-table	table hash32+info8 blocks=1 owner=21 bs=[524288, 1048576, 2097152, 4194304]
+PS5UPDATE1.PUP/tables/22_for_11.img	1640	c829a12619e6c3bca905cde697b21260a0f24044a8d1641a7648cf18cce21905	7.5643	pup-table	table hash32+info8 blocks=41 owner=11 bs=[524288]
+PS5UPDATE1.PUP/tables/28_for_513.img	120	7a79db242d0652be2d7a3087d44dc2aba37d1b10a8f07d35c658a3f141bc5298	6.2025	pup-table	table hash32+info8 blocks=3 owner=513 bs=[524288]
+PS5UPDATE1.PUP/tables/2_for_1.img	200	fdc5aa0293db2dcebca9d045e9f94abf33acaf0fa987130afb723469e3e1fb5c	6.6843	pup-table	table hash32+info8 blocks=5 owner=1 bs=[524288]
+PS5UPDATE1.PUP/tables/30_for_515.img	36640	96a1228c749212a446305df87a73e2e0d4610501509fd88f896b4ce935913035	7.7869	pup-table	table hash32+info8 blocks=916 owner=515 bs=[524288]
+PS5UPDATE1.PUP/tables/32_for_516.img	92480	0ed99b545f95aff5eac5365f86ec3ac7ff25aa79fcc3780f190a3aa19fe39aa7	7.7476	pup-table	table hash32+info8 blocks=2312 owner=516 bs=[524288]
+PS5UPDATE1.PUP/tables/4_for_12.img	40	f41ea6f964ba2331255ad8efffd3b9aa88de36dbbbc922009be5e65ace47ad4b	4.8306	pup-table	table hash32+info8 blocks=1 owner=12 bs=[4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 4194304]
+PS5UPDATE1.PUP/tables/6_for_22.img	840	b243a7fa14490b089ca498d7e493e2759415237af060943973da6dd85ffd2a51	7.2018	pup-table	table hash32+info8 blocks=21 owner=22 bs=[524288]
+PS5UPDATE1.PUP/tables/8_for_2.img	736	f8391d46f987a01a49abcd520d2ff1b685844ab7ea7c73fe8c1510dbc3d0a48d	7.7129	pup-table	table hash32 blocks=23 owner=2 bs=[524288]
+PS5UPDATE1.PUP/unknown/263.img	442464	57a33b44324523ea77dacfe36f8d16cd1acf2467a79fe31719c96fd213a369e4	7.9995	secldr	sec_ldr hdr=1024 body=441440 flag_f0=0x80
+PS5UPDATE2.PUP/12_version_name.xml	134	bb03627502af41a2b802d4907aaa3f779b223e5a3b11cef1ca471ce4fa1c2853	4.765	text	text
+PS5UPDATE2.PUP/1_eula.xml	2191045	ef4451de37ad41be300d957aabd28cba2a293b57baea02852af597468492b282	6.2847	text	text
+PS5UPDATE2.PUP/22_font.zip	10627489	c15d609b1dbaf820b48e11acf305c1cde7ad933f86d06926b881c646cc6cd636	7.9993	zip	zip entries=2
+PS5UPDATE2.PUP/2_updatemode.self	11776836	5914c6bdf93e73dc56c0373cd95b623d2f39aa8e0051f8deb635827055414332	7.8299	elf/self	ELF/SELF type=0xfe00 machine=0x3e phnum=6 self=True
+PS5UPDATE2.PUP/dev/519_ssd0.preinst	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	0.0	raw	raw
+PS5UPDATE2.PUP/tables/10_for_519.img	22400	5fbc388c48ac07f17bf3bf571223e87b0c6a953fd962d7d060efbebbe4cf8784	7.5925	pup-table	table hash32+info8 blocks=560 owner=519 bs=[262144]
+PS5UPDATE2.PUP/tables/2_for_1.img	200	c00181ae0120c79ab325d82490ae7e3078816b4fee6103c25396c6f8e05d2105	6.7331	pup-table	table hash32+info8 blocks=5 owner=1 bs=[524288]
+PS5UPDATE2.PUP/tables/4_for_12.img	40	f90a707f90e57a6e970606f55e62ed7ec9759720341212527107676a812b4fe5	4.8306	pup-table	table hash32+info8 blocks=1 owner=12 bs=[4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 4194304]
+PS5UPDATE2.PUP/tables/6_for_22.img	840	36d7ab385faed4eb4ed70f04634efcf5d824a6d8dabc3ac88f7ee80be63a931b	7.2531	pup-table	table hash32+info8 blocks=21 owner=22 bs=[524288]
+PS5UPDATE2.PUP/tables/8_for_2.img	736	48dca9d9fc6e19ab49ab2d7468d6e8c1344809c56e29fa70fdd52b4b2451950b	7.7248	pup-table	table hash32 blocks=23 owner=2 bs=[524288]

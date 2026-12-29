@@ -1,0 +1,248 @@
+﻿
+#### show:0x419780-0x419a80 0x419780..0x419a80
+  0x419780: push     rbp                                        
+  0x419781: mov      rbp, rsp                                   
+  0x419784: push     r15                                        
+  0x419786: push     r14                                        
+  0x419788: push     r13                                        
+  0x41978a: push     r12                                        
+  0x41978c: push     rbx                                        
+  0x41978d: sub      rsp, 0x28                                  
+  0x419791: mov      r13, qword ptr [rip + 0xfbb80]             ; ->0x515318
+  0x419798: mov      r12, r9                                    
+  0x41979b: mov      r15d, ecx                                  
+  0x41979e: mov      r14, rdx                                   
+  0x4197a1: mov      rax, qword ptr [r13]                       
+  0x4197a5: mov      qword ptr [rbp - 0x30], rax                
+  0x4197a9: test     r8b, r8b                                   
+  0x4197ac: je       0x4197dd                                   
+  0x4197ae: mov      eax, r15d                                  
+  0x4197b1: lea      rdx, [rbp - 0x48]                          
+  0x4197b5: xor      ebx, ebx                                   
+  0x4197b7: mov      qword ptr [rbp - 0x48], rax                
+  0x4197bb: mov      qword ptr [rbp - 0x40], r14                
+  0x4197bf: mov      qword ptr [rbp - 0x38], rsi                
+  0x4197c3: mov      esi, 0x80186111                            
+  0x4197c8: xor      eax, eax                                   
+  0x4197ca: call     0x45dc10                                   
+  0x4197cf: test     eax, eax                                   
+  0x4197d1: js       0x419814                                   
+  0x4197d3: mov      rax, qword ptr [rbp - 0x40]                
+  0x4197d7: mov      qword ptr [r12], rax                       
+  0x4197db: jmp      0x419849                                   
+  0x4197dd: mov      ecx, r15d                                  
+  0x4197e0: mov      rdx, r14                                   
+  0x4197e3: call     0x461a10                                   
+  0x4197e8: mov      qword ptr [r12], rax                       
+  0x4197ec: xor      ebx, ebx                                   
+  0x4197ee: test     rax, rax                                   
+  0x4197f1: jns      0x419849                                   
+  0x4197f3: mov      rax, qword ptr [rip + 0xfbd46]             ; ->0x515540
+  0x4197fa: mov      rbx, qword ptr [rax]                       
+  0x4197fd: call     0x45df10                                   
+  0x419802: mov      ecx, dword ptr [rax]                       
+  0x419804: mov      rdi, qword ptr [rip + 0xfbb1d]             ; ->0x515328
+  0x41980b: lea      rsi, [rip + 0x87b4b]                       ; "[SieUpdater] FirstImgReader::%s pread error %d %#lx %lu"
+  0x419812: jmp      0x419833                                   
+  0x419814: mov      rax, qword ptr [rip + 0xfbd25]             ; ->0x515540
+  0x41981b: mov      rbx, qword ptr [rax]                       
+  0x41981e: call     0x45df10                                   
+  0x419823: mov      ecx, dword ptr [rax]                       
+  0x419825: mov      rdi, qword ptr [rip + 0xfbafc]             ; ->0x515328
+  0x41982c: lea      rsi, [rip + 0x8716d]                       ; "[SieUpdater] FirstImgReader::%s ioctl error %d %#lx %lu"
+  0x419833: lea      rdx, [rip + 0x9c7b2]                       ; "readDevice"
+  0x41983a: mov      r8d, r15d                                  
+  0x41983d: mov      r9, r14                                    
+  0x419840: xor      eax, eax                                   
+  0x419842: call     rbx                                        
+  0x419844: mov      ebx, 0x80180200                            
+  0x419849: mov      rax, qword ptr [r13]                       
+  0x41984d: cmp      rax, qword ptr [rbp - 0x30]                
+  0x419851: jne      0x419864                                   
+  0x419853: mov      eax, ebx                                   
+  0x419855: add      rsp, 0x28                                  
+  0x419859: pop      rbx                                        
+  0x41985a: pop      r12                                        
+  0x41985c: pop      r13                                        
+  0x41985e: pop      r14                                        
+  0x419860: pop      r15                                        
+  0x419862: pop      rbp                                        
+  0x419863: ret                                                 
+  0x419864: call     0x460d20                                   
+  0x419869: ud2                                                 
+  0x41986b: int3                                                
+  0x41986c: int3                                                
+  0x41986d: int3                                                
+  0x41986e: int3                                                
+  0x41986f: int3                                                
+  0x419870: test     rsi, rsi                                   
+  0x419873: je       0x4198ab                                   
+  0x419875: mov      rcx, rdi                                   
+  0x419878: test     rdi, rdi                                   
+  0x41987b: je       0x4198ab                                   
+  0x41987d: mov      rdi, qword ptr [rsi]                       
+  0x419880: test     rdi, rdi                                   
+  0x419883: je       0x4198ab                                   
+  0x419885: movsxd   r9, dword ptr [rcx]                        
+  0x419888: movsxd   rdx, dword ptr [rsi + 8]                   
+  0x41988c: mov      rax, r9                                    
+  0x41988f: sub      rax, rdx                                   
+  0x419892: test     eax, eax                                   
+  0x419894: jle      0x4198ac                                   
+  0x419896: cmp      r9d, 0x64                                  
+  0x41989a: jne      0x4198b1                                   
+  0x41989c: mov      rax, qword ptr [rsi + 0x10]                
+  0x4198a0: mov      r8d, 0x12c00000                            
+  0x4198a6: sub      r8, rax                                    
+  0x4198a9: jmp      0x4198bd                                   
+  0x4198ab: ret                                                 
+  0x4198ac: xor      r8d, r8d                                   
+  0x4198af: jmp      0x4198c8                                   
+  0x4198b1: shl      rax, 0x14                                  
+  0x4198b5: lea      r8, [rax + rax*2]                          
+  0x4198b9: mov      rax, qword ptr [rsi + 0x10]                
+  0x4198bd: add      rax, r8                                    
+  0x4198c0: mov      dword ptr [rsi + 8], r9d                   
+  0x4198c4: mov      qword ptr [rsi + 0x10], rax                
+  0x4198c8: movsxd   rcx, dword ptr [rcx + 4]                   
+  0x4198cc: movsxd   rdx, dword ptr [rsi + 0xc]                 
+  0x4198d0: mov      rax, rcx                                   
+  0x4198d3: sub      rax, rdx                                   
+  0x4198d6: test     eax, eax                                   
+  0x4198d8: jle      0x4198ed                                   
+  0x4198da: cmp      ecx, 0x64                                  
+  0x4198dd: jne      0x4198f7                                   
+  0x4198df: mov      rax, qword ptr [rsi + 0x18]                
+  0x4198e3: mov      edx, 0x12c00000                            
+  0x4198e8: sub      rdx, rax                                   
+  0x4198eb: jmp      0x419903                                   
+  0x4198ed: mov      rsi, r8                                    
+  0x4198f0: xor      edx, edx                                   
+  0x4198f2: jmp      0x411b70                                   
+  0x4198f7: shl      rax, 0x14                                  
+  0x4198fb: lea      rdx, [rax + rax*2]                         
+  0x4198ff: mov      rax, qword ptr [rsi + 0x18]                
+  0x419903: add      rax, rdx                                   
+  0x419906: mov      dword ptr [rsi + 0xc], ecx                 
+  0x419909: mov      qword ptr [rsi + 0x18], rax                
+  0x41990d: mov      rsi, r8                                    
+  0x419910: jmp      0x411b70                                   
+  0x419915: int3                                                
+  0x419916: int3                                                
+  0x419917: int3                                                
+  0x419918: int3                                                
+  0x419919: int3                                                
+  0x41991a: int3                                                
+  0x41991b: int3                                                
+  0x41991c: int3                                                
+  0x41991d: int3                                                
+  0x41991e: int3                                                
+  0x41991f: int3                                                
+  0x419920: mov      qword ptr [rdi], 0                         
+  0x419927: mov      byte ptr [rdi + 0x20], sil                 
+  0x41992b: vxorps   xmm0, xmm0, xmm0                           
+  0x41992f: vmovups  xmmword ptr [rdi + 8], xmm0                
+  0x419934: mov      qword ptr [rdi + 0x18], 0                  
+  0x41993c: ret                                                 
+  0x41993d: int3                                                
+  0x41993e: int3                                                
+  0x41993f: int3                                                
+  0x419940: ret                                                 
+  0x419941: int3                                                
+  0x419942: int3                                                
+  0x419943: int3                                                
+  0x419944: int3                                                
+  0x419945: int3                                                
+  0x419946: int3                                                
+  0x419947: int3                                                
+  0x419948: int3                                                
+  0x419949: int3                                                
+  0x41994a: int3                                                
+  0x41994b: int3                                                
+  0x41994c: int3                                                
+  0x41994d: int3                                                
+  0x41994e: int3                                                
+  0x41994f: int3                                                
+  0x419950: push     rbp                                        
+  0x419951: mov      rbp, rsp                                   
+  0x419954: push     r15                                        
+  0x419956: push     r14                                        
+  0x419958: push     r13                                        
+  0x41995a: push     r12                                        
+  0x41995c: push     rbx                                        
+  0x41995d: sub      rsp, 0x98                                  
+  0x419964: mov      rax, qword ptr [rip + 0xfb9ad]             ; ->0x515318
+  0x41996b: mov      r14, rdi                                   
+  0x41996e: lea      rdi, [rbp - 0xb8]                          
+  0x419975: mov      ebx, edx                                   
+  0x419977: mov      r13, rsi                                   
+  0x41997a: mov      r12, r8                                    
+  0x41997d: mov      r15, rcx                                   
+  0x419980: xor      esi, esi                                   
+  0x419982: xor      edx, edx                                   
+  0x419984: mov      rax, qword ptr [rax]                       
+  0x419987: mov      qword ptr [rbp - 0x30], rax                
+  0x41998b: call     0x414fa0                                   
+  0x419990: lea      rsi, [rip + 0x890d1]                       ; ->0x4a2a68
+  0x419997: lea      rdi, [rbp - 0xb8]                          
+  0x41999e: mov      edx, 1                                     
+  0x4199a3: test     r13, r13                                   
+  0x4199a6: je       0x4199af                                   
+  0x4199a8: call     0x415760                                   
+  0x4199ad: jmp      0x4199bf                                   
+  0x4199af: test     bl, bl                                     
+  0x4199b1: je       0x4199ba                                   
+  0x4199b3: call     0x415770                                   
+  0x4199b8: jmp      0x4199bf                                   
+  0x4199ba: call     0x415070                                   
+  0x4199bf: mov      ebx, eax                                   
+  0x4199c1: test     eax, eax                                   
+  0x4199c3: js       0x419a6b                                   
+  0x4199c9: test     r13, r13                                   
+  0x4199cc: je       0x419a23                                   
+  0x4199ce: mov      al, byte ptr [rbp - 0xa4]                  
+  0x4199d4: lea      rdi, [rbp - 0xb8]                          
+  0x4199db: mov      byte ptr [r15], al                         
+  0x4199de: test     al, al                                     
+  0x4199e0: je       0x419a86                                   
+  0x4199e6: mov      rsi, r13                                   
+  0x4199e9: xor      edx, edx                                   
+  0x4199eb: xor      ecx, ecx                                   
+  0x4199ed: call     0x4157b0                                   
+  0x4199f2: mov      ebx, eax                                   
+  0x4199f4: test     r12, r12                                   
+  0x4199f7: je       0x419a1f                                   
+  0x4199f9: lea      r13, [rbp - 0xb8]                          
+  0x419a00: lea      rdx, [r12 + 0x13]                          
+  0x419a05: mov      rsi, r12                                   
+  0x419a08: mov      rdi, r13                                   
+  0x419a0b: call     0x416340                                   
+  0x419a10: add      r12, 0x26                                  
+  0x419a14: mov      rdi, r13                                   
+  0x419a17: mov      rsi, r12                                   
+  0x419a1a: call     0x4163b0                                   
+  0x419a1f: test     ebx, ebx                                   
+  0x419a21: js       0x419a94                                   
+  0x419a23: mov      al, byte ptr [rbp - 0xa4]                  
+  0x419a29: lea      rdi, [rbp - 0xb8]                          
+  0x419a30: mov      byte ptr [r15], al                         
+  0x419a33: call     0x415780                                   
+  0x419a38: cmp      byte ptr [r15], 0                          
+  0x419a3c: je       0x419a94                                   
+  0x419a3e: test     r14, r14                                   
+  0x419a41: je       0x419a8f                                   
+  0x419a43: mov      rdi, r14                                   
+  0x419a46: mov      esi, 0x7d0                                 
+  0x419a4b: call     0x412070                                   
+  0x419a50: imul     rcx, rax, 0x12c00000                       
+  0x419a57: mov      edx, 0x12c00000                            
+  0x419a5c: mov      rdi, r14                                   
+  0x419a5f: mov      esi, 1                                     
+  0x419a64: call     0x411a90                                   
+  0x419a69: jmp      0x419a8b                                   
+  0x419a6b: test     r12, r12                                   
+  0x419a6e: je       0x419a94                                   
+  0x419a70: lea      rdx, [r12 + 0x13]                          
+  0x419a75: lea      rdi, [rbp - 0xb8]                          
+  0x419a7c: mov      rsi, r12                                   
+  0x419a7f: call     0x416340                                   

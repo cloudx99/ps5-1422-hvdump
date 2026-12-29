@@ -1,0 +1,121 @@
+﻿== TABLE DIFF UPDATE1 vs UPDATE2
+ 2_for_1.img    same_len=200 diff_bytes=160 diff_first32=160.00 diff_rest=0.00
+ 4_for_12.img   same_len=40 diff_bytes=32 diff_first32=32.00 diff_rest=0.00
+ 6_for_22.img   same_len=840 diff_bytes=666 diff_first32=666.00 diff_rest=0.00
+ 8_for_2.img    same_len=736 diff_bytes=731 diff_first32=731.00 diff_rest=143.00
+
+== SAME-NAME FILES ACROSS TREES
+ 12_version_name.xml                      SAME
+ 1_eula.xml                               SAME
+ 22_font.zip                              SAME
+ 2_updatemode.self                        SAME
+ dev/519_ssd0.preinst                     DIFF ('', 'e3b0c44298fc')
+ tables/10_for_519.img                    DIFF ('', '5fbc388c48ac')
+ tables/2_for_1.img                       DIFF ('fdc5aa0293db', 'c00181ae0120')
+ tables/4_for_12.img                      DIFF ('f41ea6f964ba', 'f90a707f90e5')
+ tables/6_for_22.img                      DIFF ('b243a7fa1449', '36d7ab385fae')
+ tables/8_for_2.img                       DIFF ('f8391d46f987', '48dca9d9fc6e')
+
+== SALINA BLS DETAILS
+ 16_emc_salina_c.bls len=477696 files=2 blocks=933
+  [0] C0000001   off=0x200 size=476416 sha=1f7d749608ef78e7 head32=aa f9 8f d4 03 00 55 48 00 02 00 00 00 43 07 00 00 0c 10 00 00 0c 10 00 ff ad be ef ca fe be be tail16=33 37 f4 01 0f 43 47 74 e9 22 30 0c 64 98 c3 21
+      u32s: ['0xd48ff9aa', '0x48550003', '0x200', '0x74300', '0x100c00', '0x100c00', '0xefbeadff', '0xbebefeca', '0xefbeafde', '0xbebefeca', '0xf4f3f2f1', '0xf8f7f6f5']
+  [1] C0008001   off=0x74800 size=64 sha=a8c5d4d8be00f253 head32=01 00 00 00 00 00 00 00 00 00 00 00 1e 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 tail16=00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+      u32s: ['0x1', '0x0', '0x0', '0x1001e', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0']
+ 20_emc_salina_d.bls len=477696 files=2 blocks=933
+  [0] C0000001   off=0x200 size=476416 sha=9ea2108bc4c27fa5 head32=aa f9 8f d4 03 00 55 48 00 02 00 00 00 43 07 00 00 0c 10 00 00 0c 10 00 ff ad be ef ca fe be be tail16=33 37 f4 01 0f 43 47 74 e9 22 30 0c 64 98 c3 21
+      u32s: ['0xd48ff9aa', '0x48550003', '0x200', '0x74300', '0x100c00', '0x100c00', '0xefbeadff', '0xbebefeca', '0xefbeafde', '0xbebefeca', '0xf4f3f2f1', '0xf8f7f6f5']
+  [1] C0008001   off=0x74800 size=64 sha=a8c5d4d8be00f253 head32=01 00 00 00 00 00 00 00 00 00 00 00 1e 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 tail16=00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+      u32s: ['0x1', '0x0', '0x0', '0x1001e', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0']
+ 17_floyd_salina_c.bls len=240128 files=2 blocks=469
+  [0] C0040001   off=0x200 size=115712 sha=61b672e858ffd5f2 head32=47 ab 6b ef 01 00 00 00 00 02 00 00 00 c2 01 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00 00 00 tail16=91 8b bc 4a 9e 3a 4c 8e c6 66 e4 62 ab 19 a0 de
+      u32s: ['0xef6bab47', '0x1', '0x200', '0x1c200', '0x0', '0x0', '0x10000', '0x1', '0xf9f8f7f6', '0xfdfcfbfa', '0x4f3f2f1f', '0x8f7f6f5f']
+  [1] C0040002   off=0x1c600 size=123904 sha=aff63e75522e594f head32=47 ab 6b ef 01 00 00 00 00 02 00 00 00 e2 01 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00 00 00 tail16=6c 69 09 7c 4b ff ea f5 9d fd c4 4b 9b 64 10 96
+      u32s: ['0xef6bab47', '0x1', '0x200', '0x1e200', '0x0', '0x0', '0x10000', '0x1', '0x0', '0x0', '0x4f3f2f1f', '0x8f7f6f5f']
+ emc c==d: False identical bytes 477235 of 477696
+  first diff 0x230, last 0x3ff, count 461
+  c@diff de af be ef ca fe be be f1 f2 f3 f4 f5 f6 f7 f8 46 75 d5 7b ea 45 af 73 34 d6 62 fe b8 9f 82 7c f3 5c 72 e8 bd 32 99 ff e7 e3 6e fb 45 fb f9 8c
+  d@diff de af be ef ca fe be be f1 f2 f3 f4 f5 f6 f7 f8 58 21 8b 21 6c da a0 ae 60 2a d9 51 47 b1 4e 0c 52 53 51 8a 39 50 11 d8 96 a9 72 e9 cb 84 6b 16
+ usb_pdc entry0 nested header words: ['0x32424c53', '0x3', '0x0', '0x2', '0x3e', '0x0']
+   fw name=C0050100 size=30624 first words ['0x3204', '0x0', '0x7790', '0x20001800', '0xff', '0xd1', '0xd7', '0x0']
+    A64  : udf #0x3204; udf #0; udf #0x7790
+    Thumb: adds r2, #4; movs r0, r0; movs r0, r0; movs r0, r0; strb r0, [r2, #0x1e]
+    x64  : add al, 0x32; add byte ptr [rax], al; add byte ptr [rax], al; add byte ptr [rax], al; nop 
+ usb_pdc entry1 nested header words: ['0x32424c53', '0x3', '0x0', '0x2', '0x1e', '0x0']
+   fw name=C0050100 size=14336 first words ['0x20000800', '0x319', '0x319', '0x31b', '0x0', '0x0', '0x0', '0x0']
+    A64  : 
+    Thumb: lsrs r0, r0, #0x20; movs r0, #0; lsls r1, r3, #0xc; movs r0, r0; lsls r1, r3, #0xc
+    x64  : add byte ptr [rax], cl; add byte ptr [rax], ah; sbb dword ptr [rbx], eax; add byte ptr [rax], al; sbb dword ptr [rbx], eax
+
+== SECLDR HEADERS
+ 259_oberon_sec_ldr_c.bin size=443136
+  head 0x00..0x40: e4 db 7c 02 00 04 00 00 b0 00 00 00 00 bf 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 d6 00 38 df 9d be aa 2b e6 f5 22 b9 43 0b 5c 07 dd 2c 06 c9 39 d6 b3 5d b5 26 c2 cd 63 d0 a0 56
+  u32s 0..0x60: ['0x27cdbe4', '0x400', '0xb0', '0x6bf00', '0x0', '0x0', '0x0', '0x0', '0xdf3800d6', '0x2baabe9d', '0xb922f5e6', '0x75c0b43', '0xc9062cdd', '0x5db3d639', '0xcdc226b5', '0x56a0d063', '0x32313022', '0x36353433', '0x61393837', '0x65646362', '0x2266', '0x0', '0x0', '0x0']
+   0000 e4 db 7c 02 00 04 00 00 b0 00 00 00 00 bf 06 00
+   0020 d6 00 38 df 9d be aa 2b e6 f5 22 b9 43 0b 5c 07
+   0030 dd 2c 06 c9 39 d6 b3 5d b5 26 c2 cd 63 d0 a0 56
+   0040 22 30 31 32 33 34 35 36 37 38 39 61 62 63 64 65
+   0050 66 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   00f0 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  body[0x400:0x420]: 5d 2f e1 80 ea d3 c7 ab cb 81 1d 68 89 5e 23 6e e2 03 f4 2c c6 d7 f7 ab f8 18 0a 9a c6 f4 19 32
+ 260_oberon_sec_ldr_d.bin size=443472
+  head 0x00..0x40: e4 db 7c 02 00 04 00 00 b0 00 00 00 50 c0 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 9c cb 3f 57 35 2d bb ac 74 ab ae 83 9f 37 9e 5a 58 33 51 a5 62 a6 20 15 a7 83 bf 13 71 48 a1 e3
+  u32s 0..0x60: ['0x27cdbe4', '0x400', '0xb0', '0x6c050', '0x0', '0x0', '0x0', '0x0', '0x573fcb9c', '0xacbb2d35', '0x83aeab74', '0x5a9e379f', '0xa5513358', '0x1520a662', '0x13bf83a7', '0xe3a14871', '0x32313022', '0x36353433', '0x61393837', '0x65646362', '0x2266', '0x0', '0x0', '0x0']
+   0000 e4 db 7c 02 00 04 00 00 b0 00 00 00 50 c0 06 00
+   0020 9c cb 3f 57 35 2d bb ac 74 ab ae 83 9f 37 9e 5a
+   0030 58 33 51 a5 62 a6 20 15 a7 83 bf 13 71 48 a1 e3
+   0040 22 30 31 32 33 34 35 36 37 38 39 61 62 63 64 65
+   0050 66 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   00f0 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  body[0x400:0x420]: b2 01 de 35 69 dd 2f 2a 91 d5 a8 56 d0 97 32 f7 77 25 1a 07 01 1e 0b bb 57 0a a2 b4 a1 b0 b3 c5
+ 262_oberon_sec_ldr_f.bin size=443472
+  head 0x00..0x40: e4 db 7c 02 00 04 00 00 b0 00 00 00 50 c0 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 4a e0 57 31 c4 45 29 72 57 06 ab 82 45 54 2a c0 42 cc 29 14 65 c7 fc 86 33 76 12 dc 08 0c f7 45
+  u32s 0..0x60: ['0x27cdbe4', '0x400', '0xb0', '0x6c050', '0x0', '0x0', '0x0', '0x0', '0x3157e04a', '0x722945c4', '0x82ab0657', '0xc02a5445', '0x1429cc42', '0x86fcc765', '0xdc127633', '0x45f70c08', '0x32313022', '0x36353433', '0x61393837', '0x65646362', '0x2266', '0x0', '0x0', '0x0']
+   0000 e4 db 7c 02 00 04 00 00 b0 00 00 00 50 c0 06 00
+   0020 4a e0 57 31 c4 45 29 72 57 06 ab 82 45 54 2a c0
+   0030 42 cc 29 14 65 c7 fc 86 33 76 12 dc 08 0c f7 45
+   0040 22 30 31 32 33 34 35 36 37 38 39 61 62 63 64 65
+   0050 66 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   00f0 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  body[0x400:0x420]: d8 d0 2d ae 58 63 6d a7 e8 c5 48 b6 c0 6a d5 b2 04 bf 20 86 16 f3 cb 85 1a e0 32 4a f4 ae 26 9f
+ unknown/263.img size=442464
+  head 0x00..0x40: e4 db 7c 02 00 04 00 00 b0 00 00 00 60 bc 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 d3 cb 08 fd 53 ca f1 b6 bd 71 1b 9f df e6 51 57 c8 4b 2c 4d a5 f3 e8 97 a8 83 ac 6d 8a 0d bf b0
+  u32s 0..0x60: ['0x27cdbe4', '0x400', '0xb0', '0x6bc60', '0x0', '0x0', '0x0', '0x0', '0xfd08cbd3', '0xb6f1ca53', '0x9f1b71bd', '0x5751e6df', '0x4d2c4bc8', '0x97e8f3a5', '0x6dac83a8', '0xb0bf0d8a', '0x32313022', '0x36353433', '0x61393837', '0x65646362', '0x2266', '0x0', '0x0', '0x0']
+   0000 e4 db 7c 02 00 04 00 00 b0 00 00 00 60 bc 06 00
+   0020 d3 cb 08 fd 53 ca f1 b6 bd 71 1b 9f df e6 51 57
+   0030 c8 4b 2c 4d a5 f3 e8 97 a8 83 ac 6d 8a 0d bf b0
+   0040 22 30 31 32 33 34 35 36 37 38 39 61 62 63 64 65
+   0050 66 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   00f0 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  body[0x400:0x420]: da e7 be 61 ff 13 df e7 b1 8b 89 f0 88 76 88 7d f3 4d 32 f4 ce 83 19 19 50 56 76 84 45 10 4f 3b
+ 260 vs 262 same len, eq bytes: 1994 of 443472
+  header diffs 260/262: ['0x20', '0x21', '0x22', '0x23', '0x24', '0x25', '0x26', '0x27', '0x28', '0x29', '0x2a', '0x2b', '0x2c', '0x2d', '0x2e', '0x2f', '0x30', '0x31', '0x32', '0x33']
+ 260 vs 263 eq bytes: 2074 min len 442464
+
+== EAP KBL
+ 14_eap_kbl.bin sha=3f8a45e82c3d3ef9
+ 21_eap_kbl_2.bin sha=44086b32ff332ade
+ same header 0x10..0x4a0: False eq bytes hdr 9074
+ eq body bytes: 149 of 348160
+
+== MBR
+ words: ['0x796e6f53', '0x65746e49', '0x74636172', '0x45657669', '0x7265746e', '0x6e696174', '0x746e656d', '0x434c4c', '0x5', '0x20000', '0x867f2231', '0x378a6379']
+ strings: [b'SonyInteractiveEntertainmentLLC']
+ nonzero ranges: [0x0,0x21] [0x26,0x3a] 
+
+== EAP sig region summary: bytes 0x10..0x4a0 entropy
+ C3000005  ver=t2.0.100.S.02.0275a000   code=0A80B w4a8=0x2000068 w4ac=1 sig0=582e2420ecd91990 Hsig=7.83
+ C3000006  ver=t2.0.100.S.03.0c888000   code=0A80B w4a8=0x2000068 w4ac=1 sig0=582e2420ecd91990 Hsig=7.85
+ C3000007  ver=t2.0.100.T.00.027f0000   code=0A80B w4a8=0x2000068 w4ac=1 sig0=582e2420ecd91990 Hsig=7.83
+ C3000009  ver=t2.0.100.W.00.027f0000   code=0A80B w4a8=0x2000068 w4ac=1 sig0=582e2420ecd91990 Hsig=7.86
+ C300000A  ver=t2.0.100.K.00.02568000   code=0AZ04 w4a8=0x2000068 w4ac=1 sig0=582e2420ecd91990 Hsig=7.85
+ C300000B  ver=t2.0.100.W.02.02568000   code=0B903 w4a8=0x2000068 w4ac=1 sig0=582e2420ecd91990 Hsig=7.82
+ C300000C  ver=t2.0.100.S.04.025cb000   code=30W04 w4a8=0x2000100 w4ac=2 sig0=582e2420ecd91990 Hsig=7.84
+ C300000D  ver=t3.0.100.H.02.02940000   code=50P00 w4a8=0x2000104 w4ac=4 sig0=ad4fc4c25a23b271 Hsig=7.83
+ C300000E  ver=t3.0.100.S.06.02628000   code=41F06 w4a8=0x2000104 w4ac=4 sig0=ad4fc4c25a23b271 Hsig=7.83
+ C300000F  ver=t3.0.100.K.02.023e0000   code=41F06 w4a8=0x2000104 w4ac=4 sig0=ad4fc4c25a23b271 Hsig=7.83
+ C3000010  ver=t3.0.100.W.04.023e0000   code=41F06 w4a8=0x2000104 w4ac=4 sig0=ad4fc4c25a23b271 Hsig=7.84
+ C3000011  ver=t3.0.100.S.08.026a0400   code=41S01 w4a8=0x2000104 w4ac=4 sig0=ad4fc4c25a23b271 Hsig=7.85
+ C3000012  ver=t3.0.100.K.04.0ca80000   code=50I01 w4a8=0x2000104 w4ac=4 sig0=ad4fc4c25a23b271 Hsig=7.82
+ C3000013  ver=t3.0.100.S.09.026a0400   code=41Y00 w4a8=0x2000104 w4ac=4 sig0=ad4fc4c25a23b271 Hsig=7.83
+ C3000014  ver=t3.0.100.K.03.023e0000   code=41Y00 w4a8=0x2000104 w4ac=4 sig0=ad4fc4c25a23b271 Hsig=7.84

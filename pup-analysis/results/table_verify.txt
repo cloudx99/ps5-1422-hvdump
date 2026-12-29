@@ -1,0 +1,16 @@
+PS5UPDATE1.PUP/tables/2_for_1.img    n=5    mask=0xf seq_ok=4/4 raw_blocks=0 total_span=744400 bad=[]
+PS5UPDATE1.PUP/tables/4_for_12.img   n=1    mask=0xf seq_ok=0/0 raw_blocks=0 total_span=96 bad=[]
+PS5UPDATE1.PUP/tables/6_for_22.img   n=21   mask=0xf seq_ok=20/20 raw_blocks=19 total_span=10627056 bad=[]
+PS5UPDATE1.PUP/tables/18_for_14.img  n=1    mask=0xf seq_ok=0/0 raw_blocks=0 total_span=350176 bad=[]
+PS5UPDATE1.PUP/tables/20_for_21.img  n=1    mask=0xf seq_ok=0/0 raw_blocks=0 total_span=350160 bad=[]
+PS5UPDATE1.PUP/tables/22_for_11.img  n=41   mask=0xf seq_ok=40/40 raw_blocks=25 total_span=21132448 bad=[]
+PS5UPDATE1.PUP/tables/28_for_513.img n=3    mask=0x1ff seq_ok=2/2 raw_blocks=0 total_span=1193984 bad=[]
+PS5UPDATE1.PUP/tables/30_for_515.img n=916  mask=0x1ff seq_ok=915/915 raw_blocks=176 total_span=356965376 bad=[]
+PS5UPDATE1.PUP/tables/32_for_516.img n=2312 mask=0x1ff seq_ok=2311/2311 raw_blocks=871 total_span=827094016 bad=[]
+PS5UPDATE1.PUP/tables/8_for_2.img    n=23   hash-only (32*N=736)
+PS5UPDATE1.PUP/tables/16_for_5.img   n=63   hash-only (32*N=2016)
+PS5UPDATE2.PUP/tables/10_for_519.img n=560  mask=0x1ff seq_ok=559/559 raw_blocks=410 total_span=134431744 bad=[]
+PS5UPDATE2.PUP/tables/2_for_1.img    n=5    mask=0xf seq_ok=4/4 raw_blocks=0 total_span=744400 bad=[]
+PS5UPDATE2.PUP/tables/4_for_12.img   n=1    mask=0xf seq_ok=0/0 raw_blocks=0 total_span=96 bad=[]
+PS5UPDATE2.PUP/tables/6_for_22.img   n=21   mask=0xf seq_ok=20/20 raw_blocks=19 total_span=10627056 bad=[]
+PS5UPDATE2.PUP/tables/8_for_2.img    n=23   hash-only (32*N=736)

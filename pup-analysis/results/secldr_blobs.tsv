@@ -1,0 +1,5 @@
+relpath	magic	header_size	sub	body_size	size_matches	flag_f0	payload_entropy
+PS5UPDATE1.PUP/259_oberon_sec_ldr_c.bin	0x27cdbe4	1024	176	442112	True	128	8.0
+PS5UPDATE1.PUP/260_oberon_sec_ldr_d.bin	0x27cdbe4	1024	176	442448	True	128	8.0
+PS5UPDATE1.PUP/262_oberon_sec_ldr_f.bin	0x27cdbe4	1024	176	442448	True	128	8.0
+PS5UPDATE1.PUP/unknown/263.img	0x27cdbe4	1024	176	441440	True	128	8.0

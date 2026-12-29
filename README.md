@@ -13,7 +13,7 @@ Research repo for locating and dumping the live PS5 hypervisor on firmware 14.22
 - **ucred manipulation works**: `kernel_set_ucred_caps` (bit62), `kernel_set_ucred_authid` (system-class)
 - **HV located**: the live hypervisor sits in **PA `0x64000000–0x64800000`** (8 MB = 4×2M pages, the unmanaged gap between seg4/seg5 in `vm_phys_segs`)
 - **A53 subsystem reachable**: `/dev/a53io` + `/dev/a53mmsys` open from a payload; `a53mmsys` status reads `0xffffffff`; the full a53mm/a53io/a53mmsys ioctl surface is decoded
-- **Pattern table found in the Aeolia region** (aeoliascan HIT): all 7 AMD-SVM opcodes, ELF magic, `J:/`, and two `HyLonome/HV loader` signature instances packed as a data structure at **PA `0x7ed09e30`**
+- **Aeolia-region result (corrected)**: the aeoliascan "pattern table" hit at `0x7ed09e30` was a **self-match** — the scan found its own signature/svm arrays in the loaded payload ELFs. `aedump` strings prove the region `0x7a200000–0x7f800000` is ordinary **process RAM** (`manuals.playstation.net` web process + probe markers, `SceLibSsl/SceLibHttp`, `StickerServer`, `ConsoleFeatureFlagChecker`). The A53 firmware does **not** live in main RAM — it is only reachable through the a53 devices (which need an active sc context)
 
 ### ❌ CPU read paths to the HV gap are exhausted (by design)
 | Path | Attempt | Result |
@@ -46,10 +46,10 @@ The south-bridge A53 (Always-On) has **its own page tables and memory view, not 
 - `a53probe`: caps bit62 set OK (`rc=0`); `/dev/a53io`, `/dev/a53mmsys` open; `/dev/a53mm` EBUSY (held by a system daemon); A53 system state `0xffffffff`; `proc+0xbc = 0x55` (the A53 context key)
 - `a53read`: with the state key `-1` all reads return EINVAL — **no active `sc` (system context) exists on the dashboard**; the sc only exists during game-memory/suspend events (`appParam.addressInfo.m_gameBudgetPA_2M`/`m_num2MiBPaPages`)
 - `a53scan`: 83 live processes; `0xc018b506` (per-PID read) fails for all — no game running, no sc
-- `aeoliascan`: first real scan of the Aeolia region `0x7A200000–0x7F800000` (86 MB, 5504/5504 chunks OK) → **pattern table HIT at `0x7ed09e30`** (see above), dense data banks at `0x7e400000`/`0x7e500000` (86 %/75 % full), `0x7f300000` 99.6 % full
-- `aedump`: built (hexdump of the pattern table + string extraction of the dense blocks) — **run pending**
+- `aeoliascan`: first real scan of the region `0x7A200000–0x7F800000` (86 MB, 5504/5504 chunks OK) → the `0x7ed09e30` hit was a **self-match** (own pattern arrays in loaded payload ELFs); the region is ordinary process RAM, **not** A53 firmware
+- `aedump`: strings prove the region: web process (`manuals.playstation.net`, probe markers), `SceLibSsl/SceLibHttp2`, `StickerServer/1.00`, `ConsoleFeatureFlagChecker/1.00` — the A53 firmware lives in southbridge-local memory, reachable only through the a53 devices
 
-**Next steps:** analyze the pattern table and Aeolia strings; if a game (or suspend/resume cycle) creates the sc, re-run `a53read` to pull the A53 memory table and check whether the A53 maps the HV gap; then either read the gap through the A53 or drive `titancore-a53.elf`.
+**Next steps:** trigger an sc context without a game via a **suspend/resume cycle** (sleep mode → wake → immediately run `a53read`); if the sc exists during/after resume, pull the A53 memory table and check whether the A53 maps the HV gap; then either read the gap through the A53 or drive `titancore-a53.elf` (whose markers target exactly this suspend flow).
 
 ### titancore-a53.elf (identified)
 Not ARM code — an **x86-64 userspace PIE** (2,062,896 B, SHA `3b7b0989…`) with libkernel hook sections (`ioctl`, `__sys_netgetiflist`, `sceKernelGetHwSerialNumber`). The ioctl hook patches results of cmd `0x40144401`; obfuscated markers (`PPROPEN/PPRREAD`, `GMEMUNT/GAMEUMT`, `PSYSUSP/PSUSRET/PSPENTR`, `SblPfs`, `nanobug`) indicate a standby/mount-manipulation payload that works through the A53 devices.
@@ -83,15 +83,15 @@ Not ARM code — an **x86-64 userspace PIE** (2,062,896 B, SHA `3b7b0989…`) wi
 | 2026-12-29 | `a53probe.elf` (`a0ef552`) | console | **panic-free**; caps bit62 OK, a53io/a53mmsys open, a53mm EBUSY, state `-1`, `proc+0xbc=0x55`; a53io EPERM (auth-gated); `0xc008b509` errno 35 (input must equal state) |
 | 2026-12-29 | `a53read.elf` (`1208f40`) | console | **panic-free**; authid set OK; `0xc010b50b`/`0xc018b507`/`0xc018b508` all EINVAL — no active sc-Context (no game/suspend) |
 | 2026-12-29 | `a53scan.elf` (`5978536`) | console | **panic-free**; 83 processes; `0xc018b506` fails for all PIDs; state still `-1` |
-| 2026-12-29 | `aeoliascan.elf` (`6fa30f1`) | console | **panic-free, 5504/5504 chunks**; **HIT: pattern table at `0x7ed09e30`** (all 7 SVM opcodes + ELF magic + `J:/` + 2 signature instances); dense banks `0x7e400000`/`0x7e500000`, `0x7f300000` 99.6 % |
-| 2026-12-29 | `aedump.elf` (`e212e43`) | console | **pending** — hexdump of the pattern table + string extraction of the dense blocks |
+| 2026-12-29 | `aeoliascan.elf` (`6fa30f1`) | console | **panic-free, 5504/5504 chunks**; "HIT" at `0x7ed09e30` — later identified as a **self-match** (own pattern arrays in loaded payload ELFs); dense banks = process data |
+| 2026-12-29 | `aedump.elf` (`e212e43`) | console | **panic-free**; hexdump + strings prove the region is process RAM (`manuals.playstation.net`, `SceLibSsl/SceLibHttp`, `StickerServer`, `ConsoleFeatureFlagChecker`, probe markers) — no A53 firmware in main RAM |
 
 ## Payload Reference
 
 | File | Purpose | Outcome |
 |------|---------|---------|
-| `aeoliascan.elf` | DMAP scan of the Aeolia A53 region (86 MB, block stats, sig/svm/elf/jboot) | Pattern-table HIT at `0x7ed09e30`; data map of the region |
-| `aedump.elf` | Hexdump of the pattern-table hit + strings of the dense blocks | pending |
+| `aeoliascan.elf` | DMAP scan of the region `0x7a200000–0x7f800000` (86 MB, block stats, sig/svm/elf/jboot) | Hit was a self-match; region = process RAM |
+| `aedump.elf` | Hexdump + strings of the hit region | Proves process RAM (web process, StickerServer, FeatureFlagChecker) — no A53 firmware in main RAM |
 | `a53probe.elf` | A53 device/ioctl probe with caps bit62 | devices open, state `-1`, no sc |
 | `a53read.elf` | A53 state struct / memory table / mapper oracle reads | EINVAL without sc (needs game/suspend) |
 | `a53scan.elf` | process list + per-PID A53 read (game-free path) | 83 procs, no per-PID A53 state |

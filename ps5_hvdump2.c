@@ -33,7 +33,6 @@
 #define DUMP_PORT 9997
 #endif
 
-#define DMAP_BASE     0xFFFFF80000000000ULL
 #define HV_PHYS_BASE  0x0000000064000000ULL
 #define HV_PHYS_SIZE  0x000000000082C000ULL
 #define CHUNK         0x4000u
@@ -50,6 +49,28 @@ static int send_all(int fd, const void *buf, size_t len) {
         len -= (size_t)n;
     }
     return 0;
+}
+
+static unsigned long long find_dmap_base(void) {
+    unsigned long proc = 0;
+    unsigned long vmspace = 0;
+    unsigned long pml4u = 0;
+    unsigned long cr3 = 0;
+
+    proc = kernel_get_proc(0);
+    if (!proc) return 0;
+
+    if (kernel_copyout((unsigned long)(proc + KERNEL_OFFSET_PROC_P_VMSPACE),
+                       &vmspace, sizeof(vmspace))) return 0;
+    if (!vmspace) return 0;
+
+    if (kernel_copyout((unsigned long)(vmspace + KERNEL_OFFSET_VMSPACE_VM_PMAP + 0x20),
+                       &pml4u, sizeof(pml4u))) return 0;
+    if (kernel_copyout((unsigned long)(vmspace + KERNEL_OFFSET_VMSPACE_VM_PMAP + 0x28),
+                       &cr3, sizeof(cr3))) return 0;
+    if (!pml4u || !cr3 || pml4u < cr3) return 0;
+
+    return (unsigned long long)(pml4u - cr3);
 }
 
 static int listen_host(uint16_t port) {
@@ -91,6 +112,15 @@ int main(int argc, char **argv, char **envp) {
 
     printf("hvdump2: starting (fw uid=%d)\n", getuid());
 
+    unsigned long long dmap_base = find_dmap_base();
+    if (!dmap_base) {
+        const char *msg = "FATAL dmap_base\n";
+        send_all(fd, msg, strlen(msg));
+        close(fd);
+        return 1;
+    }
+    printf("hvdump2: dmap_base=0x%llx\n", dmap_base);
+
     unsigned char *buf = (unsigned char *)malloc(CHUNK);
     if (!buf) {
         const char *msg = "FATAL malloc\n";
@@ -104,7 +134,7 @@ int main(int argc, char **argv, char **envp) {
 
     while (off < HV_PHYS_SIZE) {
         size_t n = (HV_PHYS_SIZE - off) > CHUNK ? CHUNK : (size_t)(HV_PHYS_SIZE - off);
-        uint64_t kaddr = DMAP_BASE + HV_PHYS_BASE + off;
+        uint64_t kaddr = dmap_base + HV_PHYS_BASE + off;
 
         int rc = kernel_copyout((unsigned long)kaddr, buf, (unsigned long)n);
         if (rc != 0) {

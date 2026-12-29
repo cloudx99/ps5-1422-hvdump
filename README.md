@@ -126,6 +126,17 @@ No payload run, no console interaction. Goal: find a public 14.22 chain that dis
 | 2026-12-29 | `pup_scan.py` + detail scripts | **offline (PC)** | decrypted 14.22 PUP tree (44 files) scanned: 7308 interesting strings; PUP table format verified; updatemode A53 lead (`/dev/a53io` 0x80186111 read / 0x80186112 write, `FirstImgReader`); EAP/sec_ldr/Salina/KBL inventories; see `pup-analysis/PUP_ANALYSIS.md` |
 | 2026-12-29 | `a53win.elf` (`b61e616`) | pending | built; dumps T1 2 KB + 10 confirmed 4-KB A53 mapper pages (no speculative probes); run pending (console restored) |
 | 2026-12-29 | offline chain research | **offline (PC)** | no public 14.22 HV defeat; ElNino 14.22 `calibrated:false`; `pulpito-bc/disasm` HV+kernel disassembly (`hypervisor.elf` SHA-256 matches ours); kstuff-ng A53 mailbox `READ_MEMORY` (`MEM_TYPE_PA_TO_EL3`) path needs no alias race for reads → chain hypothesis kernel R/W → mailbox → HV gap `0x64000000–0x64800000` (unproven) |
+| 2026-12-29 | `ps5_a53mbx.elf` v1 (`209f2440…`) | console 10.99.99.64 | **panic-free**, read-only; console is **14.10.03** (`0x14100003`); MP4 found, mailbox layout 5 OK (buffer `0xffffff809c400000`, iommu `0x70000000`, 2 MB), GET_CONF OK (`cex(1.1.2.01):Oberon-KDE 2026/09/28 02:23 releases/14.10 230171`); READ `0x04e28000` → status `0x20`, xfer 0, stop before gap |
+| 2026-12-29 | `ps5_a53mbx.elf` v2 (`990e8212…`) | console 10.99.99.64 | **panic-free**, read-only; CTL `0x00028000` OK (64 B, access `0x2000006`); `0x887F0000` (layout PA), `0x06419000` (dev g6), gap `0x64000000` → status `0x20`; POS CTRL ok 1 of 3 |
+| 2026-12-29 | `ps5_a53mbx.elf` v3 (`9a881cb4…`) | console 10.99.99.64 | **panic-free**, read-only; 47-PA scan 8/47 OK (only `0x0`, `0x20000`, `0x27ff8`, `0x28000`, `0x5dff8`, `0x5e000`, `0x60000`, `0x80000`); every PA ≥ `0x100000` (all A53 mapper PAs, gap `0x64000000–0x6482c000`, `0x887F0000`, …) → status `0x20`, xfer 0; GAP PROBE fails rc=-2, END rc=4; 0 PAGE lines |
+
+## A53-EL3 mailbox READ_MEMORY probe (2026-12-29, read-only)
+
+Payload `ps5_a53mbx.c` / `ps5_a53mbx.elf` (132,424 B, SHA-256 `9a881cb4fe7d5564b324789c1b9b88f74f7231224a9c87e92eceb6b7f92a0694`; debug 153,592 B `5bd9da0bb0b86cdffc6c6c73a412b2ce0e2f2b98d1522ea45b6d10aad1d68d37`), runner `run_mbx.py` (elfldr `10.99.99.64:9021`, output `9997`). Chain: `/dev/mp4/dump` → MP4 DECI5S mailbox → `GET_CONF` → SDBGP `READ_MEMORY` with `MEM_TYPE_PA_TO_EL3` (`0x020000`), everything read-only (no write/alias/PT race).
+
+- **Works:** MP4 device lookup, mailbox init (layout 5: state `0x4ec`, flags `0x4f4`, buffer `0x6b8`), GET_CONF release string, and `READ_MEMORY` for low PAs inside the A53 SRAM window (`0x00028000` = `io_sram_base` → real data, e.g. `1b 00 01 00 10 00 01 00 …`). The envelope/result ABI from kstuff-ng's `a53_transport.c` parses correctly (`access_and_type` echoes the request).
+- **Rejected:** every PA ≥ `0x100000` returns `status=0x20`, `transferred=0` (envelope valid, `res_self=0x28`), including the HV gap `0x64000000–0x6482c000`, the A53 mapper PAs (`0x50800000…`), `0x887F0000` and `0x06419000`. Run 3 narrowed the accepted window to `[0, <0x100000)`: 8 OK at `0x0/0x20000/0x27ff8/0x28000/0x5dff8/0x5e000/0x60000/0x80000`, 39 fails.
+- **Conclusion:** on stock 14.10 the SDBGP `READ_MEMORY(PA_TO_EL3)` handler only serves the A53's own low SRAM/mapped window; it is **not** a generic physical-memory read and cannot reach the HV gap. (kstuff-ng reads `0x887F0000` through the A53 worker code executed inside EL3, not via a userspace `READ_MEMORY`.) Exact upper bound (between `0x80000` and `0x100000`), other `mem_type` values and the exact meaning of status `0x20` are **unproven** (no docs/symbols found).
 
 ## Payload Reference
 
@@ -142,6 +153,7 @@ No payload run, no console interaction. Goal: find a public 14.22 chain that dis
 | `a53fd.elf` | `/dev/a53mmsys` file-handle chain (v1–v5) | v5: T1 driver state found at `file+0xa8` |
 | `a53kva.elf` | T1 1 KB + KVA probes | T1 dump OK, 10 KVA pages confirmed mapped; panic #7 on `+0x1ffff000` |
 | `a53win.elf` | T1 2 KB + full 4-KB dumps of the 10 confirmed A53 mapper pages | ready — console restored, run pending |
+| `ps5_a53mbx.elf` | read-only A53-EL3 mailbox probe (`/dev/mp4/dump` → DECI5S → GET_CONF → `READ_MEMORY` PA_TO_EL3): positive controls + 47-PA scan + gap `0x64000000` probe/dump | run 1–3: mailbox OK, reads only PA `< 0x100000`; gap status `0x20` |
 | `gapscan.elf` | DMAP scan of the unmanaged gap `0x64000000–0x6482C000` | gap has zero PTEs; SLB2 only readable part |
 | `ptinject.elf` | walk to `PD[0x124]`, inject 4×2M PDEs, probe + scan | injection works; access = NPT panic |
 | `hvsig.elf` / `sigdump.elf` | signature scan / image dump over managed segments | copies/fragments only |
@@ -159,9 +171,9 @@ WSL + PS5 Payload SDK v0.50 (`prospero-clang -Wall -Wextra -O2` + `prospero-stri
 curl -sS -o <payload>.elf "https://raw.githubusercontent.com/cloudx99/ps5-1422-hvdump/<commit>/<payload>.elf"
 sha256sum <payload>.elf
 
-nc -w 5 192.168.2.66 9021 < <payload>.elf &
+nc -w 5 10.99.99.64 9021 < <payload>.elf &
 sleep 2
-nc -w 5 192.168.2.66 9997 > <payload>.txt
+nc -w 5 10.99.99.64 9997 > <payload>.txt
 
 # files land in iOS Files app -> On My iPhone -> iSH (attachable for analysis)
 ```
@@ -173,5 +185,5 @@ Every run (success or failure) is documented in this README and in the research 
 - `vm_phys_segs` (static `0xffffffff8392d9a0` + slide `0x13830000`): SEG0–SEG8 as listed in `ps5_hvsig.c`; the gap `0x64000000–0x6482C000` is deliberately unmanaged — it hosts the live HV (`0x64000000–0x64800000`) and SLB2 (`0x64800000–0x6482C000`, header `SLB2` v3, 2 entries, no SVM/`HyLonome`)
 - Static `hypervisor_14.22.elf`: PT_LOAD `p_offset 0x1000`, vaddr 0, `filesz=memsz=0x73000`, RWE, entry 0; `HyLonome: wrong magic\n` at file-offset `0xd25d` (vaddr `0xc25d`) — hence `base = hit − 0xC25D`; the static file is the loader image only — the live HV's runtime structures (NPT tables, page pool, per-core contexts) live in the gap and are still undumped
 - KVA slide/dmap values change per boot (cr3 `0x20fd2000` → `0x21027000` observed); nothing may rely on fixed runtime addresses — every payload derives `dmap_base` at runtime
-- Console `192.168.2.66`: `elfldr` on TCP 9021 persistent; payload output TCP 9997; console fully shuts down on kernel panic (reboot required between panics)
+- Console `10.99.99.64` (as of 2026-12-29; old `192.168.2.66` dead): `elfldr` on TCP 9021 persistent; payload output TCP 9997; console fully shuts down on kernel panic (reboot required between panics); runs on 14.10.03
 - 14.22 decomp corpus (Ghidra, 417 files) + 25,150-row function map: available in the research workspace (`details/kernel-decomp`, `findings/kernel-14.22-function-names.tsv`); the decrypted kernel binary itself is not on disk (PUP copy encrypted, entropy 7.997)

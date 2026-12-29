@@ -1,31 +1,66 @@
 # PS5 14.22 Hypervisor Dump & A53-Payload Project
 
-## Overview
-Payloads and tools for dumping the PS5 hypervisor on firmware 14.22 and executing the A53 payload (`titancore-a53.elf`). All payloads use kernel R/W (`kernel_copyout`/`kernel_copyin`) via the elfldr/krw chain on TCP 9021/9997.
+Research repo for locating and dumping the live PS5 hypervisor on firmware 14.22, and eventually executing the A53 payload (`titancore-a53.elf`). All payloads use kernel R/W (`kernel_copyout`/`kernel_copyin`) via the elfldr/krw chain on TCP 9021/9997.
 
-## Current Status (2026-12-29)
+> **Research status — not a jailbreak.** Kernel panics occurred repeatedly during testing. Every result below is from a single console; nothing is independently reproduced. Do not run the prebuilt ELFs on your main console.
+
+## Current Status (2026-12-29, evening)
 
 ### ✅ Confirmed
 - **Kernel-R/W** via patched `krw-1422.elf` (file-offset `0x63BA`: `0x23→0x22`) — STATUS + SELFTEST PASS on console
-- **DMAP works**: `dmap_base = pml4u − cr3` derived at runtime from `proc0 → vmspace + 0x2e8 + 0x20/0x28` (last boot: `0xffffc10f00000000`, cr3 `0x21027000`)
+- **DMAP works**: `dmap_base = pml4u − cr3`, derived at runtime from `proc0 → vmspace + 0x2e8 + 0x20/0x28` (per-boot value; last boots: `0xffffc10f…`, `0xffffc160…`)
 - **Page-table write works**: `kernel_copyin` on PD pages (ptinject: `write_rc=0`, verify identical, 4/4 entries)
+- **ucred manipulation works**: `kernel_set_ucred_caps` (bit62), `kernel_set_ucred_authid` (system-class)
+- **HV located**: the live hypervisor sits in **PA `0x64000000–0x64800000`** (8 MB = 4×2M pages, the unmanaged gap between seg4/seg5 in `vm_phys_segs`)
+- **A53 subsystem reachable**: `/dev/a53io` + `/dev/a53mmsys` open from a payload; `a53mmsys` status reads `0xffffffff`; the full a53mm/a53io/a53mmsys ioctl surface is decoded
+- **Pattern table found in the Aeolia region** (aeoliascan HIT): all 7 AMD-SVM opcodes, ELF magic, `J:/`, and two `HyLonome/HV loader` signature instances packed as a data structure at **PA `0x7ed09e30`**
 
-### ❌ CPU read paths to the HV region are exhausted (by design)
-The live hypervisor hides in **PA `0x64000000–0x64800000`** (8 MB = 4×2M pages — the gap that `vm_phys_segs` deliberately does not manage, between seg4 end and seg5 start). Every kernel/CPU read attempt on this range:
-
+### ❌ CPU read paths to the HV gap are exhausted (by design)
 | Path | Attempt | Result |
 |------|---------|--------|
 | `/dev/dmem0` mmap | `hvtest3.elf` | EACCES (`security_flags=0x03`), pread EOPNOTSUPP |
-| KVA `0xffffff80a03da000` | `kvaprobe2` (32/32 OK before), then `kvadump2`, `kvadump2_v2` | Mapping damaged since first dense KVA scan — returns only zeros (`hvpage`: `kva4k nonzero=0` while `dmap4k nonzero=2418`); dense KVA loops caused 4 kernel panics |
-| DMAP, no PTEs | `gapscan.elf` | 512× EFAULT — the 4×2M range has **zero** page-table entries (128 blocks all `fail=4`); only SLB2 at `0x64800000–0x6482C000` readable |
-| DMAP, injected PTEs | `ptinject.elf` | Injection 4/4 OK (`old=0x0` proves entries never existed; template `PD[0x124]=0x80000000648001e3`), but **first read access = kernel panic** → the HV guards the range at the **Nested Page Table level** and reacts fatally. No graceful EFAULT. |
+| KVA `0xffffff80a03da000` | `kvaprobe2` (32/32 OK before), then `kvadump2`, `kvadump2_v2` | Mapping damaged since the first dense KVA scan — returns only zeros (`hvpage`: `kva4k nonzero=0` while `dmap4k nonzero=2418`); dense KVA loops caused 4 kernel panics |
+| DMAP, no PTEs | `gapscan.elf` | 512× EFAULT — the 4×2M gap has **zero** page-table entries; only SLB2 at `0x64800000–0x6482C000` readable |
+| DMAP, injected PTEs | `ptinject.elf` | Injection 4/4 OK (`old=0x0`, template `PD[0x124]=0x80000000648001e3`), but **first read = kernel panic** → NPT-protected; the HV reacts fatally. No persistent damage (entries die with the boot) |
+| Hypercalls | static analysis of `hypervisor_14.22.elf` | No runtime NPT-map interface exists (see below); the 5 hypercalls the kernel never calls (14, 22, 23, 25, 26) are nop/flush/debug, no read primitive |
+| dmem ioctls | full decomp of `ioctl__dmem` + 89 dmem functions | dmem is an allocator for kernel-managed memory only — the gap lies in no segment; no arbitrary-PA read |
 
-**Conclusion:** The 8 MB HV region is NPT-protected. Any CPU read from kernel context is fatal, regardless of the virtual address used. (Injected entries die with the boot — no persistent damage; console reboots clean.)
+**Conclusion:** the 8 MB HV region is unreachable from the running kernel/CPU by design. The live dump requires a non-CPU path.
 
-### 🔬 Open paths
-1. **GPU-DMA read** via the ElNino/p12fd chain — GPU bypasses CPU translation; whether the HV permits the GPU on this GPA range is unverified. High effort, uncertain outcome.
-2. **dmem-ioctl deep-dive** on the decrypted 14.22 kernel (available locally): statically decompile `ioctl__dmem` (`0xffffffff805dac60`) + helpers (`0x805cc730`, `0x805cdd10`, `0x805dba30`, `0x805dc4a0`, `0x805dc550`, `0x805d0130`, `0x805d2e50`, `0x805d39a0`) looking for an HV-permitted physical-read primitive. Pure PC analysis, zero console risk.
-3. **Static file as reference**: `hypervisor_14.22.elf` (475,136 B, SHA `78f7223d…`, 1×PT_LOAD RWE base 0, `HyLonome`/`HV loader` strings, full SVM opcode set, `J:/boot/*` debug strings) is already a complete 14.22 HV/HV-loader image — pending the question of what the live dump was needed for versus the `titancore-a53.elf` loading mechanism.
+## The A53 route (primary open path)
+
+The south-bridge A53 (Always-On) has **its own page tables and memory view, not behind the x86 NPT**. The kernel drives it through three devices (source: `sys/mp4/x86/kernel/modules/a53mm/a53mm.c`, decoded from the 14.22 decomp corpus):
+
+| Device / ioctl | Capability |
+|---|---|
+| `/dev/a53mm 0xc038ac06` | **read A53 page tables** (decoded from `a53ctx+0x18/0x20/0x30`) |
+| `/dev/a53mm 0xc038ac14` | set A53 mappings (16K-aligned) |
+| `/dev/a53mm 0xc030ac03` | direct buffer commands to the A53 with readback |
+| `/dev/a53mmsys 0xc010b50b` | read 0x200-byte A53 state struct (`a53mm_debug_get_user_va_mini_wavefront_state`) |
+| `/dev/a53mmsys 0xc018b507` | read the A53 memory table (0x28-byte entries from `a53_base+0x850000`) |
+| `/dev/a53mmsys 0xc018b508` | mapper VA→PA oracle (game-budget bounds) |
+| `/dev/a53mmsys 0xc020b501` | `a53mm_lock/unlock_region_with_pid` — the A53 region protection API |
+| Gate | `a53mmsys`: ucred caps0 bit62 (settable via kernel R/W); `a53io`: system-class auth-ID |
+
+**Live findings so far:**
+- `a53probe`: caps bit62 set OK (`rc=0`); `/dev/a53io`, `/dev/a53mmsys` open; `/dev/a53mm` EBUSY (held by a system daemon); A53 system state `0xffffffff`; `proc+0xbc = 0x55` (the A53 context key)
+- `a53read`: with the state key `-1` all reads return EINVAL — **no active `sc` (system context) exists on the dashboard**; the sc only exists during game-memory/suspend events (`appParam.addressInfo.m_gameBudgetPA_2M`/`m_num2MiBPaPages`)
+- `a53scan`: 83 live processes; `0xc018b506` (per-PID read) fails for all — no game running, no sc
+- `aeoliascan`: first real scan of the Aeolia region `0x7A200000–0x7F800000` (86 MB, 5504/5504 chunks OK) → **pattern table HIT at `0x7ed09e30`** (see above), dense data banks at `0x7e400000`/`0x7e500000` (86 %/75 % full), `0x7f300000` 99.6 % full
+- `aedump`: built (hexdump of the pattern table + string extraction of the dense blocks) — **run pending**
+
+**Next steps:** analyze the pattern table and Aeolia strings; if a game (or suspend/resume cycle) creates the sc, re-run `a53read` to pull the A53 memory table and check whether the A53 maps the HV gap; then either read the gap through the A53 or drive `titancore-a53.elf`.
+
+### titancore-a53.elf (identified)
+Not ARM code — an **x86-64 userspace PIE** (2,062,896 B, SHA `3b7b0989…`) with libkernel hook sections (`ioctl`, `__sys_netgetiflist`, `sceKernelGetHwSerialNumber`). The ioctl hook patches results of cmd `0x40144401`; obfuscated markers (`PPROPEN/PPRREAD`, `GMEMUNT/GAMEUMT`, `PSYSUSP/PSUSRET/PSPENTR`, `SblPfs`, `nanobug`) indicate a standby/mount-manipulation payload that works through the A53 devices.
+
+## Static HV reverse engineering (from `hypervisor_14.22.elf`, 475 KB)
+
+- **Hypercall interface fully decoded** (objdump, no kernel binary needed): main VMEXIT dispatcher (exit code from `[VMCB+0x70]`, jump table `0x4f2b8`); VMMCALL(0x81) → hypercall dispatcher at `0x45dd0`: ID from guest RAX (`[VMCB+0x5f8]`), range 4–46, jump table `0x4f20c` (43 entries), args via `0x44c70(ctx, regno)`
+- **`hv_map_memory` = one 3.5 KB function at `0x8060–0x8e40`** (all NPT-entry loops inlined) — called **only by the boot loader cluster** (`J:/boot/loader.c`, 19 callers); **no hypercall reaches it**
+- **The gap boundaries (`0x64000000`/`0x64800000`/`0x6482c000`) are not hardcoded** in the HV image — the NPT reservation comes from boot configuration (config page / secondary metadata / S3 persistent data)
+- The 5 hypercalls the kernel never calls: 14 (nop), 22 (per-core state clear with a guest-controlled mask), 23 (nop), 25 (calc + flush), 26 (16× per-core loop) — no read primitive; hc12 is fatal-gated (VM kill without a trace-config flag)
+- Kernel-side hypercall wrappers: 41 stubs `0xffffffff80e42a30–0xffffffff80e43cb9` (IDs 4–13, 15, 16, 18–21, 27–32, 38–40 trace, 43–46); IOMMU handlers validate all GPU buffer addresses with hard range checks
 
 ## Test-Run Log (chronological)
 
@@ -33,30 +68,38 @@ The live hypervisor hides in **PA `0x64000000–0x64800000`** (8 MB = 4×2M page
 |------|---------|-----|--------|
 | 2026-12-28 | `krw-1422.elf` | console | STATUS + SELFTEST PASS — kernel R/W confirmed |
 | 2026-12-28 | `hvtest3.elf` | console | dmem0/dmem1 open+lseek OK, mmap always EACCES, pread EOPNOTSUPP — dmem path dead |
-| 2026-12-28/29 | `hvscan`/`hvsig` | console | 5 signature hits (PA `0x5e7da1bc`, `0x67b4c564`, `0x790b1e00`, `0x434d46380`, `0x436211e20`) — all copies/fragments in kernel-managed segments (12–42% match vs static file), addresses shift between boots |
+| 2026-12-28/29 | `hvscan`/`hvsig` | console | 5 signature hits (PA `0x5e7da1bc`, `0x67b4c564`, `0x790b1e00`, `0x434d46380`, `0x436211e20`) — all copies/fragments in kernel-managed segments (12–42 % match vs static file), addresses shift between boots |
 | 2026-12-28/29 | `sigdump` | console | 7 extracted windows (`dump_00..06_*.bin`) — partial copies, no `J:/boot` strings, no live HV |
 | 2026-12-28/29 | `kvaprobe` | console | non-canonical `0xff80a03da000`: all 513 pages FAIL (EFAULT) |
 | 2026-12-28/29 | `kvaprobe2` | console | canonical `0xffffff80a03da000`: **32/32 pages OK** — KVA readable (before damage) |
 | 2026-12-28/29 | `kvadump2` | console | 513/513 pages OK, 0 sig_hits in 1 MiB+4 MiB — stable before the panics |
 | 2026-12-29 | `kvadump2_v2` (dense 16 MiB KVA) | console | **Kernel panic #1** — output truncated to header |
-| 2026-12-29 | `kvadump2` (retry) | console | **Kernel panic #2** — header only |
-| 2026-12-29 | `kvadump2` (retry 2) | console | **Kernel panic #3** — header only |
-| 2026-12-29 | `kvadump2_v2` (sparse fix) | console | **Kernel panic #4** — header only; KVA mapping damaged (all zeros), dense KVA loops identified as panic cause |
+| 2026-12-29 | `kvadump2` (retry ×2) | console | **Kernel panics #2/#3** — header only |
+| 2026-12-29 | `kvadump2_v2` (sparse fix) | console | **Kernel panic #4** — KVA mapping damaged (all zeros), dense KVA loops identified as panic cause |
 | 2026-12-29 | `ps5_singlepage.elf` | console | rejected by elfldr: `Unknown payload format` (no panic) |
-| 2026-12-29 | `hvpage` (owner's tool) | console | **panic-free**; proof: `dmap4k nonzero=2418` vs `kva4k nonzero=0`, `diff=2418 first_diff=0x0` — KVA dead, DMAP alive; dmap_base `0xffffc10f00000000`, proc0 `0xffffc11333d419e0`, cr3 `0x20fd2000`, 4K_PA `0x4499da000` |
-| 2026-12-29 | `gapscan.elf` (Commit `0dcfaaf`) | console | **panic-free**; `sig=0 svm=0 elf=0 jboot=0 nonzero=158057/8568832 ok_chunks=11 fail_chunks=512`; `0x64000000–0x64800000`: 128 blocks ALL `fail=4` (zero PTEs); `0x64800000–0x6482C000` (SLB2): fully readable — **first scan of the unmanaged gap; live HV located behind missing PTEs** |
-| 2026-12-29 | `ptinject.elf` (Commit `4c8be24`) | console | Walk `cr3=0x21027000 → idx4=0x182 idx3=0x3d idx2=0x124`, template `PD[0x124]=0x80000000648001e3`; **injection 4/4 OK** (`old=0x0`, `write_rc=0`, verify identical); **kernel panic #5 on first read** → **NPT-wall proven**: the HV fatally enforces the hidden range at the nested-page-table level |
+| 2026-12-29 | `hvpage` (owner's tool) | console | **panic-free**; proof: `dmap4k nonzero=2418` vs `kva4k nonzero=0` — KVA dead, DMAP alive |
+| 2026-12-29 | `gapscan.elf` (`0dcfaaf`) | console | **panic-free**; `0x64000000–0x64800000`: 128 blocks ALL `fail=4` (zero PTEs); SLB2 `0x64800000–0x6482C000` readable — live HV located behind missing PTEs |
+| 2026-12-29 | `ptinject.elf` (`4c8be24`) | console | Walk `cr3→PML4→PDPT→PD`, template `PD[0x124]`; **injection 4/4 OK** (`old=0x0`); **kernel panic #5 on first read** → NPT-wall proven |
+| 2026-12-29 | `a53probe.elf` (`a0ef552`) | console | **panic-free**; caps bit62 OK, a53io/a53mmsys open, a53mm EBUSY, state `-1`, `proc+0xbc=0x55`; a53io EPERM (auth-gated); `0xc008b509` errno 35 (input must equal state) |
+| 2026-12-29 | `a53read.elf` (`1208f40`) | console | **panic-free**; authid set OK; `0xc010b50b`/`0xc018b507`/`0xc018b508` all EINVAL — no active sc-Context (no game/suspend) |
+| 2026-12-29 | `a53scan.elf` (`5978536`) | console | **panic-free**; 83 processes; `0xc018b506` fails for all PIDs; state still `-1` |
+| 2026-12-29 | `aeoliascan.elf` (`6fa30f1`) | console | **panic-free, 5504/5504 chunks**; **HIT: pattern table at `0x7ed09e30`** (all 7 SVM opcodes + ELF magic + `J:/` + 2 signature instances); dense banks `0x7e400000`/`0x7e500000`, `0x7f300000` 99.6 % |
+| 2026-12-29 | `aedump.elf` (`e212e43`) | console | **pending** — hexdump of the pattern table + string extraction of the dense blocks |
 
 ## Payload Reference
 
 | File | Purpose | Outcome |
 |------|---------|---------|
-| `gapscan.elf` | DMAP scan of the unmanaged gap `0x64000000–0x6482C000` (sig/SVM/ELF-magic/`J:/`/block stats) | Range `0x64000000–0x64800000` has zero PTEs; SLB2 only readable part |
-| `ptinject.elf` | Walk to `PD[0x124]`, inject 4×2M PDEs for the hidden range, probe + scan | Injection works; access = NPT panic — CPU path closed |
-| `hvsig.elf` | Exact 37-byte signature scan over all managed segments | 5 hits, all copies/fragments |
-| `sigdump.elf` | Signature scan + image dump (`base = hit − 0xC25D`) | 7 partial windows, no live HV |
-| `hvscan.elf`, `ptfind.elf`, `ptwalk.elf`, `ptwalk_wide.elf`, `kvascan.elf`, `curfind.elf`, `dmaptest.elf`, `segdump.elf`, `kvaprobe*.elf`, `kvadump*.elf`, `hvdump2.elf` | Earlier probes (KVA/PT/dmem paths) | See run log |
-| `titancore-a53.elf` | Target A53 payload (SHA `3b7b0989…`, source `Downloads/Telegram Desktop/`) | Awaiting HV-path resolution |
+| `aeoliascan.elf` | DMAP scan of the Aeolia A53 region (86 MB, block stats, sig/svm/elf/jboot) | Pattern-table HIT at `0x7ed09e30`; data map of the region |
+| `aedump.elf` | Hexdump of the pattern-table hit + strings of the dense blocks | pending |
+| `a53probe.elf` | A53 device/ioctl probe with caps bit62 | devices open, state `-1`, no sc |
+| `a53read.elf` | A53 state struct / memory table / mapper oracle reads | EINVAL without sc (needs game/suspend) |
+| `a53scan.elf` | process list + per-PID A53 read (game-free path) | 83 procs, no per-PID A53 state |
+| `gapscan.elf` | DMAP scan of the unmanaged gap `0x64000000–0x6482C000` | gap has zero PTEs; SLB2 only readable part |
+| `ptinject.elf` | walk to `PD[0x124]`, inject 4×2M PDEs, probe + scan | injection works; access = NPT panic |
+| `hvsig.elf` / `sigdump.elf` | signature scan / image dump over managed segments | copies/fragments only |
+| `hvscan`, `ptfind`, `ptwalk`, `ptwalk_wide`, `kvascan`, `curfind`, `dmaptest`, `segdump`, `kvaprobe*`, `kvadump*`, `hvdump2` | earlier probes (KVA/PT/dmem paths) | see run log |
+| `titancore-a53.elf` | target A53 userspace payload (x86-64, libkernel hooks) | awaits the A53 route |
 
 ## Build
 
@@ -73,14 +116,15 @@ nc -w 5 192.168.2.66 9021 < <payload>.elf &
 sleep 2
 nc -w 5 192.168.2.66 9997 > <payload>.txt
 
-# files land in iOS Files app → On My iPhone → iSH (attachable for analysis)
+# files land in iOS Files app -> On My iPhone -> iSH (attachable for analysis)
 ```
 
-Every run (success or failure) is documented in this README and in the research vault (`NM-Findings.md`, dated sections per run).
+Every run (success or failure) is documented in this README and in the research vault (dated sections per run).
 
 ## Long-term findings (14.22)
 
-- `vm_phys_segs` (static `0xffffffff8392d9a0` + slide `0x13830000`): SEG0–SEG8 as listed in `ps5_hvsig.c`; the gap `0x64000000–0x6482C000` is deliberately unmanaged — it hosts the live HV (`0x64000000–0x64800000`) and SLB2 (`0x64800000–0x6482C000`, header `SLB2` v3, 2 entries, no SVM/`HyLonome`).
-- Static `hypervisor_14.22.elf`: PT_LOAD `p_offset 0x1000`, vaddr 0, `filesz=memsz=0x73000`, RWE, entry 0; `HyLonome: wrong magic\n` at file-offset `0xd25d` (vaddr `0xc25d`) — hence `base = hit − 0xC25D`; SVM VMRUN/VMLOAD/VMSAVE/STGI/CLGI/SKINIT/INVLPGA at multiple offsets; strings `J:/boot/loader.c`, `J:/boot/paging.c`, `J:/boot/boot.c`.
-- KVA slide/dmap values change per boot (cr3 `0x20fd2000` → `0x21027000` between boots); nothing may rely on fixed runtime addresses — every payload derives `dmap_base` at runtime.
-- Console `192.168.2.66`: `elfldr` on TCP 9021 persistent; payload output TCP 9997; console fully shuts down on kernel panic (reboot required between panics).
+- `vm_phys_segs` (static `0xffffffff8392d9a0` + slide `0x13830000`): SEG0–SEG8 as listed in `ps5_hvsig.c`; the gap `0x64000000–0x6482C000` is deliberately unmanaged — it hosts the live HV (`0x64000000–0x64800000`) and SLB2 (`0x64800000–0x6482C000`, header `SLB2` v3, 2 entries, no SVM/`HyLonome`)
+- Static `hypervisor_14.22.elf`: PT_LOAD `p_offset 0x1000`, vaddr 0, `filesz=memsz=0x73000`, RWE, entry 0; `HyLonome: wrong magic\n` at file-offset `0xd25d` (vaddr `0xc25d`) — hence `base = hit − 0xC25D`; the static file is the loader image only — the live HV's runtime structures (NPT tables, page pool, per-core contexts) live in the gap and are still undumped
+- KVA slide/dmap values change per boot (cr3 `0x20fd2000` → `0x21027000` observed); nothing may rely on fixed runtime addresses — every payload derives `dmap_base` at runtime
+- Console `192.168.2.66`: `elfldr` on TCP 9021 persistent; payload output TCP 9997; console fully shuts down on kernel panic (reboot required between panics)
+- 14.22 decomp corpus (Ghidra, 417 files) + 25,150-row function map: available in the research workspace (`details/kernel-decomp`, `findings/kernel-14.22-function-names.tsv`); the decrypted kernel binary itself is not on disk (PUP copy encrypted, entropy 7.997)

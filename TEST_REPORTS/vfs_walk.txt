@@ -1,0 +1,166 @@
+krw_read v20 (Complete VFS Walk)
+ARGS kdata=0xffffffff850e0000 kpipe=0xffffc7b7416e3cc0 rwpair=3/4 rwpipe=5/6
+
+=== MOUNT[0] 0xffffc7b70281a940 ===
+MOUNT[0] 0xffffc7b70281a940 root=0xffffc7b702818960 vnodes=0xffffc7b7025fdd40 fstype="" opts="Ôi…ÿÿÿÿĞ~ï…ÿÿÿÿ" alt=" «·Çÿÿ"
+  VNODE 0xffffc7b7025fdd40 type=UNK(18446682187556096064) vfsp=0x1 data=0x0
+  VNODE 0x7120030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702842760
+
+=== MOUNT[1] 0xffffc7b702842760 ===
+MOUNT[1] 0xffffc7b702842760 root=0xffffc7b70281a940 vnodes=0xffffc7b702ae70c0 fstype="SceNpMgrWorkerThread3" opts="nOv…ÿÿÿÿ0C‡ÿÿÿÿÀ2‡K·ÇÿÿÀp®·Çÿÿ`	™K·Çÿÿ" alt="@)„·ÇÿÿàzK·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b702ae70c0 type=UNK(18446682187570809376) vfsp=0x1 data=0x0
+  VNODE 0x2c20030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702840d20
+
+=== MOUNT[2] 0xffffc7b702840d20 ===
+MOUNT[2] 0xffffc7b702840d20 root=0xffffc7b702842760 vnodes=0xffffc7b702ae5040 fstype="" opts="ñ£s…ÿÿÿÿ 8Ğ†ÿÿÿÿ¬³·Çÿÿ@P®·Çÿÿ@8{K·Çÿÿ @K·Çÿÿ" alt=""
+  VNODE 0xffffc7b702ae5040 type=UNK(18446682187570741440) vfsp=0x1 data=0x0
+  VNODE 0x8720030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702843de0
+
+=== MOUNT[3] 0xffffc7b702843de0 ===
+MOUNT[3] 0xffffc7b702843de0 root=0xffffc7b702840d20 vnodes=0x0 fstype="" opts="€R‘V·Çÿÿ€S‘V·Çÿÿ€R‘V·ÇÿÿS‘V·Çÿÿ|·ÇÿÿN€" alt=""
+  VNODES: 0
+  next_mount=0xffffc7b702840960
+
+=== MOUNT[4] 0xffffc7b702840960 ===
+MOUNT[4] 0xffffc7b702840960 root=0xffffc7b702843de0 vnodes=0xffffc7b702ae70c0 fstype="PJ·Çÿÿ" opts="nOv…ÿÿÿÿ0C‡ÿÿÿÿ" alt="@„·Çÿÿ (¡K·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b702ae70c0 type=UNK(18446682187570809376) vfsp=0x1 data=0x0
+  VNODE 0x2c20030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702841a40
+
+=== MOUNT[5] 0xffffc7b702841a40 ===
+MOUNT[5] 0xffffc7b702841a40 root=0xffffc7b702840960 vnodes=0xffffc7b70289aa40 fstype="" opts="Ù!n…ÿÿÿÿà7c†ÿÿÿÿ" alt=" „·Çÿÿ  „·Çÿÿ"
+  VNODE 0xffffc7b70289aa40 type=UNK(18446682187567997088) vfsp=0x1 data=0x0
+  VNODE 0x3620030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702843840
+
+=== MOUNT[6] 0xffffc7b702843840 ===
+MOUNT[6] 0xffffc7b702843840 root=0xffffc7b702841a40 vnodes=0xffffc7b7025fdd40 fstype="" opts="Ôi…ÿÿÿÿ€|ï…ÿÿÿÿ" alt=" :„·Çÿÿ à­H·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b7025fdd40 type=UNK(18446682187556096064) vfsp=0x1 data=0x0
+  VNODE 0x7120030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702843660
+
+=== MOUNT[7] 0xffffc7b702843660 ===
+MOUNT[7] 0xffffc7b702843660 root=0xffffc7b702843840 vnodes=0xffffc7b7025fda00 fstype="" opts="nOv…ÿÿÿÿ0C‡ÿÿÿÿ€!·Çÿÿ" alt="@8„·Çÿÿ 
+„·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b7025fda00 type=UNK(18446682187567827488) vfsp=0x1 data=0x0
+  VNODE 0x2c20030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702842d00
+
+=== MOUNT[8] 0xffffc7b702842d00 ===
+MOUNT[8] 0xffffc7b702842d00 root=0xffffc7b702843660 vnodes=0xffffc7b7025fdd40 fstype="" opts="Ôi…ÿÿÿÿĞ~ï…ÿÿÿÿ" alt="à.„·Çÿÿ`ÕQA·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b7025fdd40 type=UNK(18446682187556096064) vfsp=0x1 data=0x0
+  VNODE 0x7120030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702ae10e0
+
+=== MOUNT[9] 0xffffc7b702ae10e0 ===
+MOUNT[9] 0xffffc7b702ae10e0 root=0xffffc7b702842d00 vnodes=0xffffc7b7025fdd40 fstype="" opts="Ôi…ÿÿÿÿĞ~ï…ÿÿÿÿ" alt="À®·Çÿÿ ïÅ·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b7025fdd40 type=UNK(18446682187556096064) vfsp=0x1 data=0x0
+  VNODE 0x7120030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702af30c0
+
+=== MOUNT[10] 0xffffc7b702af30c0 ===
+MOUNT[10] 0xffffc7b702af30c0 root=0xffffc7b702ae10e0 vnodes=0xffffc7b702ae70c0 fstype="«OÓØ_ÌÛ[FŠõØ¾‰«Ë2ê(´¿R@@<ª" opts="nOv…ÿÿÿÿ0C‡ÿÿÿÿ€~Ã·ÇÿÿÀp®·Çÿÿ 2¯·Çÿÿ€'¯·Çÿÿ" alt=" 2¯·Çÿÿà¯·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b702ae70c0 type=UNK(18446682187570809376) vfsp=0x1 data=0x0
+  VNODE 0x2c20030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702af2580
+
+=== MOUNT[11] 0xffffc7b702af2580 ===
+MOUNT[11] 0xffffc7b702af2580 root=0xffffc7b702af30c0 vnodes=0xffffc7b702ae70c0 fstype="SceDbUtilConnection" opts="nOv…ÿÿÿÿ0C‡ÿÿÿÿ" alt="`'¯·Çÿÿ`3¯·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b702ae70c0 type=UNK(18446682187570809376) vfsp=0x1 data=0x0
+  VNODE 0x2c20030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702ae3660
+
+=== MOUNT[12] 0xffffc7b702ae3660 ===
+MOUNT[12] 0xffffc7b702ae3660 root=0xffffc7b702af2580 vnodes=0xffffc7b702ae6080 fstype="" opts="Æ‘q…ÿÿÿÿ Qğ…ÿÿÿÿ" alt="@8®·Çÿÿ 
+®·Çÿÿ"
+  VNODE 0xffffc7b702ae6080 type=UNK(18446682187570743840) vfsp=0x1 data=0x0
+  VNODE 0x2c20030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702ae2ee0
+
+=== MOUNT[13] 0xffffc7b702ae2ee0 ===
+MOUNT[13] 0xffffc7b702ae2ee0 root=0xffffc7b702ae3660 vnodes=0xffffc7b702ae5d40 fstype="" opts="" alt="À0®·Çÿÿ€"¤K·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b702ae5d40 type=UNK(18446682187570753920) vfsp=0x1 data=0x0
+  VNODE 0x3620030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702ae3c00
+
+=== MOUNT[14] 0xffffc7b702ae3c00 ===
+MOUNT[14] 0xffffc7b702ae3c00 root=0xffffc7b702ae2ee0 vnodes=0xffffc7b702ae56c0 fstype="" opts="" alt="à=®·Çÿÿ`®·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b702ae56c0 type=UNK(18446682187570757280) vfsp=0x1 data=0x0
+  VNODE 0x3520030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702ae1680
+
+=== MOUNT[15] 0xffffc7b702ae1680 ===
+MOUNT[15] 0xffffc7b702ae1680 root=0xffffc7b702ae3c00 vnodes=0xffffc7b702ae56c0 fstype="" opts="ˆ×n…ÿÿÿÿØqc†ÿÿÿÿ Ş³·ÇÿÿÀV®·Çÿÿ`®·Çÿÿ€6¯·Çÿÿ" alt="`®·Çÿÿ€“·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b702ae56c0 type=UNK(18446682187570757280) vfsp=0x1 data=0x0
+  VNODE 0x3520030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702ae1c20
+
+=== MOUNT[16] 0xffffc7b702ae1c20 ===
+MOUNT[16] 0xffffc7b702ae1c20 root=0xffffc7b702ae1680 vnodes=0xffffc7b7025fdd40 fstype="" opts="Ôi…ÿÿÿÿĞ~ï…ÿÿÿÿ" alt=""
+  VNODE 0xffffc7b7025fdd40 type=UNK(18446682187556096064) vfsp=0x1 data=0x0
+  VNODE 0x7120030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702af0d20
+
+=== MOUNT[17] 0xffffc7b702af0d20 ===
+MOUNT[17] 0xffffc7b702af0d20 root=0xffffc7b702ae1c20 vnodes=0xffffc7b702ae70c0 fstype="ÀÛ­·ÇÿÿÀİ­·Çÿÿ" opts="nOv…ÿÿÿÿ0C‡ÿÿÿÿ" alt=""
+  VNODE 0xffffc7b702ae70c0 type=UNK(18446682187570809376) vfsp=0x1 data=0x0
+  VNODE 0x2c20030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702af0000
+
+=== MOUNT[18] 0xffffc7b702af0000 ===
+MOUNT[18] 0xffffc7b702af0000 root=0xffffc7b702af0d20 vnodes=0xffffc7b702ae7a80 fstype="" opts="-p…ÿÿÿÿ(|c†ÿÿÿÿ@Ñ²·Çÿÿ€z®·Çÿÿà¯·Çÿÿ@:®·Çÿÿ" alt="à¯·Çÿÿà:¯·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b702ae7a80 type=UNK(18446682187570752960) vfsp=0x1 data=0x0
+  VNODE 0x3620030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702843c00
+
+=== MOUNT[19] 0xffffc7b702843c00 ===
+MOUNT[19] 0xffffc7b702843c00 root=0x0 vnodes=0xffffc7b7025fda00 fstype="" opts="nOv…ÿÿÿÿ0C‡ÿÿÿÿ" alt="à=„·ÇÿÿàzÆA·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b7025fda00 type=UNK(18446682187567827488) vfsp=0x1 data=0x0
+  VNODE 0x2c20030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b7028423a0
+
+=== MOUNT[20] 0xffffc7b7028423a0 ===
+MOUNT[20] 0xffffc7b7028423a0 root=0xffffc7b702843c00 vnodes=0xffffc7b70289a3c0 fstype="" opts="ñ£s…ÿÿÿÿ 8Ğ†ÿÿÿÿ$K·ÇÿÿÀ£‰·Çÿÿàğ·ÇÿÿÀTK·Çÿÿ€k%K·Çÿÿ" alt="€%„·Çÿÿ DG·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b70289a3c0 type=UNK(18446682187567988928) vfsp=0x1 data=0x0
+  VNODE 0x8720030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b702c5e580
+
+=== MOUNT[21] 0xffffc7b702c5e580 ===
+MOUNT[21] 0xffffc7b702c5e580 root=0xffffc7b702af0000 vnodes=0xffffc7b702898340 fstype="" opts="Ù!n…ÿÿÿÿà7c†ÿÿÿÿÀuÃ·Çÿÿ@ƒ‰·Çÿÿ`çÅ·Çÿÿ ƒ‰·Çÿÿ" alt="`çÅ·Çÿÿ¸ƒ‰·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b702898340 type=UNK(18446682187572298880) vfsp=0x1 data=0x0
+  VNODE 0x3620030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0xffffc7b74b817660
+
+=== MOUNT[22] 0xffffc7b74b817660 ===
+MOUNT[22] 0xffffc7b74b817660 root=0xffffc7b702c5e580 vnodes=0xffffc7b702ae7a80 fstype="" opts="-p…ÿÿÿÿ(|c†ÿÿÿÿ˜ñ²·Çÿÿ€z®·Çÿÿ@xK·Çÿÿ@Í=K·Çÿÿ" alt="@xK·Çÿÿ`U=K·ÇÿÿI‡u…ÿÿÿÿ"
+  VNODE 0xffffc7b702ae7a80 type=UNK(18446682187570752960) vfsp=0x1 data=0x0
+  VNODE 0x3620030518 type=UNK(0) vfsp=0x0 data=0x0
+  VNODES: 2
+  next_mount=0x0
+
+TOTAL: 22 mounts, 44 vnodes
+END

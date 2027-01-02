@@ -1,0 +1,53 @@
+krw_read v23 (comprehensive pmap finder)
+ARGS kdata=0xffffffff850e0000 kpipe=0xffffc7b7416e2ac0 rwpair=3/4 rwpipe=5/6
+TARGET vmspace=0xffffc7b7017652f8
+Testing 8 candidates from vmspace dump
+
+CAND[0] 0xffffc7bb3339e6d0
+  -> SKIP (known proc pointer at vmspace+0x020)
+
+CAND[1] 0xffffffff879b8758
+  read pml4u rc=0 val=0x0
+  read cr3 rc=0 val=0x0
+  pml4u=0x0 cr3=0x0
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[2] 0xffffc7b7022ba500
+  read pml4u rc=0 val=0x0
+  read cr3 rc=0 val=0x1
+  pml4u=0x0 cr3=0x1
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[3] 0xffffc7b70221de80
+  read pml4u rc=0 val=0x0
+  read cr3 rc=0 val=0x33
+  pml4u=0x0 cr3=0x33
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[4] 0xffffc7b702236680
+  read pml4u rc=0 val=0x0
+  read cr3 rc=0 val=0x36
+  pml4u=0x0 cr3=0x36
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[5] 0xffffc7b70226d800
+  read pml4u rc=0 val=0x0
+  read cr3 rc=0 val=0x3f
+  pml4u=0x0 cr3=0x3f
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[6] 0xffffc7b779d07e80
+  read pml4u rc=0 val=0x0
+  read cr3 rc=0 val=0x52
+  pml4u=0x0 cr3=0x52
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[7] 0xffffc7b761b02b00
+  read pml4u rc=0 val=0x0
+  read cr3 rc=0 val=0x58
+  pml4u=0x0 cr3=0x58
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+*** NO VALID PMAP FOUND AMONG CANDIDATES ***
+Need to scan vmspace more broadly or try different approach
+END

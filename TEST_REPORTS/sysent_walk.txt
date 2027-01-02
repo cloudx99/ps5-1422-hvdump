@@ -1,0 +1,317 @@
+krw_read v26 (sysent dump with allproc walk)
+ARGS kdata=0xffffffffcc5b0000 kpipe=0xffffc3cc7d309440 rwpair=3/4 rwpipe=5/6
+TARGET allproc=0xffffffffcee89ea0
+STEP 1 read allproc head at 0xffffffffcee89ea0
+STEP 1 rc=0 errno=0 proc=0xffffc3cc7efda6d0
+STEP 2 walk allproc for PID 0
+  proc[0] 0xffffc3cc7efda6d0 pid=85
+  proc[1] 0xffffc3cc7dc019e0 pid=84
+  proc[2] 0xffffc3cc7dc00000 pid=83
+  proc[3] 0xffffc3cc7dc00cf0 pid=81
+  proc[4] 0xffffc3cc4f310cf0 pid=79
+  proc[5] 0xffffc3cc4f310000 pid=78
+  proc[6] 0xffffc3cc4f3119e0 pid=77
+  proc[7] 0xffffc3cc3fe5a6d0 pid=76
+  proc[8] 0xffffc3cc3fe599e0 pid=75
+  proc[9] 0xffffc3cc3fe58000 pid=74
+  proc[10] 0xffffc3cc3fe58cf0 pid=73
+  proc[11] 0xffffc3cc3c61a6d0 pid=72
+  proc[12] 0xffffc3cc3c618cf0 pid=71
+  proc[13] 0xffffc3cc3c618000 pid=70
+  proc[14] 0xffffc3cc3c6199e0 pid=69
+  proc[15] 0xffffc3cc3a00ccf0 pid=68
+  proc[16] 0xffffc3cc3a00c000 pid=67
+  proc[17] 0xffffc3cc3a00d9e0 pid=66
+  proc[18] 0xffffc3cc3a00e6d0 pid=65
+  proc[19] 0xffffc3cc3eb14000 pid=64
+  proc[20] 0xffffc3cc3eb14cf0 pid=63
+  proc[21] 0xffffc3cc3eb166d0 pid=62
+  proc[22] 0xffffc3cc3eb159e0 pid=61
+  proc[23] 0xffffc3cc03eb99e0 pid=60
+  proc[24] 0xffffc3cc03eba6d0 pid=59
+  proc[25] 0xffffc3cc03eb8000 pid=58
+  proc[26] 0xffffc3cc03eb8cf0 pid=57
+  proc[27] 0xffffc3cc03c4d9e0 pid=56
+  proc[28] 0xffffc3cc03c4e6d0 pid=54
+  proc[29] 0xffffc3cc03c4c000 pid=53
+  proc[30] 0xffffc3cc035166d0 pid=52
+  proc[31] 0xffffc3cc035159e0 pid=51
+  proc[32] 0xffffc3cc03514cf0 pid=50
+  proc[33] 0xffffc3cc03514000 pid=49
+  proc[34] 0xffffc3cc032ae6d0 pid=48
+  proc[35] 0xffffc3cc032accf0 pid=47
+  proc[36] 0xffffc3cc032ad9e0 pid=46
+  proc[37] 0xffffc3cc032ac000 pid=45
+  proc[38] 0xffffc3cc032959e0 pid=44
+  proc[39] 0xffffc3cc03294cf0 pid=43
+  proc[40] 0xffffc3cc032966d0 pid=42
+  proc[41] 0xffffc3cc03294000 pid=41
+  proc[42] 0xffffc3cc032819e0 pid=40
+  proc[43] 0xffffc3cc032826d0 pid=39
+  proc[44] 0xffffc3cc03280cf0 pid=38
+  proc[45] 0xffffc3cc03280000 pid=37
+  proc[46] 0xffffc3cc0309a6d0 pid=36
+  proc[47] 0xffffc3cc03098000 pid=35
+  proc[48] 0xffffc3cc03098cf0 pid=34
+  proc[49] 0xffffc3cc030999e0 pid=33
+  proc[50] 0xffffc3cc0307e6d0 pid=32
+  proc[51] 0xffffc3cc0307ccf0 pid=31
+  proc[52] 0xffffc3cc0307c000 pid=30
+  proc[53] 0xffffc3cc0307d9e0 pid=29
+  proc[54] 0xffffc3cc01d619e0 pid=28
+  proc[55] 0xffffc3cc01d60cf0 pid=27
+  proc[56] 0xffffc3cc01d60000 pid=26
+  proc[57] 0xffffc3cc01d626d0 pid=25
+  proc[58] 0xffffc3cc01c90000 pid=24
+  proc[59] 0xffffc3cc01c919e0 pid=23
+  proc[60] 0xffffc3cc01c90cf0 pid=22
+  proc[61] 0xffffc3cc01c926d0 pid=21
+  proc[62] 0xffffc3cc019cccf0 pid=20
+  proc[63] 0xffffc3cc019cc000 pid=19
+  proc[64] 0xffffc3cc019cd9e0 pid=18
+  proc[65] 0xffffc3cc019ce6d0 pid=17
+  proc[66] 0xffffc3cc018d99e0 pid=9
+  proc[67] 0xffffc3cc018d8000 pid=8
+  proc[68] 0xffffc3cc018d8cf0 pid=7
+  proc[69] 0xffffc3cc018da6d0 pid=6
+  proc[70] 0xffffc3cc01840000 pid=5
+  proc[71] 0xffffc3cc018426d0 pid=4
+  proc[72] 0xffffc3cc01840cf0 pid=3
+  proc[73] 0xffffc3cc018419e0 pid=2
+  proc[74] 0xffffc3cc017c66d0 pid=16
+  proc[75] 0xffffc3cc017c4000 pid=15
+  proc[76] 0xffffc3cc017c4cf0 pid=14
+  proc[77] 0xffffc3cc017c59e0 pid=13
+  proc[78] 0xffffc3cc017966d0 pid=12
+  proc[79] 0xffffc3cc017959e0 pid=11
+  proc[80] 0xffffc3cc01794000 pid=1
+  proc[81] 0xffffc3cc01794cf0 pid=10
+  proc[82] 0xffffffffcee88f18 pid=0
+  >>> FOUND PID 0 at 0xffffffffcee88f18 <<<
+PID 0 proc = 0xffffffffcee88f18
+STEP 3 read p_sysent at proc+0xa08
+STEP 3 rc=0 errno=0 sysent_ptr=0xffffffffcd3d0a50
+STEP 4 read sysent table (30 entries) at 0xffffffffcd3d0a50
+STEP 4 rc=0 errno=0
+SYSENT table at 0xffffffffcd3d0a50 (4096 bytes):
+
+=== Trying stride 0x20 ===
+sysent[ 0] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 1] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 2] narg=  0 flags=0x0000 call=0xffffffffccbb21d9 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[ 3] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000800000000000 ret=0x00000003 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 4] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 5] narg=  0 flags=0x0000 call=0xffffffffcbb34150 munge=0xffffffffcbb2e968 ret=0x00000000 pad=0x00000000
+sysent[ 6] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 7] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 8] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000001 ret=0xcbb2a458 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[ 9] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000001 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[10] narg=42080 flags=0xcbb2 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[11] narg=  1 flags=0x0000 call=0xffffffffcbb2a468 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[12] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcde6cc20 ret=0xcd3cae20 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[13] narg=65213 flags=0x7fff call=0xffffffffcd3d0fb0 munge=0x0000000000000000 ret=0xccc48724 pad=0xffffffff
+sysent[14] narg=34848 flags=0xcbb3 call=0xffffffffccbd20c6 munge=0x0000000000000000 ret=0xccbb44e4 pad=0xffffffff
+sysent[15] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcde6cc20 ret=0xcd3d0bd8 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[16] narg=65212 flags=0x7fff call=0xffffffffcd3d13b0 munge=0x0000000000000000 ret=0xccc285ec pad=0xffffffff
+sysent[17] narg=34648 flags=0xcbb3 call=0xffffffffccc84ba6 munge=0x0000000000000000 ret=0xccb9f747 pad=0xffffffff
+sysent[18] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcde6cc20 ret=0xcd3d0c38 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[19] narg=65211 flags=0x7fff call=0x0000000000000000 munge=0x0000000000000000 ret=0xccc9cb02 pad=0xffffffff
+sysent[20] narg=35152 flags=0xcbb3 call=0xffffffffccc111a4 munge=0x0000000000000000 ret=0xccc3d4bc pad=0xffffffff
+sysent[21] narg=  1 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcde6cc20 ret=0xcd3d0c98 pad=0xffffffff
+sysent[22] narg=65210 flags=0x7fff call=0x0000000000000000 munge=0x0000000000000000 ret=0xccc4872e pad=0xffffffff
+sysent[23] narg=35160 flags=0xcbb3 call=0xffffffffccc111a4 munge=0x0000000000000000 ret=0xccb9f796 pad=0xffffffff
+sysent[24] narg=  1 flags=0x0000 call=0x0000000000001b58 munge=0x0100000000000001 ret=0xcbb290a8 pad=0xffffffff
+  ^^ POSSIBLE NOSYS at index 24 (call=0x1b58)
+sysent[25] narg=5088 flags=0xcd3d call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[26] narg=52256 flags=0xcde6 call=0xffffffffcd3d0cf8 munge=0xc00400027ffffeb9 ret=0xcd3d0d58 pad=0xffffffff
+sysent[27] narg=  0 flags=0x0000 call=0xffffffffccc1e26c munge=0xffffffffcbb38758 ret=0xccc84ba6 pad=0xffffffff
+sysent[28] narg=  0 flags=0x0000 call=0xffffffffccc7cbec munge=0x0000000000000000 ret=0x00000001 pad=0x00000000
+sysent[29] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcbb2d2d8 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+
+=== Trying stride 0x28 ===
+sysent[ 0] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 1] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 2] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000400000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 3] narg=  3 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[ 4] narg=  0 flags=0x0000 call=0xffffffffcbb34150 munge=0xffffffffcbb2e968 ret=0x00000000 pad=0x00000000
+sysent[ 5] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 6] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 7] narg=42072 flags=0xcbb2 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[ 8] narg=42080 flags=0xcbb2 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[ 9] narg=42088 flags=0xcbb2 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[10] narg=52256 flags=0xcde6 call=0xffffffffcd3cae20 munge=0x800000037ffffebd ret=0xcd3d0fb0 pad=0xffffffff
+sysent[11] narg=34596 flags=0xccc4 call=0xffffffffcbb38820 munge=0xffffffffccbd20c6 ret=0x00000000 pad=0x00000000
+sysent[12] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcde6cc20 ret=0xcd3d0bd8 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[13] narg=5040 flags=0xcd3d call=0x0000000000000000 munge=0xffffffffccc285ec ret=0xcbb38758 pad=0xffffffff
+sysent[14] narg=  0 flags=0x0000 call=0xffffffffccb9f747 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[15] narg=3128 flags=0xcd3d call=0xc00000067ffffebb munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ POSSIBLE NOSYS at index 15 (call=0xc00000067ffffebb)
+sysent[16] narg=35152 flags=0xcbb3 call=0xffffffffccc111a4 munge=0x0000000000000000 ret=0xccc3d4bc pad=0xffffffff
+sysent[17] narg=  0 flags=0x0000 call=0xffffffffcde6cc20 munge=0xffffffffcd3d0c98 ret=0x7ffffeba pad=0x40000006
+sysent[18] narg=  0 flags=0x0000 call=0xffffffffccc4872e munge=0xffffffffcbb38958 ret=0xccc111a4 pad=0xffffffff
+sysent[19] narg=63382 flags=0xccb9 call=0x0000000000000001 munge=0x0000000000001b58 ret=0x00000001 pad=0x01000000
+  ^^ POSSIBLE NOSYS at index 19 (call=0x1)
+sysent[20] narg=5088 flags=0xcd3d call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[21] narg=3320 flags=0xcd3d call=0xc00400027ffffeb9 munge=0xffffffffcd3d0d58 ret=0x00000000 pad=0x00000000
+  ^^ POSSIBLE NOSYS at index 21 (call=0xc00400027ffffeb9)
+sysent[22] narg=34648 flags=0xcbb3 call=0xffffffffccc84ba6 munge=0x0000000000000000 ret=0xccc7cbec pad=0xffffffff
+sysent[23] narg=  1 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0xcbb2d2d8 pad=0xffffffff
+sysent[24] narg=  1 flags=0x0000 call=0xffffffffcbb2a478 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[25] narg=  1 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0xcbb2d2e0 pad=0xffffffff
+sysent[26] narg=  1 flags=0x0000 call=0xffffffffcbb2a480 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[27] narg=  0 flags=0x0000 call=0xffffffffcde6cc20 munge=0xffffffffcd3d0d88 ret=0x7ffffeb8 pad=0x80000002
+sysent[28] narg=  0 flags=0x0000 call=0xffffffffccc48778 munge=0xffffffffcbb38960 ret=0xccc84ba6 pad=0xffffffff
+sysent[29] narg=4015 flags=0xccb8 call=0x0000000100000001 munge=0x0000000000000000 ret=0x00000004 pad=0x00000000
+  ^^ POSSIBLE NOSYS at index 29 (call=0x100000001)
+
+=== Trying stride 0x30 ===
+sysent[ 0] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 1] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0xccbb21d9 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[ 2] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000800000000000 ret=0x00000003 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 3] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0xcbb34150 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[ 4] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 5] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 6] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000001 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 7] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000001 ret=0xcbb2a468 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[ 8] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcde6cc20 ret=0xcd3cae20 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[ 9] narg=  0 flags=0x0000 call=0xffffffffccc48724 munge=0xffffffffcbb38820 ret=0xccbd20c6 pad=0xffffffff
+sysent[10] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcde6cc20 ret=0xcd3d0bd8 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[11] narg=  0 flags=0x0000 call=0xffffffffccc285ec munge=0xffffffffcbb38758 ret=0xccc84ba6 pad=0xffffffff
+sysent[12] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcde6cc20 ret=0xcd3d0c38 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[13] narg=  0 flags=0x0000 call=0xffffffffccc9cb02 munge=0xffffffffcbb38950 ret=0xccc111a4 pad=0xffffffff
+sysent[14] narg=  1 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcde6cc20 ret=0xcd3d0c98 pad=0xffffffff
+sysent[15] narg=  0 flags=0x0000 call=0xffffffffccc4872e munge=0xffffffffcbb38958 ret=0xccc111a4 pad=0xffffffff
+sysent[16] narg=  1 flags=0x0000 call=0x0000000000001b58 munge=0x0100000000000001 ret=0xcbb290a8 pad=0xffffffff
+  ^^ POSSIBLE NOSYS at index 16 (call=0x1b58)
+sysent[17] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcde6cc20 ret=0xcd3d0cf8 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[18] narg=  0 flags=0x0000 call=0xffffffffccc1e26c munge=0xffffffffcbb38758 ret=0xccc84ba6 pad=0xffffffff
+sysent[19] narg=  0 flags=0x0000 call=0x0000000000000001 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ POSSIBLE NOSYS at index 19 (call=0x1)
+sysent[20] narg=  1 flags=0x0000 call=0xffffffffcbb2a478 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[21] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcbb2d2e0 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[22] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[23] narg=65208 flags=0x7fff call=0x0000000000000000 munge=0x0000000000000000 ret=0xccc48778 pad=0xffffffff
+sysent[24] narg=  0 flags=0x0000 call=0xffffffffccb80faf munge=0x0000000100000001 ret=0x00000000 pad=0x00000000
+sysent[25] narg=  0 flags=0x0000 call=0xffffffffcce91fa0 munge=0x0000000000000004 ret=0x00000000 pad=0x00000000
+sysent[26] narg=  4 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0xcce91fa0 pad=0xffffffff
+sysent[27] narg=  0 flags=0x0000 call=0xffffffffcce91fa0 munge=0x0000000000000004 ret=0x00000000 pad=0x00000000
+sysent[28] narg=  4 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0xcce91fa0 pad=0xffffffff
+sysent[29] narg=14950 flags=0x6f2f call=0x3430322d6674692d munge=0x00000000666c652e ret=0x00000000 pad=0x00000000
+  ^^ POSSIBLE NOSYS at index 29 (call=0x3430322d6674692d)
+
+=== Trying stride 0x38 ===
+sysent[ 0] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 1] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffccbb21d9 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 2] narg=  0 flags=0x0000 call=0x0000000000000003 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ POSSIBLE NOSYS at index 2 (call=0x3)
+sysent[ 3] narg=16720 flags=0xcbb3 call=0xffffffffcbb2e968 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[ 4] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[ 5] narg=42072 flags=0xcbb2 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[ 6] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000001 ret=0xcbb2a468 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[ 7] narg=  0 flags=0x0000 call=0xffffffffcde6cc20 munge=0xffffffffcd3cae20 ret=0x7ffffebd pad=0x80000003
+sysent[ 8] narg=34848 flags=0xcbb3 call=0xffffffffccbd20c6 munge=0x0000000000000000 ret=0xccbb44e4 pad=0xffffffff
+sysent[ 9] narg=3032 flags=0xcd3d call=0xc00400027ffffebc munge=0xffffffffcd3d13b0 ret=0x00000000 pad=0x00000000
+  ^^ POSSIBLE NOSYS at index 9 (call=0xc00400027ffffebc)
+sysent[10] narg=  0 flags=0x0000 call=0xffffffffccb9f747 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+sysent[11] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffccc9cb02 ret=0xcbb38950 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[12] narg=  1 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcde6cc20 ret=0xcd3d0c98 pad=0xffffffff
+sysent[13] narg=34606 flags=0xccc4 call=0xffffffffcbb38958 munge=0xffffffffccc111a4 ret=0x00000000 pad=0x00000000
+sysent[14] narg=  1 flags=0x0000 call=0xffffffffcbb290a8 munge=0xffffffffcd3d13e0 ret=0x00000000 pad=0x00000000
+sysent[15] narg=3320 flags=0xcd3d call=0xc00400027ffffeb9 munge=0xffffffffcd3d0d58 ret=0x00000000 pad=0x00000000
+  ^^ POSSIBLE NOSYS at index 15 (call=0xc00400027ffffeb9)
+sysent[16] narg=  0 flags=0x0000 call=0xffffffffccc7cbec munge=0x0000000000000000 ret=0x00000001 pad=0x00000000
+sysent[17] narg=  0 flags=0x0000 call=0x0fffffff00000001 munge=0xffffffffcbb2a478 ret=0x00000000 pad=0x00000000
+  ^^ POSSIBLE NOSYS at index 17 (call=0xfffffff00000001)
+sysent[18] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcbb2d2e0 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[19] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0xcde6cc20 pad=0xffffffff
+  ^^ UNUSED SLOT
+sysent[20] narg=  0 flags=0x0000 call=0xffffffffccc48778 munge=0xffffffffcbb38960 ret=0xccc84ba6 pad=0xffffffff
+sysent[21] narg=  0 flags=0x0000 call=0x0000000000000004 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ POSSIBLE NOSYS at index 21 (call=0x4)
+sysent[22] narg=  0 flags=0x0000 call=0xffffffffcce91fa0 munge=0x0000000000000004 ret=0x00000000 pad=0x00000000
+sysent[23] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0xffffffffcce91fa0 ret=0x00000004 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[24] narg=  4 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0xcce91fa0 pad=0xffffffff
+sysent[25] narg=26925 flags=0x6674 call=0x00000000666c652e munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ POSSIBLE NOSYS at index 25 (call=0x666c652e)
+sysent[26] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[27] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[28] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+sysent[29] narg=  0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000
+  ^^ UNUSED SLOT
+
+=== RAW HEX DUMP (first 512 bytes) ===
+0x000: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x040: 00 00 00 00 00 00 00 00 d9 21 bb cc ff ff ff ff
+0x050: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x060: 00 00 00 00 00 40 00 00 00 00 00 00 00 00 00 00
+0x070: 00 00 00 00 00 80 00 00 03 00 00 00 00 00 00 00
+0x080: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x090: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x0a0: 00 00 00 00 00 00 00 00 50 41 b3 cb ff ff ff ff
+0x0b0: 68 e9 b2 cb ff ff ff ff 00 00 00 00 00 00 00 00
+0x0c0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x0d0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x0e0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x0f0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x100: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x110: 01 00 00 00 00 00 00 00 58 a4 b2 cb ff ff ff ff
+0x120: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x130: 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00
+0x140: 60 a4 b2 cb ff ff ff ff 00 00 00 00 00 00 00 00
+0x150: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x160: 01 00 00 00 00 00 00 00 68 a4 b2 cb ff ff ff ff
+0x170: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x180: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x190: 20 cc e6 cd ff ff ff ff 20 ae 3c cd ff ff ff ff
+0x1a0: bd fe ff 7f 03 00 00 80 b0 0f 3d cd ff ff ff ff
+0x1b0: 00 00 00 00 00 00 00 00 24 87 c4 cc ff ff ff ff
+0x1c0: 20 88 b3 cb ff ff ff ff c6 20 bd cc ff ff ff ff
+0x1d0: 00 00 00 00 00 00 00 00 e4 44 bb cc ff ff ff ff
+0x1e0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x1f0: 20 cc e6 cd ff ff ff ff d8 0b 3d cd ff ff ff ff
+END

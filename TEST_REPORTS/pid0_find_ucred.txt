@@ -1,0 +1,347 @@
+krw_read v14 (find ucred in PID 0 proc)
+ARGS kdata=0xffffffff850e0000 kpipe=0xffffc7bb30903840 rwpair=3/4 rwpipe=5/6
+TARGET proc=0xffffffff879b8f18 (PID 0)
+STEP 1 read proc 4K at 0xffffffff879b8f18
+STEP 1 rc=0 errno=0
+
+=== SCANNING PROC FOR KERNEL POINTERS ===
+PTR[0] proc+0x008 = 0xffffc7b7017959e0
+PTR[1] proc+0x010 = 0xffffffff879b8880
+PTR[2] proc+0x018 = 0xffffc7b76bd860e0
+PTR[3] proc+0x020 = 0xffffffff856bb54d
+PTR[4] proc+0x040 = 0xffffc7b70176a400
+PTR[5] proc+0x048 = 0xffffc7b701793540
+PTR[6] proc+0x058 = 0xffffc7b70176a200
+PTR[7] proc+0x060 = 0xffffc7b701787300
+PTR[8] proc+0x098 = 0xffffffff879b9048
+PTR[9] proc+0x0a8 = 0xffffc7b70178d000
+PTR[10] proc+0x0c8 = 0xffffc7b701765000
+PTR[11] proc+0x0d0 = 0xffffc7b702b74000
+PTR[12] proc+0x0d8 = 0xffffffff879b8768
+PTR[13] proc+0x0f8 = 0xffffc7b702b74000
+PTR[14] proc+0x100 = 0xffffffff879b8f18
+PTR[15] proc+0x108 = 0xffffc7b702b74000
+PTR[16] proc+0x118 = 0xffffc7b7024067e0
+PTR[17] proc+0x130 = 0xffffffff856e3fdd
+PTR[18] proc+0x150 = 0xffffffff8572db9c
+PTR[19] proc+0x170 = 0xffffffff85738770
+PTR[20] proc+0x190 = 0xffffffff856e3fea
+PTR[21] proc+0x1e0 = 0xffffffff879b90f0
+PTR[22] proc+0x1e8 = 0xffffffff879b8f18
+PTR[23] proc+0x200 = 0xffffffff879b81e0
+PTR[24] proc+0x5c8 = 0xffffffff00000000
+PTR[25] proc+0xa08 = 0xffffffff85f00a50
+PTR[26] proc+0xb38 = 0xffffffff879b8758
+PTR[27] proc+0xb40 = 0xffffc7b701753940
+PTR[28] proc+0xb98 = 0xffffffff879b9048
+PTR[29] proc+0xbb8 = 0xffffffff879b8f18
+PTR[30] proc+0xbd8 = 0xffffffff879b9ae8
+PTR[31] proc+0xbe8 = 0xffffc7b70177fa00
+PTR[32] proc+0xc28 = 0xffffffff00000000
+PTR[33] proc+0xd20 = 0xffffffffffffffff
+PTR[34] proc+0xd28 = 0xffffffffffffffff
+PTR[35] proc+0xd30 = 0xffffffffffffffff
+PTR[36] proc+0xd38 = 0xffffffffffffffff
+PTR[37] proc+0xd40 = 0xffffffffffffffff
+PTR[38] proc+0xd48 = 0xffffffffffffffff
+PTR[39] proc+0xd50 = 0xffffffffffffffff
+PTR[40] proc+0xd58 = 0xffffffffffffffff
+PTR[41] proc+0xd60 = 0xffffffffffffffff
+PTR[42] proc+0xd68 = 0xffffffffffffffff
+PTR[43] proc+0xd70 = 0xffffffffffffffff
+PTR[44] proc+0xd78 = 0xffffffffffffffff
+PTR[45] proc+0xd80 = 0xffffffffffffffff
+PTR[46] proc+0xd88 = 0xffffffffffffffff
+PTR[47] proc+0xd90 = 0xffffffffffffffff
+PTR[48] proc+0xd98 = 0xffffffffffffffff
+PTR[49] proc+0xda0 = 0xffffffffffffffff
+PTR[50] proc+0xda8 = 0xffffffffffffffff
+PTR[51] proc+0xdb0 = 0xffffffffffffffff
+PTR[52] proc+0xdb8 = 0xffffffffffffffff
+PTR[53] proc+0xdc0 = 0xffffffffffffffff
+PTR[54] proc+0xdc8 = 0xffffffffffffffff
+PTR[55] proc+0xdd0 = 0xffffffffffffffff
+PTR[56] proc+0xdd8 = 0xffffffffffffffff
+PTR[57] proc+0xde0 = 0xffffffffffffffff
+PTR[58] proc+0xde8 = 0xffffffffffffffff
+PTR[59] proc+0xdf0 = 0xffffffffffffffff
+PTR[60] proc+0xdf8 = 0xffffffffffffffff
+PTR[61] proc+0xe00 = 0xffffffffffffffff
+PTR[62] proc+0xe08 = 0xffffffffffffffff
+PTR[63] proc+0xe10 = 0xffffffffffffffff
+PTR[64] proc+0xe20 = 0xffffffff85723960
+PTR[65] proc+0xe40 = 0xffffffff85723960
+PTR[66] proc+0xe58 = 0xffffffff85723960
+PTR[67] proc+0xe78 = 0xffffffff85723960
+PTR[68] proc+0xe90 = 0xffffffff857980a0
+PTR[69] proc+0xec0 = 0xffffffff879b8880
+PTR[70] proc+0xec8 = 0xffffffff85758684
+PTR[71] proc+0xef0 = 0xffffffff857439d3
+PTR[72] proc+0xf20 = 0xffffc7b701765000
+PTR[73] proc+0xf30 = 0xffffc7b701766000
+PTR[74] proc+0xf38 = 0xffffc7b75ffb0bc0
+PTR[75] proc+0xf48 = 0xffffffff85783147
+PTR[76] proc+0xf68 = 0xffffffff856f9e54
+PTR[77] proc+0xf88 = 0xffffc7bb333c59e0
+PTR[78] proc+0xf90 = 0xffffc7b7017eb900
+PTR[79] proc+0xf98 = 0xffffc7b7018b5e00
+PTR[80] proc+0xfa0 = 0xffffffff85783194
+PTR[81] proc+0xfc8 = 0xffffffff8575869b
+PTR[82] proc+0xff0 = 0xffffffff879b9f00
+PTR[83] proc+0xff8 = 0xffffc7b7019bef00
+TOTAL kernel pointers in proc: 84
+
+=== CHECKING EACH POINTER FOR UCRED LAYOUT ===
+
+CHECK[0] 0xffffc7b7017959e0 ... uid/ruid != 0
+
+CHECK[1] 0xffffffff879b8880 ... uid/ruid != 0
+
+CHECK[2] 0xffffc7b76bd860e0 ... uid/ruid != 0
+
+CHECK[4] 0xffffc7b70176a400 ... uid/ruid != 0
+
+CHECK[5] 0xffffc7b701793540 ... uid/ruid != 0
+
+CHECK[6] 0xffffc7b70176a200 ... uid/ruid=0 -> layout mismatch
+
+CHECK[7] 0xffffc7b701787300 ... uid/ruid != 0
+
+CHECK[8] 0xffffffff879b9048 ... uid/ruid != 0
+
+CHECK[9] 0xffffc7b70178d000 ... uid/ruid=0 -> layout mismatch
+
+CHECK[10] 0xffffc7b701765000 ... uid/ruid != 0
+
+CHECK[11] 0xffffc7b702b74000 ... uid/ruid != 0
+
+CHECK[12] 0xffffffff879b8768 ... uid/ruid != 0
+
+CHECK[13] 0xffffc7b702b74000 ... uid/ruid != 0
+
+CHECK[15] 0xffffc7b702b74000 ... uid/ruid != 0
+
+CHECK[16] 0xffffc7b7024067e0 ... uid/ruid != 0
+
+CHECK[17] 0xffffffff856e3fdd ... uid/ruid != 0
+
+CHECK[18] 0xffffffff8572db9c ... uid/ruid != 0
+
+CHECK[19] 0xffffffff85738770 ... uid/ruid != 0
+
+CHECK[20] 0xffffffff856e3fea ... uid/ruid != 0
+
+CHECK[21] 0xffffffff879b90f0 ... uid/ruid != 0
+
+CHECK[23] 0xffffffff879b81e0 ... uid/ruid != 0
+
+CHECK[24] 0xffffffff00000000 ... READ FAIL
+
+CHECK[25] 0xffffffff85f00a50 ... uid/ruid=0 -> layout mismatch
+
+CHECK[26] 0xffffffff879b8758 ... uid/ruid != 0
+
+CHECK[27] 0xffffc7b701753940 ... uid/ruid != 0
+
+CHECK[28] 0xffffffff879b9048 ... uid/ruid != 0
+
+CHECK[30] 0xffffffff879b9ae8 ... uid/ruid != 0
+
+CHECK[31] 0xffffc7b70177fa00 ... uid/ruid=0 -> layout mismatch
+
+CHECK[32] 0xffffffff00000000 ... READ FAIL
+
+CHECK[33] 0xffffffffffffffff ... READ FAIL
+
+CHECK[34] 0xffffffffffffffff ... READ FAIL
+
+CHECK[35] 0xffffffffffffffff ... READ FAIL
+
+CHECK[36] 0xffffffffffffffff ... READ FAIL
+
+CHECK[37] 0xffffffffffffffff ... READ FAIL
+
+CHECK[38] 0xffffffffffffffff ... READ FAIL
+
+CHECK[39] 0xffffffffffffffff ... READ FAIL
+
+CHECK[40] 0xffffffffffffffff ... READ FAIL
+
+CHECK[41] 0xffffffffffffffff ... READ FAIL
+
+CHECK[42] 0xffffffffffffffff ... READ FAIL
+
+CHECK[43] 0xffffffffffffffff ... READ FAIL
+
+CHECK[44] 0xffffffffffffffff ... READ FAIL
+
+CHECK[45] 0xffffffffffffffff ... READ FAIL
+
+CHECK[46] 0xffffffffffffffff ... READ FAIL
+
+CHECK[47] 0xffffffffffffffff ... READ FAIL
+
+CHECK[48] 0xffffffffffffffff ... READ FAIL
+
+CHECK[49] 0xffffffffffffffff ... READ FAIL
+
+CHECK[50] 0xffffffffffffffff ... READ FAIL
+
+CHECK[51] 0xffffffffffffffff ... READ FAIL
+
+CHECK[52] 0xffffffffffffffff ... READ FAIL
+
+CHECK[53] 0xffffffffffffffff ... READ FAIL
+
+CHECK[54] 0xffffffffffffffff ... READ FAIL
+
+CHECK[55] 0xffffffffffffffff ... READ FAIL
+
+CHECK[56] 0xffffffffffffffff ... READ FAIL
+
+CHECK[57] 0xffffffffffffffff ... READ FAIL
+
+CHECK[58] 0xffffffffffffffff ... READ FAIL
+
+CHECK[59] 0xffffffffffffffff ... READ FAIL
+
+CHECK[60] 0xffffffffffffffff ... READ FAIL
+
+CHECK[61] 0xffffffffffffffff ... READ FAIL
+
+CHECK[62] 0xffffffffffffffff ... READ FAIL
+
+CHECK[63] 0xffffffffffffffff ... READ FAIL
+
+CHECK[64] 0xffffffff85723960 ... uid/ruid != 0
+
+CHECK[65] 0xffffffff85723960 ... uid/ruid != 0
+
+CHECK[66] 0xffffffff85723960 ... uid/ruid != 0
+
+CHECK[67] 0xffffffff85723960 ... uid/ruid != 0
+
+CHECK[68] 0xffffffff857980a0 ... uid/ruid != 0
+
+CHECK[69] 0xffffffff879b8880 ... uid/ruid != 0
+
+CHECK[70] 0xffffffff85758684 ... uid/ruid != 0
+
+CHECK[71] 0xffffffff857439d3 ... uid/ruid != 0
+
+CHECK[72] 0xffffc7b701765000 ... uid/ruid != 0
+
+CHECK[73] 0xffffc7b701766000 ... uid/ruid != 0
+
+CHECK[74] 0xffffc7b75ffb0bc0 ... uid/ruid != 0
+
+CHECK[75] 0xffffffff85783147 ... uid/ruid != 0
+
+CHECK[76] 0xffffffff856f9e54 ... uid/ruid != 0
+
+CHECK[77] 0xffffc7bb333c59e0 ... uid/ruid != 0
+
+CHECK[78] 0xffffc7b7017eb900 ... uid/ruid != 0
+
+CHECK[79] 0xffffc7b7018b5e00 ... uid/ruid != 0
+
+CHECK[80] 0xffffffff85783194 ... uid/ruid != 0
+
+CHECK[81] 0xffffffff8575869b ... uid/ruid != 0
+
+CHECK[82] 0xffffffff879b9f00 ... uid/ruid != 0
+
+CHECK[83] 0xffffc7b7019bef00 ... uid/ruid != 0
+
+*** NO UCRED FOUND in proc pointers ***
+Trying extended search: reading 256 bytes from each candidate...
+
+*** DEFINITELY NO UCRED IN PROC POINTERS ***
+ucred must be at different offset or accessed differently
+
+=== ALL PROC POINTERS WITH OFFSETS ===
+OFF +0x008 = 0xffffc7b7017959e0
+OFF +0x010 = 0xffffffff879b8880
+OFF +0x018 = 0xffffc7b76bd860e0
+OFF +0x020 = 0xffffffff856bb54d
+OFF +0x040 = 0xffffc7b70176a400
+OFF +0x048 = 0xffffc7b701793540
+OFF +0x058 = 0xffffc7b70176a200
+OFF +0x060 = 0xffffc7b701787300
+OFF +0x098 = 0xffffffff879b9048
+OFF +0x0a8 = 0xffffc7b70178d000
+OFF +0x0c8 = 0xffffc7b701765000
+OFF +0x0d0 = 0xffffc7b702b74000
+OFF +0x0d8 = 0xffffffff879b8768
+OFF +0x0f8 = 0xffffc7b702b74000
+OFF +0x100 = 0xffffffff879b8f18
+OFF +0x108 = 0xffffc7b702b74000
+OFF +0x118 = 0xffffc7b7024067e0
+OFF +0x130 = 0xffffffff856e3fdd
+OFF +0x150 = 0xffffffff8572db9c
+OFF +0x170 = 0xffffffff85738770
+OFF +0x190 = 0xffffffff856e3fea
+OFF +0x1e0 = 0xffffffff879b90f0
+OFF +0x1e8 = 0xffffffff879b8f18
+OFF +0x200 = 0xffffffff879b81e0
+OFF +0x5c8 = 0xffffffff00000000
+OFF +0xa08 = 0xffffffff85f00a50
+OFF +0xb38 = 0xffffffff879b8758
+OFF +0xb40 = 0xffffc7b701753940
+OFF +0xb98 = 0xffffffff879b9048
+OFF +0xbb8 = 0xffffffff879b8f18
+OFF +0xbd8 = 0xffffffff879b9ae8
+OFF +0xbe8 = 0xffffc7b70177fa00
+OFF +0xc28 = 0xffffffff00000000
+OFF +0xd20 = 0xffffffffffffffff
+OFF +0xd28 = 0xffffffffffffffff
+OFF +0xd30 = 0xffffffffffffffff
+OFF +0xd38 = 0xffffffffffffffff
+OFF +0xd40 = 0xffffffffffffffff
+OFF +0xd48 = 0xffffffffffffffff
+OFF +0xd50 = 0xffffffffffffffff
+OFF +0xd58 = 0xffffffffffffffff
+OFF +0xd60 = 0xffffffffffffffff
+OFF +0xd68 = 0xffffffffffffffff
+OFF +0xd70 = 0xffffffffffffffff
+OFF +0xd78 = 0xffffffffffffffff
+OFF +0xd80 = 0xffffffffffffffff
+OFF +0xd88 = 0xffffffffffffffff
+OFF +0xd90 = 0xffffffffffffffff
+OFF +0xd98 = 0xffffffffffffffff
+OFF +0xda0 = 0xffffffffffffffff
+OFF +0xda8 = 0xffffffffffffffff
+OFF +0xdb0 = 0xffffffffffffffff
+OFF +0xdb8 = 0xffffffffffffffff
+OFF +0xdc0 = 0xffffffffffffffff
+OFF +0xdc8 = 0xffffffffffffffff
+OFF +0xdd0 = 0xffffffffffffffff
+OFF +0xdd8 = 0xffffffffffffffff
+OFF +0xde0 = 0xffffffffffffffff
+OFF +0xde8 = 0xffffffffffffffff
+OFF +0xdf0 = 0xffffffffffffffff
+OFF +0xdf8 = 0xffffffffffffffff
+OFF +0xe00 = 0xffffffffffffffff
+OFF +0xe08 = 0xffffffffffffffff
+OFF +0xe10 = 0xffffffffffffffff
+OFF +0xe20 = 0xffffffff85723960
+OFF +0xe40 = 0xffffffff85723960
+OFF +0xe58 = 0xffffffff85723960
+OFF +0xe78 = 0xffffffff85723960
+OFF +0xe90 = 0xffffffff857980a0
+OFF +0xec0 = 0xffffffff879b8880
+OFF +0xec8 = 0xffffffff85758684
+OFF +0xef0 = 0xffffffff857439d3
+OFF +0xf20 = 0xffffc7b701765000
+OFF +0xf30 = 0xffffc7b701766000
+OFF +0xf38 = 0xffffc7b75ffb0bc0
+OFF +0xf48 = 0xffffffff85783147
+OFF +0xf68 = 0xffffffff856f9e54
+OFF +0xf88 = 0xffffc7bb333c59e0
+OFF +0xf90 = 0xffffc7b7017eb900
+OFF +0xf98 = 0xffffc7b7018b5e00
+OFF +0xfa0 = 0xffffffff85783194
+OFF +0xfc8 = 0xffffffff8575869b
+OFF +0xff0 = 0xffffffff879b9f00
+OFF +0xff8 = 0xffffc7b7019bef00
+END

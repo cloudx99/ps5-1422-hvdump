@@ -1,0 +1,3 @@
+BLK phys=0x64800000 nonzero=55797/65536 sig=0 svm=0 elf=0 jboot=0 fail=0
+BLK phys=0x64810000 nonzero=61117/65536 sig=0 svm=0 elf=0 jboot=0 fail=0
+BLK phys=0x64820000 nonzero=41143/49152 sig=0 svm=0 elf=0 jboot=0 fail=0

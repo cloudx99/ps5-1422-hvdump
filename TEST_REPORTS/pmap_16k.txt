@@ -1,0 +1,92 @@
+krw_read v24 (16K vmspace dump + pmap finder)
+ARGS kdata=0xffffffff850e0000 kpipe=0xffffc7bb309006c0 rwpair=3/4 rwpipe=5/6
+TARGET vmspace=0xffffc7b7017652f8, dump 16 KB
+STEP 1 dump 16K at vmspace 0xffffc7b7017652f8
+STEP 1 rc=0 errno=0
+OK dump nonzero=8392 bytes
+
+=== PHASE 2: Extracting kernel pointers ===
+Extracted 279 unique kernel pointers
+After dedup: 25 unique candidates
+
+=== PHASE 3: Testing candidates as pmap ===
+
+CAND[0] 0xffffc7bb333c4cf0
+  pml4u rc=0 val=0xffffffff856bb54d
+  cr3 rc=0 val=0x20031700
+  pml4u=0xffffffff856bb54d cr3=0x20031700
+  -> cr3 not page-aligned
+
+CAND[1] 0xffffffff879b8758
+  pml4u rc=0 val=0x0
+  cr3 rc=0 val=0x0
+  pml4u=0x0 cr3=0x0
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[2] 0xffffc7b7022ba500
+  pml4u rc=0 val=0x0
+  cr3 rc=0 val=0x1
+  pml4u=0x0 cr3=0x1
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[3] 0xffffc7b70221de80
+  pml4u rc=0 val=0x0
+  cr3 rc=0 val=0x33
+  pml4u=0x0 cr3=0x33
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[4] 0xffffc7b702236680
+  pml4u rc=0 val=0x0
+  cr3 rc=0 val=0x36
+  pml4u=0x0 cr3=0x36
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[5] 0xffffc7b70226d800
+  pml4u rc=0 val=0x0
+  cr3 rc=0 val=0x3f
+  pml4u=0x0 cr3=0x3f
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[6] 0xffffc7b779d07e80
+  pml4u rc=0 val=0x0
+  cr3 rc=0 val=0x52
+  pml4u=0x0 cr3=0x52
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[7] 0xffffc7b761b02b00
+  pml4u rc=0 val=0x0
+  cr3 rc=0 val=0x58
+  pml4u=0x0 cr3=0x58
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[8] 0xffffffff857eb160
+  pml4u rc=0 val=0xfef33d54fef33d2c
+  cr3 rc=0 val=0xfef33d9efef33d2c
+  pml4u=0xfef33d54fef33d2c cr3=0xfef33d9efef33d2c
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[9] 0xffffffff88264000
+  pml4u rc=0 val=0x892bdfa08a006c65
+  cr3 rc=0 val=0x800000003
+  pml4u=0x892bdfa08a006c65 cr3=0x800000003
+  -> cr3 not page-aligned
+
+CAND[10] 0xffffc7b70175be10
+  pml4u rc=0 val=0xffffc7b70175be50
+  cr3 rc=0 val=0xffffffff84660870
+  pml4u=0xffffc7b70175be50 cr3=0xffffffff84660870
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[11] 0xffffc7b701773e00
+  pml4u rc=0 val=0xffffc7b701768e00
+  cr3 rc=0 val=0xef00000001
+  pml4u=0xffffc7b701768e00 cr3=0xef00000001
+  -> cr3 not page-aligned
+
+CAND[12] 0xffffc7b701768e70
+  pml4u rc=0 val=0x0
+  cr3 rc=0 val=0x0
+  pml4u=0x0 cr3=0x0
+  -> invalid: !pml4u || !cr3 || pml4u < cr3
+
+CAND[13] 0xffffffff84400000

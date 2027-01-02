@@ -1,0 +1,14 @@
+krw_read v5 (PID 95 vmspace walk)
+ARGS kdata=0xffffffff850e0000 kpipe=0xffffc7bb3130c000 rwpair=3/4 rwpipe=5/6
+TARGET vmspace=0xffffc7bb33395b58
+STEP 1 read pmap at vmspace+0x2e8
+STEP 1 rc=0 errno=0 pmap=0xffffffff8576abce
+STEP 2 read pml4u at pmap+0x20
+STEP 2 rc=0 pml4u=0x7369676572206465
+STEP 3 read cr3 at pmap+0x28
+STEP 3 rc=0 cr3=0x2074696220726574
+DMAP base=0x52f4fe0351adfef1 pml4_phys=0x574
+STEP 4 read PML4 page at dmap+pml4_phys
+STEP 4 rc=-1
+FATAL pml4_read
+END

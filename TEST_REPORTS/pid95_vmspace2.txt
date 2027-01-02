@@ -1,0 +1,7 @@
+krw_read v7 (PID 95 vmspace walk)
+ARGS kdata=0xffffffff850e0000 kpipe=0xffffc7bb30900d80 rwpair=3/4 rwpipe=5/6
+TARGET vmspace=0xffffc7b7017652f8
+STEP 1 read pmap at vmspace+0x2e8
+STEP 1 rc=0 errno=0 pmap=0x0
+FATAL pmap
+END

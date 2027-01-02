@@ -1,0 +1,12 @@
+krw_read v9 (PID 95 pmap walk)
+ARGS kdata=0xffffffff850e0000 kpipe=0xffffc7bb30903cc0 rwpair=3/4 rwpipe=5/6
+TARGET pmap=0xffffc7bb3339e6d0
+STEP 1 read pml4u at pmap+0x20
+STEP 1 rc=0 errno=0 pml4u=0xffffffff856bb54d
+STEP 2 read cr3 at pmap+0x28
+STEP 2 rc=0 errno=0 cr3=0x20030900
+DMAP base=0xffffffff6568ac4d pml4_phys=0x900
+STEP 3 read PML4 page at dmap+pml4_phys
+STEP 3 rc=-1
+FATAL pml4_read
+END

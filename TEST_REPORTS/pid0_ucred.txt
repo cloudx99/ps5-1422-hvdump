@@ -1,0 +1,965 @@
+krw_read v13 (PID 0 ucred dump 4K)
+ARGS kdata=0xffffffff850e0000 kpipe=0xffffc7bb309033c0 rwpair=3/4 rwpipe=5/6
+TARGET ucred=0xffffffff856bb54d (shared kernel credentials)
+STEP 1 read 4K at ucred 0xffffffff856bb54d
+STEP 1 rc=0 errno=0
+OK nonzero=3931
+
+=== ALL NON-ZERO QWORDS ===
+NZ +0x000 = 0x20737365636f7270
+NZ +0x008 = 0x6564006b636f6c73
+NZ +0x010 = 0x74696e695f79616c
+NZ +0x018 = 0x20746f4e006c6169
+NZ +0x020 = 0x6972637365442061
+NZ +0x028 = 0x66655200726f7470
+NZ +0x030 = 0x200065636e657265
+NZ +0x038 = 0x7073206867696828
+NZ +0x040 = 0x696d697420646565
+NZ +0x048 = 0x002952444420676e
+NZ +0x050 = 0x000a4549424d4f5a
+NZ +0x058 = 0x203a206425207325
+NZ +0x060 = 0x6c756f6873207449
+NZ +0x068 = 0x616820746f6e2064
+NZ +0x070 = 0x6e6973206e657070
+NZ +0x078 = 0x2073666c6d206563
+NZ +0x080 = 0x2074276e73656f64
+NZ +0x088 = 0x2074726f70707573
+NZ +0x090 = 0x6f6974617265706f
+NZ +0x098 = 0x65736f687420736e
+NZ +0x0a0 = 0x7720657375616320
+NZ +0x0a8 = 0x202e676e69746972
+NZ +0x0b0 = 0x656364000a646c25
+NZ +0x0b8 = 0x4255530031667566
+NZ +0x0c0 = 0x4231314731315200
+NZ +0x0c8 = 0x3232475f465f3031
+NZ +0x0d0 = 0x3031325442726f46
+NZ +0x0d8 = 0x326e654700515030
+NZ +0x0e0 = 0x7561746573005256
+NZ +0x0e8 = 0x726464615f746964
+NZ +0x0f0 = 0x686300646973613a
+NZ +0x0f8 = 0x0044495020646c69
+NZ +0x100 = 0x77004449206d6573
+NZ +0x108 = 0x7465730068636968
+NZ +0x110 = 0x73613a6b73616d6b
+NZ +0x118 = 0x737365636375735f
+NZ +0x120 = 0x75716b7361745f00
+NZ +0x128 = 0x726174735f657565
+NZ +0x130 = 0x6461657268745f74
+NZ +0x138 = 0x435f504d43440073
+NZ +0x140 = 0x4b4e494c5f45444f
+NZ +0x148 = 0x732500504f54535f
+NZ +0x150 = 0x3d656e696c202928
+NZ +0x158 = 0x656b636170206425
+NZ +0x160 = 0x253d657a69732074
+NZ +0x168 = 0x6f6e20736920757a
+NZ +0x170 = 0x2c64696c61762074
+NZ +0x178 = 0x20646c756f687320
+NZ +0x180 = 0x000a757a25203d3e
+NZ +0x188 = 0x6365645f69726576
+NZ +0x190 = 0x4f4c007264685f69
+NZ +0x198 = 0x6564706177730057
+NZ +0x1a0 = 0x6574656c65645f76
+NZ +0x1a8 = 0x44494c41564e4900
+NZ +0x1b0 = 0x5f4543495645445f
+NZ +0x1b8 = 0x0054534555514552
+NZ +0x1c0 = 0x4f435f544e455645
+NZ +0x1c8 = 0x455a5f5245544e55
+NZ +0x1d0 = 0x7020202020004f52
+NZ +0x1d8 = 0x302578303a206574
+NZ +0x1e0 = 0x6f69000a786c3631
+NZ +0x1e8 = 0x727300636f6c6c61
+NZ +0x1f0 = 0x74616572635f6374
+NZ +0x1f8 = 0x735f007665645f65
+NZ +0x200 = 0x6464446c62536563
+NZ +0x208 = 0x526b636568436d53
+NZ +0x210 = 0x5272657473696765
+NZ +0x218 = 0x3265736e6f707365
+NZ +0x220 = 0x6563696c735f6700
+NZ +0x228 = 0x64656c696f70735f
+NZ +0x230 = 0x002973252f702528
+NZ +0x238 = 0x524f53525543485b
+NZ +0x240 = 0x205d524f52524520
+NZ +0x248 = 0x64203a206925203a
+NZ +0x250 = 0x746e6920632d6563
+NZ +0x258 = 0x7265206c616e7265
+NZ +0x260 = 0x000a642520726f72
+NZ +0x268 = 0x696f6a3a6c77746d
+NZ +0x270 = 0x205d434c575b006e
+NZ +0x278 = 0x696765725f636c77
+NZ +0x280 = 0x6972645f72657473
+NZ +0x288 = 0x6c69616620726576
+NZ +0x290 = 0x25783028202e6465
+NZ +0x298 = 0x7852000a29783830
+NZ +0x2a0 = 0x4c7564704d78614d
+NZ +0x2a8 = 0x467065654b006e65
+NZ +0x2b0 = 0x6d007277506c6c75
+NZ +0x2b8 = 0x6e7973615f6c7774
+NZ +0x2c0 = 0x6563697665440063
+NZ +0x2c8 = 0x2121217973756220
+NZ +0x2d0 = 0x706d00756c25000a
+NZ +0x2d8 = 0x253a6f666e493a34
+NZ +0x2e0 = 0x6365643a73253a73
+NZ +0x2e8 = 0x6361703e2d733569
+NZ +0x2f0 = 0x657a69735f74656b
+NZ +0x2f8 = 0x30257830203d2020
+NZ +0x300 = 0x3a34706d000a7838
+NZ +0x308 = 0x3a73253a6f666e49
+NZ +0x310 = 0x6c796170203a7325
+NZ +0x318 = 0x725f6e3e2d64616f
+NZ +0x320 = 0x3d20202020206765
+NZ +0x328 = 0x0a78383025783020
+NZ +0x330 = 0x72453a6934706d00
+NZ +0x338 = 0x493a73253a726f72
+NZ +0x340 = 0x203a64696c61766e
+NZ +0x348 = 0x3d73736572646461
+NZ +0x350 = 0x786c363130257830
+NZ +0x358 = 0x303d657a6973202c
+NZ +0x360 = 0x20786c3631302578
+NZ +0x368 = 0x000a3d3d3d3d3d3c
+NZ +0x370 = 0x7272453a6934706d
+NZ +0x378 = 0x706d3a73253a726f
+NZ +0x380 = 0x766564746e695f34
+NZ +0x388 = 0x72775f617461645f
+NZ +0x390 = 0x6f6d656d5f657469
+NZ +0x398 = 0x6961662029287972
+NZ +0x3a0 = 0x302578302064656c
+NZ +0x3a8 = 0x3d3d3d3d3c207838
+NZ +0x3b0 = 0x493a34706d000a3d
+NZ +0x3b8 = 0x253a73253a6f666e
+NZ +0x3c0 = 0x723e2d706f203a73
+NZ +0x3c8 = 0x202020746c757365
+NZ +0x3d0 = 0x3d20202020202020
+NZ +0x3d8 = 0x0a78383025783020
+NZ +0x3e0 = 0x6170203a42444b00
+NZ +0x3e8 = 0x727563000a63696e
+NZ +0x3f0 = 0x7320796c746e6572
+NZ +0x3f8 = 0x2064657463656c65
+NZ +0x400 = 0x6b6361622042444b
+NZ +0x408 = 0x6e72656b00646e65
+NZ +0x410 = 0x61735f74696e692e
+NZ +0x418 = 0x5f65646f6d5f6566
+NZ +0x420 = 0x6d69745f74696177
+NZ +0x428 = 0x4220495343530065
+NZ +0x430 = 0x617373654d205244
+NZ +0x438 = 0x00746e6553206567
+NZ +0x440 = 0x5f6d61635f656373
+NZ +0x448 = 0x6f6c5f726f727265
+NZ +0x450 = 0x0074726174735f67
+NZ +0x458 = 0x6e696c5f6e72656b
+NZ +0x460 = 0x6362696c5f64656b
+NZ +0x468 = 0x79645f6e72656b00
+NZ +0x470 = 0x7465675f62696c6e
+NZ +0x478 = 0x6e72656b62696c5f
+NZ +0x480 = 0x5f747865745f6c65
+NZ +0x488 = 0x00746e656d676573
+NZ +0x490 = 0x64735f3569636564
+NZ +0x498 = 0x6c746e6576655f6b
+NZ +0x4a0 = 0x67203a732500676f
+NZ +0x4a8 = 0x726f72726520746f
+NZ +0x4b0 = 0x7325000a6425203a
+NZ +0x4b8 = 0x4d4f434e495f5153
+NZ +0x4c0 = 0x6d6f645f72700050
+NZ +0x4c8 = 0x0a7025203a6e6961
+NZ +0x4d0 = 0x4e4b5f4253732500
+NZ +0x4d8 = 0x6c766f620045544f
+NZ +0x4e0 = 0x7520202020007862
+NZ +0x4e8 = 0x20746e756f636573
+NZ +0x4f0 = 0x74697277202c6425
+NZ +0x4f8 = 0x2520746e756f6365
+NZ +0x500 = 0x6425207272652864
+NZ +0x508 = 0x6f63666572202c29
+NZ +0x510 = 0x202c642520746e75
+NZ +0x518 = 0x686465746e756f6d
+NZ +0x520 = 0x000a702520657265
+NZ +0x528 = 0x4e4b4f4e5f56567c
+NZ +0x530 = 0x202020200045544f
+NZ +0x538 = 0x5441475f504f565b
+NZ +0x540 = 0x414c465628524548
+NZ +0x548 = 0x656c696166202947
+NZ +0x550 = 0x2520687469772064
+NZ +0x558 = 0x65657266000a5d64
+NZ +0x560 = 0x616e695f65776f5f
+NZ +0x568 = 0x455f544e4d007463
+NZ +0x570 = 0x00444554524f5058
+NZ +0x578 = 0x5f4f4e5f4b544e4d
+NZ +0x580 = 0x2020200046504f49
+NZ +0x588 = 0x7361685f746e6d20
+NZ +0x590 = 0x203d206465657368
+NZ +0x598 = 0x20202020000a7525
+NZ +0x5a0 = 0x746e6f635f746e6d
+NZ +0x5a8 = 0x20646972656e6961
+NZ +0x5b0 = 0x6e75000a6425203d
+NZ +0x5b8 = 0x666f20746e756f6d
+NZ +0x5c0 = 0x6c69616620732520
+NZ +0x5c8 = 0x646c6b0028206465
+NZ +0x5d0 = 0x646f6d0074617473
+NZ +0x5d8 = 0x64616f6c20656c75
+NZ +0x5e0 = 0x2068637261657320
+NZ +0x5e8 = 0x6461420068746170
+NZ +0x5f0 = 0x6e69206b6e696c20
+NZ +0x5f8 = 0x2c22716a626f2220
+NZ +0x600 = 0x203d21206d6c6520
+NZ +0x608 = 0x656e3e2d76657270
+NZ +0x610 = 0x3d6d6c65202c7478
+NZ +0x618 = 0x3e2d6d6c65207025
+NZ +0x620 = 0x2070253d76657270
+NZ +0x628 = 0x72703e2d6d6c652a
+NZ +0x630 = 0x79730070253d7665
+NZ +0x638 = 0x494f203a6c746373
+NZ +0x640 = 0x7265626d756e2044
+NZ +0x648 = 0x2073692029642528
+NZ +0x650 = 0x2079646165726c61
+NZ +0x658 = 0x6620657375206e69
+NZ +0x660 = 0x0a2773252720726f
+NZ +0x668 = 0x5f73757461747300
+NZ +0x670 = 0x725f6c7463737973
+NZ +0x678 = 0x2500676e696e6e75
+NZ +0x680 = 0x656c696166203a73
+NZ +0x688 = 0x736572206f742064
+NZ +0x690 = 0x746e6f6300656d75
+NZ +0x698 = 0x6761737500747865
+NZ +0x6a0 = 0x70206d6a61203a65
+NZ +0x6a8 = 0x6761703c20656b6f
+NZ +0x6b0 = 0x6f3c203e64692065
+NZ +0x6b8 = 0x3c203e7465736666
+NZ +0x6c0 = 0x6f68737c65747962
+NZ +0x6c8 = 0x3e64726f777c7472
+NZ +0x6d0 = 0x745f69636564000a
+NZ +0x6d8 = 0x64635f7465677261
+NZ +0x6e0 = 0x41006c74635f7665
+NZ +0x6e8 = 0x74657320776f6c6c
+NZ +0x6f0 = 0x20646e6120646975
+NZ +0x6f8 = 0x7020646967746573
+NZ +0x700 = 0x7365737365636f72
+NZ +0x708 = 0x706d7564206f7420
+NZ +0x710 = 0x6f6e0065726f6320
+NZ +0x718 = 0x726f635f706d7564
+NZ +0x720 = 0x737000706d756465
+NZ +0x728 = 0x767265536b6e696c
+NZ +0x730 = 0x646e65735f656369
+NZ +0x738 = 0x5400636443776152
+NZ +0x740 = 0x73696c20656c7075
+NZ +0x748 = 0x6520657a69732074
+NZ +0x750 = 0x6d20736465656378
+NZ +0x758 = 0x696c2079726f6d65
+NZ +0x760 = 0x766e49000a74696d
+NZ +0x768 = 0x696f702064696c61
+NZ +0x770 = 0x305b000a7265746e
+NZ +0x778 = 0x696c20292873255d
+NZ +0x780 = 0x6d702064253d656e
+NZ +0x788 = 0x62775f6d656d745f
+NZ +0x790 = 0x6b6165705f736b6c
+NZ +0x798 = 0x6e6163000a75253d
+NZ +0x7a0 = 0x20534650006c6563
+NZ +0x7a8 = 0x534650006b636f6c
+NZ +0x7b0 = 0x636f4c204c425320
+NZ +0x7b8 = 0x250035727369006b
+NZ +0x7c0 = 0x646c3630252e646c
+NZ +0x7c8 = 0x3031255d64255b2c
+NZ +0x7d0 = 0x25203a2964252873
+NZ +0x7d8 = 0x422021212c733832
+NZ +0x7e0 = 0x69206f6e203a4755
+NZ +0x7e8 = 0x206e69616d6f646f
+NZ +0x7f0 = 0x5f63727320726f66
+NZ +0x7f8 = 0x2e646c25000a6373
+NZ +0x800 = 0x255b2c646c363025
+NZ +0x808 = 0x2528733031255d64
+NZ +0x810 = 0x73383225203a2964
+NZ +0x818 = 0x3a4755422021212c
+NZ +0x820 = 0x707267206f6e2020
+NZ +0x828 = 0x657669746341000a
+NZ +0x830 = 0x2065636e756f6220
+NZ +0x838 = 0x7562007365676170
+NZ +0x840 = 0x6d656d616d645f73
+NZ +0x848 = 0x49203a656572665f
+NZ +0x850 = 0x6d2064696c61766e
+NZ +0x858 = 0x6465657266207061
+NZ +0x860 = 0x65626f727061000a
+NZ +0x868 = 0x535f45424f525000
+NZ +0x870 = 0x4f530050554e4950
+NZ +0x878 = 0x59532d535020594e
+NZ +0x880 = 0x466f4e204d455453
+NZ +0x888 = 0x696c206461420057
+NZ +0x890 = 0x6622206e69206b6e
+NZ +0x898 = 0x65202c226b6e696c
+NZ +0x8a0 = 0x656e203d21206d6c
+NZ +0x8a8 = 0x766572703e2d7478
+NZ +0x8b0 = 0x70253d6d6c65202c
+NZ +0x8b8 = 0x70253d7478656e20
+NZ +0x8c0 = 0x703e2d7478656e20
+NZ +0x8c8 = 0x262070253d766572
+NZ +0x8d0 = 0x78656e3e2d6d6c65
+NZ +0x8d8 = 0x5444490070253d74
+NZ +0x8e0 = 0x6f4320654d564e20
+NZ +0x8e8 = 0x72656c6c6f72746e
+NZ +0x8f0 = 0x6e61686320382820
+NZ +0x8f8 = 0x746f6e00296c656e
+NZ +0x900 = 0x74726f7070757320
+NZ +0x908 = 0x207768000a324d20
+NZ +0x910 = 0x2032207465736572
+NZ +0x918 = 0x000a64656c696166
+NZ +0x920 = 0x6b6e696c5f706f76
+NZ +0x928 = 0x7465675f706f7600
+NZ +0x930 = 0x756f6d6574697277
+NZ +0x938 = 0x725f706f7600746e
+NZ +0x940 = 0x6c62636f6c6c6165
+NZ +0x948 = 0x637572747300736b
+NZ +0x950 = 0x63615f706f762074
+NZ +0x958 = 0x72615f7873736563
+NZ +0x960 = 0x736674002a207367
+NZ +0x968 = 0x735f00687361685f
+NZ +0x970 = 0x70744f6c62536563
+NZ +0x978 = 0x65536d536c727443
+NZ +0x980 = 0x634f6563726f4674
+NZ +0x988 = 0x5f736662326d0066
+NZ +0x990 = 0x324449534e006272
+NZ +0x998 = 0x7825205241504c20
+NZ +0x9a0 = 0x20746f6e20736920
+NZ +0x9a8 = 0x6165726320746579
+NZ +0x9b0 = 0x006e000a3f646574
+NZ +0x9b8 = 0x65645f736662326d
+NZ +0x9c0 = 0x7465675f65636976
+NZ +0x9c8 = 0x74735f7261706c5f
+NZ +0x9d0 = 0x2064616200657461
+NZ +0x9d8 = 0x66666f2f657a6973
+NZ +0x9e0 = 0x7825783020746573
+NZ +0x9e8 = 0x0a78257830204020
+NZ +0x9f0 = 0x766f203a47554200
+NZ +0x9f8 = 0x6574697277207265
+NZ +0xa00 = 0x326d000a63646220
+NZ +0xa08 = 0x697665645f736662
+NZ +0xa10 = 0x72635f326d5f6563
+NZ +0xa18 = 0x746972775f747079
+NZ +0xa20 = 0x635f687469775f65
+NZ +0xa28 = 0x6575716572005f62
+NZ +0xa30 = 0x6461622064657473
+NZ +0xa38 = 0x6220314449534e20
+NZ +0xa40 = 0x6d756e206b636f6c
+NZ +0xa48 = 0x7825783020726562
+NZ +0xa50 = 0x4e736662326d000a
+NZ +0xa58 = 0x0078343025504c32
+NZ +0xa60 = 0x707865206c6c6163
+NZ +0xa68 = 0x6c69616620646e61
+NZ +0xa70 = 0x205241504c206465
+NZ +0xa78 = 0x6461282078257830
+NZ +0xa80 = 0x253d746e756f6364
+NZ +0xa88 = 0x72726560202c2964
+NZ +0xa90 = 0x66000a6425606f6e
+NZ +0xa98 = 0x6f742064656c6961
+NZ +0xaa0 = 0x42532064616f6c20
+NZ +0xaa8 = 0x252220656d616e20
+NZ +0xab0 = 0x6e5f6273202c2273
+NZ +0xab8 = 0x0a7265766f206d75
+NZ +0xac0 = 0x334e736662326d00
+NZ +0xac8 = 0x585858007473504c
+NZ +0xad0 = 0x65746c696166203a
+NZ +0xad8 = 0x616564206f742064
+NZ +0xae0 = 0x2065746176697463
+NZ +0xae8 = 0x2c7825783023504c
+NZ +0xaf0 = 0x606f6e7272656020
+NZ +0xaf8 = 0x4642324d000a6425
+NZ +0xb00 = 0x5f4f493335415f53
+NZ +0xb08 = 0x4554415649544341
+NZ +0xb10 = 0x6d20434700504c5f
+NZ +0xb18 = 0x61206e692065766f
+NZ +0xb20 = 0x62202c6e6f697463
+NZ +0xb28 = 0x0a74756f206c6961
+NZ +0xb30 = 0x203a656d78696600
+NZ +0xb38 = 0x657220726f727265
+NZ +0xb40 = 0x0a3f797265766f63
+NZ +0xb48 = 0x2064656c69616600
+NZ +0xb50 = 0x7461657263206f74
+NZ +0xb58 = 0x20324449534e2065
+NZ +0xb60 = 0x257830235241504c
+NZ +0xb68 = 0x253d42536e282078
+NZ +0xb70 = 0x6c696166000a2964
+NZ +0xb78 = 0x6564206f74206465
+NZ +0xb80 = 0x6574617669746361
+NZ +0xb88 = 0x706c5f7366626020
+NZ +0xb90 = 0x78256064695f7261
+NZ +0xb98 = 0x6f6e72726560202c
+NZ +0xba0 = 0x6e6964000a642560
+NZ +0xba8 = 0x7830206e6266206f
+NZ +0xbb0 = 0x6e203e2d20786c25
+NZ +0xbb8 = 0x2578302031646973
+NZ +0xbc0 = 0x6e72726560202c78
+NZ +0xbc8 = 0x6572000a6425606f
+NZ +0xbd0 = 0x255b646576726573
+NZ +0xbd8 = 0x202d2078253a5d64
+NZ +0xbe0 = 0x207825203d207825
+NZ +0xbe8 = 0x207075646e756f72
+NZ +0xbf0 = 0x6e2b2020000a7825
+NZ +0xbf8 = 0x7261675f32646973
+NZ +0xc00 = 0x2020202065676162
+NZ +0xc08 = 0x2020202020202020
+NZ +0xc10 = 0x616d2d2020002020
+NZ +0xc18 = 0x292531286e696772
+NZ +0xc20 = 0x2020202020202020
+NZ +0xc28 = 0x2020202020202020
+NZ +0xc30 = 0x736e004e49460020
+NZ +0xc38 = 0x656b6f7400336469
+NZ +0xc40 = 0x444974203a64256e
+NZ +0xc48 = 0x2773252720544e45
+NZ +0xc50 = 0x6e6572727563000a
+NZ +0xc58 = 0x20534642324d2074
+NZ +0xc60 = 0x7469736f62726576
+NZ +0xc68 = 0x326d000a64253d79
+NZ +0xc70 = 0x5f6264645f736662
+NZ +0xc78 = 0x656b61665f746573
+NZ +0xc80 = 0x662865636170735f
+NZ +0xc88 = 0x636170735f656b61
+NZ +0xc90 = 0x434c575b000a2965
+NZ +0xc98 = 0x442064616552205d
+NZ +0xca0 = 0x206d6f7266204450
+NZ +0xca8 = 0x20474e203a53564e
+NZ +0xcb0 = 0x2978383025783028
+NZ +0xcb8 = 0x730064616f6c000a
+NZ +0xcc0 = 0x695f7672735f6c62
+NZ +0xcc8 = 0x5f6d73006c74636f
+NZ +0xcd0 = 0x5f65636976726573
+NZ +0xcd8 = 0x696c616974696e69
+NZ +0xce0 = 0x524f52524500657a
+NZ +0xce8 = 0x296425287325203a
+NZ +0xcf0 = 0x6c62536563735f20
+NZ +0xcf8 = 0x6369767265536d53
+NZ +0xd00 = 0x7473657571655265
+NZ +0xd08 = 0x696c616974696e49
+NZ +0xd10 = 0x73000a642520657a
+NZ +0xd18 = 0x6365536c62536563
+NZ +0xd20 = 0x6974696e49676552
+NZ +0xd28 = 0x642520657a696c61
+NZ +0xd30 = 0x536c625365637300
+NZ +0xd38 = 0x7365526765526365
+NZ +0xd40 = 0x6200642520656d75
+NZ +0xd48 = 0x72705f7465676475
+NZ +0xd50 = 0x00726f74645f636f
+NZ +0xd58 = 0x6b68633268736168
+NZ +0xd60 = 0x6974617265706f5f
+NZ +0xd68 = 0x636f6c6c61006e6f
+NZ +0xd70 = 0x5f747265736e695f
+NZ +0xd78 = 0x6b636f6c5f667562
+NZ +0xd80 = 0x6f69333561006465
+NZ +0xd88 = 0x7461636f6c6c615f
+NZ +0xd90 = 0x645f7370616e5f65
+NZ +0xd98 = 0x35610070616d616d
+NZ +0xda0 = 0x746c6168726f6933
+NZ +0xda8 = 0x74626f6933356100
+NZ +0xdb0 = 0x6d205d444f495b00
+NZ +0xdb8 = 0x652073692070616d
+NZ +0xdc0 = 0x0a2e64656c62616e
+NZ +0xdc8 = 0x43204f4933354100
+NZ +0xdd0 = 0x6f6974656c706d6f
+NZ +0xdd8 = 0x207972746e45206e
+NZ +0xde0 = 0x333561006b636f4c
+NZ +0xde8 = 0x745f746e69206f69
+NZ +0xdf0 = 0x35612800716b7361
+NZ +0xdf8 = 0x636f72705f6f6933
+NZ +0xe00 = 0x615f31656d766e5f
+NZ +0xe08 = 0x6120296863617474
+NZ +0xe10 = 0x61207025203a7163
+NZ +0xe18 = 0x25203a73645f7163
+NZ +0xe20 = 0x203a6f696d6d2070
+NZ +0xe28 = 0x69333561000a7025
+NZ +0xe30 = 0x3a7325007762636f
+NZ +0xe38 = 0x7461766974636120
+NZ +0xe40 = 0x6c696166206e6f69
+NZ +0xe48 = 0x4e20726f66206465
+NZ +0xe50 = 0x3a706c2032444953
+NZ +0xe58 = 0x7265202c78232520
+NZ +0xe60 = 0x782325203a726f72
+NZ +0xe68 = 0x6b705f70616d000a
+NZ +0xe70 = 0x61646174656d5f67
+NZ +0xe78 = 0x00656761705f6174
+NZ +0xe80 = 0x7325205d444f495b
+NZ +0xe88 = 0x64656c696166203a
+NZ +0xe90 = 0x2070616d206f7420
+NZ +0xe98 = 0x6174656d20676b70
+NZ +0xea0 = 0x6761702061746164
+NZ +0xea8 = 0x3a726f7272652065
+NZ +0xeb0 = 0x69333561000a7525
+NZ +0xeb8 = 0x3335410077776c6f
+NZ +0xec0 = 0x6e6574614c204f49
+NZ +0xec8 = 0x616c6f6956207963
+NZ +0xed0 = 0x617453206e6f6974
+NZ +0xed8 = 0x3a30322020007374
+NZ +0xee0 = 0x20786c3631302520
+NZ +0xee8 = 0x2520786c36313025
+NZ +0xef0 = 0x302520786c363130
+NZ +0xef8 = 0x4320000a786c3631
+NZ +0xf00 = 0x5b65756575712042
+NZ +0xf08 = 0x437830003a5d6425
+NZ +0xf10 = 0x702f627568750044
+NZ +0xf18 = 0x72645f6b6e696c73
+NZ +0xf20 = 0x7265530072657669
+NZ +0xf28 = 0x736b726f57726576
+NZ +0xf30 = 0x6300656d69746100
+NZ +0xf38 = 0x007272657473756c
+NZ +0xf40 = 0x73756c636f6e6f6e
+NZ +0xf48 = 0x7274730077726574
+NZ +0xf50 = 0x6e756f6d20746375
+NZ +0xf58 = 0x78300078746d2074
+NZ +0xf60 = 0x2e382558382e3825
+NZ +0xf68 = 0x74617473000a5838
+NZ +0xf70 = 0x006e617073206369
+NZ +0xf78 = 0x73203a6567617375
+NZ +0xf80 = 0x6d656d7620776f68
+NZ +0xf88 = 0x64613c20706d7564
+NZ +0xf90 = 0x72746b000a3e7264
+NZ +0xf98 = 0x5f564e4300656361
+NZ +0xfa0 = 0x485f574f444e4957
+NZ +0xfa8 = 0x2020205448474945
+NZ +0xfb0 = 0x203d202020202020
+NZ +0xfb8 = 0x5f425744000a6425
+NZ +0xfc0 = 0x3231435f4353434f
+NZ +0xfc8 = 0x2020202020202020
+NZ +0xfd0 = 0x3d20202020202020
+NZ +0xfd8 = 0x5b000a5825783020
+NZ +0xfe0 = 0x443a4e494e414353
+NZ +0xfe8 = 0x5d64253a73255b5d
+NZ +0xff0 = 0x6e696e6163735b20
+NZ +0xff8 = 0x205d646578696620
+
+=== KERNEL POINTER CANDIDATES ===
+
+=== PHYSICAL ADDRESS CANDIDATES (page-aligned, <64G) ===
+
+=== ASCII STRING CANDIDATES (len>=4) ===
+STR +0x000 (13) = "process slock"
+STR +0x00e (13) = "delay_initial"
+STR +0x01c (16) = "Not a Descriptor"
+STR +0x02d (9) = "Reference"
+STR +0x037 (24) = " (high speed timing DDR)"
+STR +0x050 (6) = "ZOMBIE"
+STR +0x058 (91) = "%s %d : It should not happen since mlfs doesn't support operati"
+STR +0x0b5 (7) = "dcefuf1"
+STR +0x0c1 (26) = "R11G11B10_F_G22ForBT2100PQ"
+STR +0x0dc (6) = "Gen2VR"
+STR +0x0e3 (18) = "setaudit_addr:asid"
+STR +0x0f6 (9) = "child PID"
+STR +0x100 (6) = "sem ID"
+STR +0x107 (5) = "which"
+STR +0x10d (19) = "setkmask:as_success"
+STR +0x121 (24) = "_taskqueue_start_threads"
+STR +0x13a (19) = "DCMP_CODE_LINK_STOP"
+STR +0x14e (56) = "%s() line=%d packet size=%zu is not valid, should >= %zu"
+STR +0x188 (13) = "veri_deci_hdr"
+STR +0x19a (14) = "swapdev_delete"
+STR +0x1a9 (22) = "INVALID_DEVICE_REQUEST"
+STR +0x1c0 (18) = "EVENT_COUNTER_ZERO"
+STR +0x1d3 (17) = "    pte :0x%016lx"
+STR +0x1e6 (7) = "ioalloc"
+STR +0x1ee (15) = "srtc_create_dev"
+STR +0x1fe (34) = "_sceSblDddSmCheckRegisterResponse2"
+STR +0x221 (22) = "g_slice_spoiled(%p/%s)"
+STR +0x238 (46) = "[HCURSOR ERROR] : %i : dce-c internal error %d"
+STR +0x268 (9) = "mtwl:join"
+STR +0x272 (42) = "[WLC] wlc_register_driver failed. (0x%08x)"
+STR +0x29e (12) = "RxMaxMpduLen"
+STR +0x2ab (11) = "KeepFullPwr"
+STR +0x2b7 (10) = "mtwl_async"
+STR +0x2c2 (14) = "Device busy!!!"
+STR +0x2d6 (44) = "mp4:Info:%s:%s:deci5s->packet_size  = 0x%08x"
+STR +0x304 (43) = "mp4:Info:%s:%s: payload->n_reg     = 0x%08x"
+STR +0x331 (61) = "mp4i:Error:%s:Invalid: address=0x%016lx, size=0x%016lx <====="
+STR +0x370 (65) = "mp4i:Error:%s:mp4_intdev_data_write_memory() failed 0x%08x <==="
+STR +0x3b3 (44) = "mp4:Info:%s:%s: op->result          = 0x%08x"
+STR +0x3e1 (10) = "KDB: panic"
+STR +0x3ed (30) = "currently selected KDB backend"
+STR +0x40c (29) = "kern.init_safe_mode_wait_time"
+STR +0x42a (21) = "SCSI BDR Message Sent"
+STR +0x440 (23) = "sce_cam_error_log_start"
+STR +0x458 (16) = "kern_linked_libc"
+STR +0x469 (38) = "kern_dynlib_get_libkernel_text_segment"
+STR +0x490 (18) = "deci5_sdk_eventlog"
+STR +0x4a3 (17) = "%s: got error: %d"
+STR +0x4b6 (11) = "%sSQ_INCOMP"
+STR +0x4c2 (13) = "pr_domain: %p"
+STR +0x4d1 (10) = "%sSB_KNOTE"
+STR +0x4dc (6) = "bovlbx"
+STR +0x4e3 (67) = "    usecount %d, writecount %d(err %d), refcount %d, mountedher"
+STR +0x528 (11) = "|VV_NOKNOTE"
+STR +0x534 (38) = "    [VOP_GATHER(VFLAG) failed with %d]"
+STR +0x55c (14) = "free_owe_inact"
+STR +0x56b (12) = "MNT_EXPORTED"
+STR +0x578 (12) = "MNTK_NO_IOPF"
+STR +0x585 (21) = "    mnt_hashseed = %u"
+STR +0x59c (24) = "    mnt_containerid = %d"
+STR +0x5b6 (22) = "unmount of %s failed ("
+STR +0x5cd (7) = "kldstat"
+STR +0x5d5 (23) = "module load search path"
+STR +0x5ed (72) = "Bad link in "objq", elm != prev->next, elm=%p elm->prev=%p *elm"
+STR +0x636 (49) = "sysctl: OID number(%d) is already in use for '%s'"
+STR +0x669 (21) = "status_sysctl_running"
+STR +0x67f (20) = "%s: failed to resume"
+STR +0x694 (7) = "context"
+STR +0x69c (52) = "usage: ajm poke <page id> <offset> <byte|short|word>"
+STR +0x6d2 (20) = "deci_target_cdev_ctl"
+STR +0x6e7 (46) = "Allow setuid and setgid processes to dump core"
+STR +0x716 (15) = "nodump_coredump"
+STR +0x726 (24) = "pslinkService_sendRawCdc"
+STR +0x73f (36) = "Tuple list size exceeds memory limit"
+STR +0x765 (15) = "Invalid pointer"
+STR +0x776 (37) = "[0]%s() line=%d pm_tmem_wblks_peak=%u"
+STR +0x79d (6) = "cancel"
+STR +0x7a4 (8) = "PFS lock"
+STR +0x7ad (12) = "PFS SBL Lock"
+STR +0x7ba (4) = "isr5"
+STR +0x7bf (59) = "%ld.%06ld,[%d]%10s(%d): %28s,!! BUG: no iodomain for src_sc"
+STR +0x7fc (44) = "%ld.%06ld,[%d]%10s(%d): %28s,!! BUG:  no grp"
+STR +0x82a (19) = "Active bounce pages"
+STR +0x83e (34) = "bus_dmamem_free: Invalid map freed"
+STR +0x862 (6) = "aprobe"
+STR +0x869 (12) = "PROBE_SPINUP"
+STR +0x876 (19) = "SONY PS-SYSTEM NoFW"
+STR +0x88a (82) = "Bad link in "flink", elm != next->prev, elm=%p next=%p next->pr"
+STR +0x8dd (31) = "IDT NVMe Controller (8 channel)"
+STR +0x8fd (14) = "not support M2"
+STR +0x90d (17) = "hw reset 2 failed"
+STR +0x920 (8) = "vop_link"
+STR +0x929 (17) = "vop_getwritemount"
+STR +0x93b (15) = "vop_reallocblks"
+STR +0x94b (25) = "struct vop_accessx_args *"
+STR +0x965 (8) = "tfs_hash"
+STR +0x96e (27) = "_sceSblOtpCtrlSmSetForceOcf"
+STR +0x98a (8) = "m2bfs_rb"
+STR +0x993 (33) = "NSID2 LPAR %x is not yet created?"
+STR +0x9b8 (27) = "m2bfs_device_get_lpar_state"
+STR +0x9d4 (27) = "bad size/offset 0x%x @ 0x%x"
+STR +0x9f1 (19) = "BUG: over write bdc"
+STR +0xa06 (36) = "m2bfs_device_m2_crypt_write_with_cb_"
+STR +0xa2b (37) = "requested bad NSID1 block number 0x%x"
+STR +0xa52 (13) = "m2bfsN2LP%04x"
+STR +0xa60 (53) = "call expand failed LPAR 0x%x (addcount=%d), `errno`%d"
+STR +0xa97 (40) = "failed to load SB name "%s", sb_num over"
+STR +0xac1 (11) = "m2bfsN3LPst"
+STR +0xacd (45) = "XXX: failted to deactivate LP#0x%x, `errno`%d"
+STR +0xafc (23) = "M2BFS_A53IO_ACTIVATE_LP"
+STR +0xb14 (27) = "GC move in action, bail out"
+STR +0xb31 (22) = "fixme: error recovery?"
+STR +0xb49 (41) = "failed to create NSID2 LPAR#0x%x (nSB=%d)"
+STR +0xb74 (47) = "failed to deactivate `bfs_lpar_id`%x, `errno`%d"
+STR +0xba5 (39) = "dino fbn 0x%lx -> nsid1 0x%x, `errno`%d"
+STR +0xbce (36) = "reserved[%d]:%x - %x = %x roundup %x"
+STR +0xbf4 (30) = "  +nsid2_garbage              "
+STR +0xc13 (30) = "  -margin(1%)                 "
+STR +0xc36 (5) = "nsid3"
+STR +0xc3c (20) = "token%d: tIDENT '%s'"
+STR +0xc52 (26) = "current M2BFS verbosity=%d"
+STR +0xc6e (36) = "m2bfs_ddb_set_fake_space(fake_space)"
+STR +0xc94 (36) = "[WLC] Read DPD from NVS: NG (0x%08x)"
+STR +0xcba (4) = "load"
+STR +0xcbf (13) = "sbl_srv_ioctl"
+STR +0xccd (21) = "sm_service_initialize"
+STR +0xce3 (50) = "ERROR: %s(%d) _sceSblSmServiceRequestInitialize %d"
+STR +0xd17 (25) = "sceSblSecRegInitialize %d"
+STR +0xd31 (21) = "sceSblSecRegResume %d"
+STR +0xd47 (16) = "budget_proc_dtor"
+STR +0xd58 (18) = "hash2chk_operation"
+STR +0xd6b (23) = "alloc_insert_buf_locked"
+STR +0xd83 (26) = "a53io_allocate_naps_dmamap"
+STR +0xd9e (10) = "a53iorhalt"
+STR +0xda9 (7) = "a53iobt"
+STR +0xdb1 (22) = "[IOD] mmap is enabled."
+STR +0xdc9 (27) = "A53IO Completion Entry Lock"
+STR +0xde5 (15) = "a53io int_taskq"
+STR +0xdf5 (53) = "(a53io_proc_nvme1_attach) acq: %p acq_ds: %p mmio: %p"
+STR +0xe2c (8) = "a53iocbw"
+STR +0xe35 (51) = "%s: activation failed for NSID2 lp: %#x, error: %#x"
+STR +0xe6a (21) = "map_pkg_metadata_page"
+STR +0xe80 (50) = "[IOD] %s: failed to map pkg metadata page error:%u"
+STR +0xeb4 (8) = "a53iolww"
+STR +0xebd (29) = "A53IO Latency Violation Stats"
+STR +0xedb (33) = "  20: %016lx %016lx %016lx %016lx"
+STR +0xefe (14) = " CB queue[%d]:"
+STR +0xf0d (4) = "0xCD"
+STR +0xf12 (18) = "uhub/pslink_driver"
+STR +0xf25 (11) = "ServerWorks"
+STR +0xf31 (5) = "atime"
+STR +0xf37 (8) = "clusterr"
+STR +0xf40 (12) = "nonoclusterw"
+STR +0xf4d (16) = "struct mount mtx"
+STR +0xf5e (12) = "0x%8.8X%8.8X"
+STR +0xf6c (11) = "static span"
+STR +0xf78 (27) = "usage: show vmemdump <addr>"
+STR +0xf95 (6) = "ktrace"
+STR +0xf9c (30) = "CNV_WINDOW_HEIGHT         = %d"
+STR +0xfbc (33) = "DWB_OCSC_C12               = 0x%X"
+STR +0xfdf (33) = "[SCANIN:D][%s:%d] [scanin fixed] "
+
+=== KNOWN UCRED OFFSET CHECK ===
+cr_ref (+0x000) = 0x20737365636f7270
+cr_uid (+0x008) = 0x6564006b636f6c73
+cr_ruid (+0x010) = 0x74696e695f79616c
+cr_svuid (+0x018) = 0x20746f4e006c6169
+cr_rgid (+0x020) = 0x6972637365442061
+cr_svgid (+0x028) = 0x66655200726f7470
+cr_ngroups (+0x030) = 0x200065636e657265
+cr_groups[0] (+0x038) = 0x7073206867696828
+cr_prison (+0x040) = 0x696d697420646565
+cr_sce_auth_id (+0x048) = 0x002952444420676e
+cr_sce_caps[0] (+0x050) = 0x000a4549424d4f5a
+cr_sce_caps[1] (+0x058) = 0x203a206425207325
+cr_sce_attrs[0] (+0x060) = 0x6c756f6873207449
+cr_sce_attrs[1] (+0x068) = 0x616820746f6e2064
+cr_sce_attrs[2] (+0x070) = 0x6e6973206e657070
+cr_sce_attrs[3] (+0x078) = 0x2073666c6d206563
+cr_pledge (+0x080) = 0x2074276e73656f64
+cr_pledge_path (+0x088) = 0x2074726f70707573
+cr_pledge_fd (+0x090) = 0x6f6974617265706f
+P +0x000: 70 72 6f 63 65 73 73 20 73 6c 6f 63 6b 00 64 65  |process slock.de|
+P +0x010: 6c 61 79 5f 69 6e 69 74 69 61 6c 00 4e 6f 74 20  |lay_initial.Not |
+P +0x020: 61 20 44 65 73 63 72 69 70 74 6f 72 00 52 65 66  |a Descriptor.Ref|
+P +0x030: 65 72 65 6e 63 65 00 20 28 68 69 67 68 20 73 70  |erence. (high sp|
+P +0x040: 65 65 64 20 74 69 6d 69 6e 67 20 44 44 52 29 00  |eed timing DDR).|
+P +0x050: 5a 4f 4d 42 49 45 0a 00 25 73 20 25 64 20 3a 20  |ZOMBIE..%s %d : |
+P +0x060: 49 74 20 73 68 6f 75 6c 64 20 6e 6f 74 20 68 61  |It should not ha|
+P +0x070: 70 70 65 6e 20 73 69 6e 63 65 20 6d 6c 66 73 20  |ppen since mlfs |
+P +0x080: 64 6f 65 73 6e 27 74 20 73 75 70 70 6f 72 74 20  |doesn't support |
+P +0x090: 6f 70 65 72 61 74 69 6f 6e 73 20 74 68 6f 73 65  |operations those|
+P +0x0a0: 20 63 61 75 73 65 20 77 72 69 74 69 6e 67 2e 20  | cause writing. |
+P +0x0b0: 25 6c 64 0a 00 64 63 65 66 75 66 31 00 53 55 42  |%ld..dcefuf1.SUB|
+P +0x0c0: 00 52 31 31 47 31 31 42 31 30 5f 46 5f 47 32 32  |.R11G11B10_F_G22|
+P +0x0d0: 46 6f 72 42 54 32 31 30 30 50 51 00 47 65 6e 32  |ForBT2100PQ.Gen2|
+P +0x0e0: 56 52 00 73 65 74 61 75 64 69 74 5f 61 64 64 72  |VR.setaudit_addr|
+P +0x0f0: 3a 61 73 69 64 00 63 68 69 6c 64 20 50 49 44 00  |:asid.child PID.|
+P +0x100: 73 65 6d 20 49 44 00 77 68 69 63 68 00 73 65 74  |sem ID.which.set|
+P +0x110: 6b 6d 61 73 6b 3a 61 73 5f 73 75 63 63 65 73 73  |kmask:as_success|
+P +0x120: 00 5f 74 61 73 6b 71 75 65 75 65 5f 73 74 61 72  |._taskqueue_star|
+P +0x130: 74 5f 74 68 72 65 61 64 73 00 44 43 4d 50 5f 43  |t_threads.DCMP_C|
+P +0x140: 4f 44 45 5f 4c 49 4e 4b 5f 53 54 4f 50 00 25 73  |ODE_LINK_STOP.%s|
+P +0x150: 28 29 20 6c 69 6e 65 3d 25 64 20 70 61 63 6b 65  |() line=%d packe|
+P +0x160: 74 20 73 69 7a 65 3d 25 7a 75 20 69 73 20 6e 6f  |t size=%zu is no|
+P +0x170: 74 20 76 61 6c 69 64 2c 20 73 68 6f 75 6c 64 20  |t valid, should |
+P +0x180: 3e 3d 20 25 7a 75 0a 00 76 65 72 69 5f 64 65 63  |>= %zu..veri_dec|
+P +0x190: 69 5f 68 64 72 00 4c 4f 57 00 73 77 61 70 64 65  |i_hdr.LOW.swapde|
+P +0x1a0: 76 5f 64 65 6c 65 74 65 00 49 4e 56 41 4c 49 44  |v_delete.INVALID|
+P +0x1b0: 5f 44 45 56 49 43 45 5f 52 45 51 55 45 53 54 00  |_DEVICE_REQUEST.|
+P +0x1c0: 45 56 45 4e 54 5f 43 4f 55 4e 54 45 52 5f 5a 45  |EVENT_COUNTER_ZE|
+P +0x1d0: 52 4f 00 20 20 20 20 70 74 65 20 3a 30 78 25 30  |RO.    pte :0x%0|
+P +0x1e0: 31 36 6c 78 0a 00 69 6f 61 6c 6c 6f 63 00 73 72  |16lx..ioalloc.sr|
+P +0x1f0: 74 63 5f 63 72 65 61 74 65 5f 64 65 76 00 5f 73  |tc_create_dev._s|
+P +0x200: 63 65 53 62 6c 44 64 64 53 6d 43 68 65 63 6b 52  |ceSblDddSmCheckR|
+P +0x210: 65 67 69 73 74 65 72 52 65 73 70 6f 6e 73 65 32  |egisterResponse2|
+P +0x220: 00 67 5f 73 6c 69 63 65 5f 73 70 6f 69 6c 65 64  |.g_slice_spoiled|
+P +0x230: 28 25 70 2f 25 73 29 00 5b 48 43 55 52 53 4f 52  |(%p/%s).[HCURSOR|
+P +0x240: 20 45 52 52 4f 52 5d 20 3a 20 25 69 20 3a 20 64  | ERROR] : %i : d|
+P +0x250: 63 65 2d 63 20 69 6e 74 65 72 6e 61 6c 20 65 72  |ce-c internal er|
+P +0x260: 72 6f 72 20 25 64 0a 00 6d 74 77 6c 3a 6a 6f 69  |ror %d..mtwl:joi|
+P +0x270: 6e 00 5b 57 4c 43 5d 20 77 6c 63 5f 72 65 67 69  |n.[WLC] wlc_regi|
+P +0x280: 73 74 65 72 5f 64 72 69 76 65 72 20 66 61 69 6c  |ster_driver fail|
+P +0x290: 65 64 2e 20 28 30 78 25 30 38 78 29 0a 00 52 78  |ed. (0x%08x)..Rx|
+P +0x2a0: 4d 61 78 4d 70 64 75 4c 65 6e 00 4b 65 65 70 46  |MaxMpduLen.KeepF|
+P +0x2b0: 75 6c 6c 50 77 72 00 6d 74 77 6c 5f 61 73 79 6e  |ullPwr.mtwl_asyn|
+P +0x2c0: 63 00 44 65 76 69 63 65 20 62 75 73 79 21 21 21  |c.Device busy!!!|
+P +0x2d0: 0a 00 25 6c 75 00 6d 70 34 3a 49 6e 66 6f 3a 25  |..%lu.mp4:Info:%|
+P +0x2e0: 73 3a 25 73 3a 64 65 63 69 35 73 2d 3e 70 61 63  |s:%s:deci5s->pac|
+P +0x2f0: 6b 65 74 5f 73 69 7a 65 20 20 3d 20 30 78 25 30  |ket_size  = 0x%0|
+P +0x300: 38 78 0a 00 6d 70 34 3a 49 6e 66 6f 3a 25 73 3a  |8x..mp4:Info:%s:|
+P +0x310: 25 73 3a 20 70 61 79 6c 6f 61 64 2d 3e 6e 5f 72  |%s: payload->n_r|
+P +0x320: 65 67 20 20 20 20 20 3d 20 30 78 25 30 38 78 0a  |eg     = 0x%08x.|
+P +0x330: 00 6d 70 34 69 3a 45 72 72 6f 72 3a 25 73 3a 49  |.mp4i:Error:%s:I|
+P +0x340: 6e 76 61 6c 69 64 3a 20 61 64 64 72 65 73 73 3d  |nvalid: address=|
+P +0x350: 30 78 25 30 31 36 6c 78 2c 20 73 69 7a 65 3d 30  |0x%016lx, size=0|
+P +0x360: 78 25 30 31 36 6c 78 20 3c 3d 3d 3d 3d 3d 0a 00  |x%016lx <=====..|
+P +0x370: 6d 70 34 69 3a 45 72 72 6f 72 3a 25 73 3a 6d 70  |mp4i:Error:%s:mp|
+P +0x380: 34 5f 69 6e 74 64 65 76 5f 64 61 74 61 5f 77 72  |4_intdev_data_wr|
+P +0x390: 69 74 65 5f 6d 65 6d 6f 72 79 28 29 20 66 61 69  |ite_memory() fai|
+P +0x3a0: 6c 65 64 20 30 78 25 30 38 78 20 3c 3d 3d 3d 3d  |led 0x%08x <====|
+P +0x3b0: 3d 0a 00 6d 70 34 3a 49 6e 66 6f 3a 25 73 3a 25  |=..mp4:Info:%s:%|
+P +0x3c0: 73 3a 20 6f 70 2d 3e 72 65 73 75 6c 74 20 20 20  |s: op->result   |
+P +0x3d0: 20 20 20 20 20 20 20 3d 20 30 78 25 30 38 78 0a  |       = 0x%08x.|
+P +0x3e0: 00 4b 44 42 3a 20 70 61 6e 69 63 0a 00 63 75 72  |.KDB: panic..cur|
+P +0x3f0: 72 65 6e 74 6c 79 20 73 65 6c 65 63 74 65 64 20  |rently selected |
+P +0x400: 4b 44 42 20 62 61 63 6b 65 6e 64 00 6b 65 72 6e  |KDB backend.kern|
+P +0x410: 2e 69 6e 69 74 5f 73 61 66 65 5f 6d 6f 64 65 5f  |.init_safe_mode_|
+P +0x420: 77 61 69 74 5f 74 69 6d 65 00 53 43 53 49 20 42  |wait_time.SCSI B|
+P +0x430: 44 52 20 4d 65 73 73 61 67 65 20 53 65 6e 74 00  |DR Message Sent.|
+P +0x440: 73 63 65 5f 63 61 6d 5f 65 72 72 6f 72 5f 6c 6f  |sce_cam_error_lo|
+P +0x450: 67 5f 73 74 61 72 74 00 6b 65 72 6e 5f 6c 69 6e  |g_start.kern_lin|
+P +0x460: 6b 65 64 5f 6c 69 62 63 00 6b 65 72 6e 5f 64 79  |ked_libc.kern_dy|
+P +0x470: 6e 6c 69 62 5f 67 65 74 5f 6c 69 62 6b 65 72 6e  |nlib_get_libkern|
+P +0x480: 65 6c 5f 74 65 78 74 5f 73 65 67 6d 65 6e 74 00  |el_text_segment.|
+P +0x490: 64 65 63 69 35 5f 73 64 6b 5f 65 76 65 6e 74 6c  |deci5_sdk_eventl|
+P +0x4a0: 6f 67 00 25 73 3a 20 67 6f 74 20 65 72 72 6f 72  |og.%s: got error|
+P +0x4b0: 3a 20 25 64 0a 00 25 73 53 51 5f 49 4e 43 4f 4d  |: %d..%sSQ_INCOM|
+P +0x4c0: 50 00 70 72 5f 64 6f 6d 61 69 6e 3a 20 25 70 0a  |P.pr_domain: %p.|
+P +0x4d0: 00 25 73 53 42 5f 4b 4e 4f 54 45 00 62 6f 76 6c  |.%sSB_KNOTE.bovl|
+P +0x4e0: 62 78 00 20 20 20 20 75 73 65 63 6f 75 6e 74 20  |bx.    usecount |
+P +0x4f0: 25 64 2c 20 77 72 69 74 65 63 6f 75 6e 74 20 25  |%d, writecount %|
+P +0x500: 64 28 65 72 72 20 25 64 29 2c 20 72 65 66 63 6f  |d(err %d), refco|
+P +0x510: 75 6e 74 20 25 64 2c 20 6d 6f 75 6e 74 65 64 68  |unt %d, mountedh|
+P +0x520: 65 72 65 20 25 70 0a 00 7c 56 56 5f 4e 4f 4b 4e  |ere %p..|VV_NOKN|
+P +0x530: 4f 54 45 00 20 20 20 20 5b 56 4f 50 5f 47 41 54  |OTE.    [VOP_GAT|
+P +0x540: 48 45 52 28 56 46 4c 41 47 29 20 66 61 69 6c 65  |HER(VFLAG) faile|
+P +0x550: 64 20 77 69 74 68 20 25 64 5d 0a 00 66 72 65 65  |d with %d]..free|
+P +0x560: 5f 6f 77 65 5f 69 6e 61 63 74 00 4d 4e 54 5f 45  |_owe_inact.MNT_E|
+P +0x570: 58 50 4f 52 54 45 44 00 4d 4e 54 4b 5f 4e 4f 5f  |XPORTED.MNTK_NO_|
+P +0x580: 49 4f 50 46 00 20 20 20 20 6d 6e 74 5f 68 61 73  |IOPF.    mnt_has|
+P +0x590: 68 73 65 65 64 20 3d 20 25 75 0a 00 20 20 20 20  |hseed = %u..    |
+P +0x5a0: 6d 6e 74 5f 63 6f 6e 74 61 69 6e 65 72 69 64 20  |mnt_containerid |
+P +0x5b0: 3d 20 25 64 0a 00 75 6e 6d 6f 75 6e 74 20 6f 66  |= %d..unmount of|
+P +0x5c0: 20 25 73 20 66 61 69 6c 65 64 20 28 00 6b 6c 64  | %s failed (.kld|
+P +0x5d0: 73 74 61 74 00 6d 6f 64 75 6c 65 20 6c 6f 61 64  |stat.module load|
+P +0x5e0: 20 73 65 61 72 63 68 20 70 61 74 68 00 42 61 64  | search path.Bad|
+P +0x5f0: 20 6c 69 6e 6b 20 69 6e 20 22 6f 62 6a 71 22 2c  | link in "objq",|
+P +0x600: 20 65 6c 6d 20 21 3d 20 70 72 65 76 2d 3e 6e 65  | elm != prev->ne|
+P +0x610: 78 74 2c 20 65 6c 6d 3d 25 70 20 65 6c 6d 2d 3e  |xt, elm=%p elm->|
+P +0x620: 70 72 65 76 3d 25 70 20 2a 65 6c 6d 2d 3e 70 72  |prev=%p *elm->pr|
+P +0x630: 65 76 3d 25 70 00 73 79 73 63 74 6c 3a 20 4f 49  |ev=%p.sysctl: OI|
+P +0x640: 44 20 6e 75 6d 62 65 72 28 25 64 29 20 69 73 20  |D number(%d) is |
+P +0x650: 61 6c 72 65 61 64 79 20 69 6e 20 75 73 65 20 66  |already in use f|
+P +0x660: 6f 72 20 27 25 73 27 0a 00 73 74 61 74 75 73 5f  |or '%s'..status_|
+P +0x670: 73 79 73 63 74 6c 5f 72 75 6e 6e 69 6e 67 00 25  |sysctl_running.%|
+P +0x680: 73 3a 20 66 61 69 6c 65 64 20 74 6f 20 72 65 73  |s: failed to res|
+P +0x690: 75 6d 65 00 63 6f 6e 74 65 78 74 00 75 73 61 67  |ume.context.usag|
+P +0x6a0: 65 3a 20 61 6a 6d 20 70 6f 6b 65 20 3c 70 61 67  |e: ajm poke <pag|
+P +0x6b0: 65 20 69 64 3e 20 3c 6f 66 66 73 65 74 3e 20 3c  |e id> <offset> <|
+P +0x6c0: 62 79 74 65 7c 73 68 6f 72 74 7c 77 6f 72 64 3e  |byte|short|word>|
+P +0x6d0: 0a 00 64 65 63 69 5f 74 61 72 67 65 74 5f 63 64  |..deci_target_cd|
+P +0x6e0: 65 76 5f 63 74 6c 00 41 6c 6c 6f 77 20 73 65 74  |ev_ctl.Allow set|
+P +0x6f0: 75 69 64 20 61 6e 64 20 73 65 74 67 69 64 20 70  |uid and setgid p|
+P +0x700: 72 6f 63 65 73 73 65 73 20 74 6f 20 64 75 6d 70  |rocesses to dump|
+P +0x710: 20 63 6f 72 65 00 6e 6f 64 75 6d 70 5f 63 6f 72  | core.nodump_cor|
+P +0x720: 65 64 75 6d 70 00 70 73 6c 69 6e 6b 53 65 72 76  |edump.pslinkServ|
+P +0x730: 69 63 65 5f 73 65 6e 64 52 61 77 43 64 63 00 54  |ice_sendRawCdc.T|
+P +0x740: 75 70 6c 65 20 6c 69 73 74 20 73 69 7a 65 20 65  |uple list size e|
+P +0x750: 78 63 65 65 64 73 20 6d 65 6d 6f 72 79 20 6c 69  |xceeds memory li|
+P +0x760: 6d 69 74 0a 00 49 6e 76 61 6c 69 64 20 70 6f 69  |mit..Invalid poi|
+P +0x770: 6e 74 65 72 0a 00 5b 30 5d 25 73 28 29 20 6c 69  |nter..[0]%s() li|
+P +0x780: 6e 65 3d 25 64 20 70 6d 5f 74 6d 65 6d 5f 77 62  |ne=%d pm_tmem_wb|
+P +0x790: 6c 6b 73 5f 70 65 61 6b 3d 25 75 0a 00 63 61 6e  |lks_peak=%u..can|
+P +0x7a0: 63 65 6c 00 50 46 53 20 6c 6f 63 6b 00 50 46 53  |cel.PFS lock.PFS|
+P +0x7b0: 20 53 42 4c 20 4c 6f 63 6b 00 69 73 72 35 00 25  | SBL Lock.isr5.%|
+P +0x7c0: 6c 64 2e 25 30 36 6c 64 2c 5b 25 64 5d 25 31 30  |ld.%06ld,[%d]%10|
+P +0x7d0: 73 28 25 64 29 3a 20 25 32 38 73 2c 21 21 20 42  |s(%d): %28s,!! B|
+P +0x7e0: 55 47 3a 20 6e 6f 20 69 6f 64 6f 6d 61 69 6e 20  |UG: no iodomain |
+P +0x7f0: 66 6f 72 20 73 72 63 5f 73 63 0a 00 25 6c 64 2e  |for src_sc..%ld.|
+P +0x800: 25 30 36 6c 64 2c 5b 25 64 5d 25 31 30 73 28 25  |%06ld,[%d]%10s(%|
+P +0x810: 64 29 3a 20 25 32 38 73 2c 21 21 20 42 55 47 3a  |d): %28s,!! BUG:|
+P +0x820: 20 20 6e 6f 20 67 72 70 0a 00 41 63 74 69 76 65  |  no grp..Active|
+P +0x830: 20 62 6f 75 6e 63 65 20 70 61 67 65 73 00 62 75  | bounce pages.bu|
+P +0x840: 73 5f 64 6d 61 6d 65 6d 5f 66 72 65 65 3a 20 49  |s_dmamem_free: I|
+P +0x850: 6e 76 61 6c 69 64 20 6d 61 70 20 66 72 65 65 64  |nvalid map freed|
+P +0x860: 0a 00 61 70 72 6f 62 65 00 50 52 4f 42 45 5f 53  |..aprobe.PROBE_S|
+P +0x870: 50 49 4e 55 50 00 53 4f 4e 59 20 50 53 2d 53 59  |PINUP.SONY PS-SY|
+P +0x880: 53 54 45 4d 20 4e 6f 46 57 00 42 61 64 20 6c 69  |STEM NoFW.Bad li|
+P +0x890: 6e 6b 20 69 6e 20 22 66 6c 69 6e 6b 22 2c 20 65  |nk in "flink", e|
+P +0x8a0: 6c 6d 20 21 3d 20 6e 65 78 74 2d 3e 70 72 65 76  |lm != next->prev|
+P +0x8b0: 2c 20 65 6c 6d 3d 25 70 20 6e 65 78 74 3d 25 70  |, elm=%p next=%p|
+P +0x8c0: 20 6e 65 78 74 2d 3e 70 72 65 76 3d 25 70 20 26  | next->prev=%p &|
+P +0x8d0: 65 6c 6d 2d 3e 6e 65 78 74 3d 25 70 00 49 44 54  |elm->next=%p.IDT|
+P +0x8e0: 20 4e 56 4d 65 20 43 6f 6e 74 72 6f 6c 6c 65 72  | NVMe Controller|
+P +0x8f0: 20 28 38 20 63 68 61 6e 6e 65 6c 29 00 6e 6f 74  | (8 channel).not|
+P +0x900: 20 73 75 70 70 6f 72 74 20 4d 32 0a 00 68 77 20  | support M2..hw |
+P +0x910: 72 65 73 65 74 20 32 20 66 61 69 6c 65 64 0a 00  |reset 2 failed..|
+P +0x920: 76 6f 70 5f 6c 69 6e 6b 00 76 6f 70 5f 67 65 74  |vop_link.vop_get|
+P +0x930: 77 72 69 74 65 6d 6f 75 6e 74 00 76 6f 70 5f 72  |writemount.vop_r|
+P +0x940: 65 61 6c 6c 6f 63 62 6c 6b 73 00 73 74 72 75 63  |eallocblks.struc|
+P +0x950: 74 20 76 6f 70 5f 61 63 63 65 73 73 78 5f 61 72  |t vop_accessx_ar|
+P +0x960: 67 73 20 2a 00 74 66 73 5f 68 61 73 68 00 5f 73  |gs *.tfs_hash._s|
+P +0x970: 63 65 53 62 6c 4f 74 70 43 74 72 6c 53 6d 53 65  |ceSblOtpCtrlSmSe|
+P +0x980: 74 46 6f 72 63 65 4f 63 66 00 6d 32 62 66 73 5f  |tForceOcf.m2bfs_|
+P +0x990: 72 62 00 4e 53 49 44 32 20 4c 50 41 52 20 25 78  |rb.NSID2 LPAR %x|
+P +0x9a0: 20 69 73 20 6e 6f 74 20 79 65 74 20 63 72 65 61  | is not yet crea|
+P +0x9b0: 74 65 64 3f 0a 00 6e 00 6d 32 62 66 73 5f 64 65  |ted?..n.m2bfs_de|
+P +0x9c0: 76 69 63 65 5f 67 65 74 5f 6c 70 61 72 5f 73 74  |vice_get_lpar_st|
+P +0x9d0: 61 74 65 00 62 61 64 20 73 69 7a 65 2f 6f 66 66  |ate.bad size/off|
+P +0x9e0: 73 65 74 20 30 78 25 78 20 40 20 30 78 25 78 0a  |set 0x%x @ 0x%x.|
+P +0x9f0: 00 42 55 47 3a 20 6f 76 65 72 20 77 72 69 74 65  |.BUG: over write|
+P +0xa00: 20 62 64 63 0a 00 6d 32 62 66 73 5f 64 65 76 69  | bdc..m2bfs_devi|
+P +0xa10: 63 65 5f 6d 32 5f 63 72 79 70 74 5f 77 72 69 74  |ce_m2_crypt_writ|
+P +0xa20: 65 5f 77 69 74 68 5f 63 62 5f 00 72 65 71 75 65  |e_with_cb_.reque|
+P +0xa30: 73 74 65 64 20 62 61 64 20 4e 53 49 44 31 20 62  |sted bad NSID1 b|
+P +0xa40: 6c 6f 63 6b 20 6e 75 6d 62 65 72 20 30 78 25 78  |lock number 0x%x|
+P +0xa50: 0a 00 6d 32 62 66 73 4e 32 4c 50 25 30 34 78 00  |..m2bfsN2LP%04x.|
+P +0xa60: 63 61 6c 6c 20 65 78 70 61 6e 64 20 66 61 69 6c  |call expand fail|
+P +0xa70: 65 64 20 4c 50 41 52 20 30 78 25 78 20 28 61 64  |ed LPAR 0x%x (ad|
+P +0xa80: 64 63 6f 75 6e 74 3d 25 64 29 2c 20 60 65 72 72  |dcount=%d), `err|
+P +0xa90: 6e 6f 60 25 64 0a 00 66 61 69 6c 65 64 20 74 6f  |no`%d..failed to|
+P +0xaa0: 20 6c 6f 61 64 20 53 42 20 6e 61 6d 65 20 22 25  | load SB name "%|
+P +0xab0: 73 22 2c 20 73 62 5f 6e 75 6d 20 6f 76 65 72 0a  |s", sb_num over.|
+P +0xac0: 00 6d 32 62 66 73 4e 33 4c 50 73 74 00 58 58 58  |.m2bfsN3LPst.XXX|
+P +0xad0: 3a 20 66 61 69 6c 74 65 64 20 74 6f 20 64 65 61  |: failted to dea|
+P +0xae0: 63 74 69 76 61 74 65 20 4c 50 23 30 78 25 78 2c  |ctivate LP#0x%x,|
+P +0xaf0: 20 60 65 72 72 6e 6f 60 25 64 0a 00 4d 32 42 46  | `errno`%d..M2BF|
+P +0xb00: 53 5f 41 35 33 49 4f 5f 41 43 54 49 56 41 54 45  |S_A53IO_ACTIVATE|
+P +0xb10: 5f 4c 50 00 47 43 20 6d 6f 76 65 20 69 6e 20 61  |_LP.GC move in a|
+P +0xb20: 63 74 69 6f 6e 2c 20 62 61 69 6c 20 6f 75 74 0a  |ction, bail out.|
+P +0xb30: 00 66 69 78 6d 65 3a 20 65 72 72 6f 72 20 72 65  |.fixme: error re|
+P +0xb40: 63 6f 76 65 72 79 3f 0a 00 66 61 69 6c 65 64 20  |covery?..failed |
+P +0xb50: 74 6f 20 63 72 65 61 74 65 20 4e 53 49 44 32 20  |to create NSID2 |
+P +0xb60: 4c 50 41 52 23 30 78 25 78 20 28 6e 53 42 3d 25  |LPAR#0x%x (nSB=%|
+P +0xb70: 64 29 0a 00 66 61 69 6c 65 64 20 74 6f 20 64 65  |d)..failed to de|
+P +0xb80: 61 63 74 69 76 61 74 65 20 60 62 66 73 5f 6c 70  |activate `bfs_lp|
+P +0xb90: 61 72 5f 69 64 60 25 78 2c 20 60 65 72 72 6e 6f  |ar_id`%x, `errno|
+P +0xba0: 60 25 64 0a 00 64 69 6e 6f 20 66 62 6e 20 30 78  |`%d..dino fbn 0x|
+P +0xbb0: 25 6c 78 20 2d 3e 20 6e 73 69 64 31 20 30 78 25  |%lx -> nsid1 0x%|
+P +0xbc0: 78 2c 20 60 65 72 72 6e 6f 60 25 64 0a 00 72 65  |x, `errno`%d..re|
+P +0xbd0: 73 65 72 76 65 64 5b 25 64 5d 3a 25 78 20 2d 20  |served[%d]:%x - |
+P +0xbe0: 25 78 20 3d 20 25 78 20 72 6f 75 6e 64 75 70 20  |%x = %x roundup |
+P +0xbf0: 25 78 0a 00 20 20 2b 6e 73 69 64 32 5f 67 61 72  |%x..  +nsid2_gar|
+P +0xc00: 62 61 67 65 20 20 20 20 20 20 20 20 20 20 20 20  |bage            |
+P +0xc10: 20 20 00 20 20 2d 6d 61 72 67 69 6e 28 31 25 29  |  .  -margin(1%)|
+P +0xc20: 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20  |                |
+P +0xc30: 20 00 46 49 4e 00 6e 73 69 64 33 00 74 6f 6b 65  | .FIN.nsid3.toke|
+P +0xc40: 6e 25 64 3a 20 74 49 44 45 4e 54 20 27 25 73 27  |n%d: tIDENT '%s'|
+P +0xc50: 0a 00 63 75 72 72 65 6e 74 20 4d 32 42 46 53 20  |..current M2BFS |
+P +0xc60: 76 65 72 62 6f 73 69 74 79 3d 25 64 0a 00 6d 32  |verbosity=%d..m2|
+P +0xc70: 62 66 73 5f 64 64 62 5f 73 65 74 5f 66 61 6b 65  |bfs_ddb_set_fake|
+P +0xc80: 5f 73 70 61 63 65 28 66 61 6b 65 5f 73 70 61 63  |_space(fake_spac|
+P +0xc90: 65 29 0a 00 5b 57 4c 43 5d 20 52 65 61 64 20 44  |e)..[WLC] Read D|
+P +0xca0: 50 44 20 66 72 6f 6d 20 4e 56 53 3a 20 4e 47 20  |PD from NVS: NG |
+P +0xcb0: 28 30 78 25 30 38 78 29 0a 00 6c 6f 61 64 00 73  |(0x%08x)..load.s|
+P +0xcc0: 62 6c 5f 73 72 76 5f 69 6f 63 74 6c 00 73 6d 5f  |bl_srv_ioctl.sm_|
+P +0xcd0: 73 65 72 76 69 63 65 5f 69 6e 69 74 69 61 6c 69  |service_initiali|
+P +0xce0: 7a 65 00 45 52 52 4f 52 3a 20 25 73 28 25 64 29  |ze.ERROR: %s(%d)|
+P +0xcf0: 20 5f 73 63 65 53 62 6c 53 6d 53 65 72 76 69 63  | _sceSblSmServic|
+P +0xd00: 65 52 65 71 75 65 73 74 49 6e 69 74 69 61 6c 69  |eRequestInitiali|
+P +0xd10: 7a 65 20 25 64 0a 00 73 63 65 53 62 6c 53 65 63  |ze %d..sceSblSec|
+P +0xd20: 52 65 67 49 6e 69 74 69 61 6c 69 7a 65 20 25 64  |RegInitialize %d|
+P +0xd30: 00 73 63 65 53 62 6c 53 65 63 52 65 67 52 65 73  |.sceSblSecRegRes|
+P +0xd40: 75 6d 65 20 25 64 00 62 75 64 67 65 74 5f 70 72  |ume %d.budget_pr|
+P +0xd50: 6f 63 5f 64 74 6f 72 00 68 61 73 68 32 63 68 6b  |oc_dtor.hash2chk|
+P +0xd60: 5f 6f 70 65 72 61 74 69 6f 6e 00 61 6c 6c 6f 63  |_operation.alloc|
+P +0xd70: 5f 69 6e 73 65 72 74 5f 62 75 66 5f 6c 6f 63 6b  |_insert_buf_lock|
+P +0xd80: 65 64 00 61 35 33 69 6f 5f 61 6c 6c 6f 63 61 74  |ed.a53io_allocat|
+P +0xd90: 65 5f 6e 61 70 73 5f 64 6d 61 6d 61 70 00 61 35  |e_naps_dmamap.a5|
+P +0xda0: 33 69 6f 72 68 61 6c 74 00 61 35 33 69 6f 62 74  |3iorhalt.a53iobt|
+P +0xdb0: 00 5b 49 4f 44 5d 20 6d 6d 61 70 20 69 73 20 65  |.[IOD] mmap is e|
+P +0xdc0: 6e 61 62 6c 65 64 2e 0a 00 41 35 33 49 4f 20 43  |nabled...A53IO C|
+P +0xdd0: 6f 6d 70 6c 65 74 69 6f 6e 20 45 6e 74 72 79 20  |ompletion Entry |
+P +0xde0: 4c 6f 63 6b 00 61 35 33 69 6f 20 69 6e 74 5f 74  |Lock.a53io int_t|
+P +0xdf0: 61 73 6b 71 00 28 61 35 33 69 6f 5f 70 72 6f 63  |askq.(a53io_proc|
+P +0xe00: 5f 6e 76 6d 65 31 5f 61 74 74 61 63 68 29 20 61  |_nvme1_attach) a|
+P +0xe10: 63 71 3a 20 25 70 20 61 63 71 5f 64 73 3a 20 25  |cq: %p acq_ds: %|
+P +0xe20: 70 20 6d 6d 69 6f 3a 20 25 70 0a 00 61 35 33 69  |p mmio: %p..a53i|
+P +0xe30: 6f 63 62 77 00 25 73 3a 20 61 63 74 69 76 61 74  |ocbw.%s: activat|
+P +0xe40: 69 6f 6e 20 66 61 69 6c 65 64 20 66 6f 72 20 4e  |ion failed for N|
+P +0xe50: 53 49 44 32 20 6c 70 3a 20 25 23 78 2c 20 65 72  |SID2 lp: %#x, er|
+P +0xe60: 72 6f 72 3a 20 25 23 78 0a 00 6d 61 70 5f 70 6b  |ror: %#x..map_pk|
+P +0xe70: 67 5f 6d 65 74 61 64 61 74 61 5f 70 61 67 65 00  |g_metadata_page.|
+P +0xe80: 5b 49 4f 44 5d 20 25 73 3a 20 66 61 69 6c 65 64  |[IOD] %s: failed|
+P +0xe90: 20 74 6f 20 6d 61 70 20 70 6b 67 20 6d 65 74 61  | to map pkg meta|
+P +0xea0: 64 61 74 61 20 70 61 67 65 20 65 72 72 6f 72 3a  |data page error:|
+P +0xeb0: 25 75 0a 00 61 35 33 69 6f 6c 77 77 00 41 35 33  |%u..a53iolww.A53|
+P +0xec0: 49 4f 20 4c 61 74 65 6e 63 79 20 56 69 6f 6c 61  |IO Latency Viola|
+P +0xed0: 74 69 6f 6e 20 53 74 61 74 73 00 20 20 32 30 3a  |tion Stats.  20:|
+P +0xee0: 20 25 30 31 36 6c 78 20 25 30 31 36 6c 78 20 25  | %016lx %016lx %|
+P +0xef0: 30 31 36 6c 78 20 25 30 31 36 6c 78 0a 00 20 43  |016lx %016lx.. C|
+P +0xf00: 42 20 71 75 65 75 65 5b 25 64 5d 3a 00 30 78 43  |B queue[%d]:.0xC|
+P +0xf10: 44 00 75 68 75 62 2f 70 73 6c 69 6e 6b 5f 64 72  |D.uhub/pslink_dr|
+P +0xf20: 69 76 65 72 00 53 65 72 76 65 72 57 6f 72 6b 73  |iver.ServerWorks|
+P +0xf30: 00 61 74 69 6d 65 00 63 6c 75 73 74 65 72 72 00  |.atime.clusterr.|
+P +0xf40: 6e 6f 6e 6f 63 6c 75 73 74 65 72 77 00 73 74 72  |nonoclusterw.str|
+P +0xf50: 75 63 74 20 6d 6f 75 6e 74 20 6d 74 78 00 30 78  |uct mount mtx.0x|
+P +0xf60: 25 38 2e 38 58 25 38 2e 38 58 0a 00 73 74 61 74  |%8.8X%8.8X..stat|
+P +0xf70: 69 63 20 73 70 61 6e 00 75 73 61 67 65 3a 20 73  |ic span.usage: s|
+P +0xf80: 68 6f 77 20 76 6d 65 6d 64 75 6d 70 20 3c 61 64  |how vmemdump <ad|
+P +0xf90: 64 72 3e 0a 00 6b 74 72 61 63 65 00 43 4e 56 5f  |dr>..ktrace.CNV_|
+P +0xfa0: 57 49 4e 44 4f 57 5f 48 45 49 47 48 54 20 20 20  |WINDOW_HEIGHT   |
+P +0xfb0: 20 20 20 20 20 20 3d 20 25 64 0a 00 44 57 42 5f  |      = %d..DWB_|
+P +0xfc0: 4f 43 53 43 5f 43 31 32 20 20 20 20 20 20 20 20  |OCSC_C12        |
+P +0xfd0: 20 20 20 20 20 20 20 3d 20 30 78 25 58 0a 00 5b  |       = 0x%X..[|
+P +0xfe0: 53 43 41 4e 49 4e 3a 44 5d 5b 25 73 3a 25 64 5d  |SCANIN:D][%s:%d]|
+P +0xff0: 20 5b 73 63 61 6e 69 6e 20 66 69 78 65 64 5d 20  | [scanin fixed] |
+END

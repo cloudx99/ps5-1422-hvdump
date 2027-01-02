@@ -1,0 +1,17 @@
+a53probe v1
+set_ucred_caps(bit62) rc=0 errno=3
+get_ucred_caps rc=0 caps[7]=40
+proc=0xffffc164340966d0
+proc+0xbc=0x55 proc+0x5d8=0x14220000
+OPEN /dev/a53mm fd=-1 errno=16
+OPEN /dev/a53io fd=7 errno=0
+OPEN /dev/a53mmsys fd=9 errno=0
+OPEN /dev/a53mm0 fd=-1 errno=2
+OPEN /dev/a53io0 fd=-1 errno=2
+OPEN /dev/a53mmsys0 fd=-1 errno=2
+IOCTL a53io 0x40046106 rc=-1 errno=1(00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00)
+IOCTL a53io 0x40046107 rc=-1 errno=1(00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00)
+IOCTL a53io 0x80046101 rc=-1 errno=1(00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00)
+IOCTL a53mmsys 0xc004b50c rc=0 errno=1(ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00)
+IOCTL a53mmsys 0xc008b509 rc=-1 errno=35(00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00)
+END

@@ -1,0 +1,12 @@
+krw_read v11 (rootvnode walk)
+ARGS kdata=0xffffffff850e0000 kpipe=0xffffc7bb30901440 rwpair=3/4 rwpipe=5/6
+TARGET rootvnode=0xffffffff8823b510
+STEP 1 read rootvnode at 0xffffffff8823b510
+STEP 1 rc=0 errno=0 rootvn=0xffffc7b702818960
+VNODE[0] addr=0xffffc7b702818960 type=UNK(18446682188937182080) flag=0xffffc7b7 vfsp=0x0 data=0x0
+ROOT VFS=0x0
+
+=== VNODE WALK FROM ROOT ===
+VNODE[0] addr=0xffffc7b702818960 type=UNK(18446682188937182080) flag=0xffffc7b7 vfsp=0x0 data=0x0
+TOTAL mounts=0 vnodes=1
+END

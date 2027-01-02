@@ -1,0 +1,6 @@
+aeoliascan v1
+dmap_base=0xffffc16000000000
+region=0x7a200000-0x7f800000
+HIT sig phys=0x7ed09e30
+summary sig=1 svm=14 elf=13 jboot=1 nonzero=28225805/90177536 ok_chunks=5504 fail_chunks=0
+END

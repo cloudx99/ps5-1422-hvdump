@@ -1,0 +1,4 @@
+PONG
+OK fw=0x14220000 uid=1 euid=0 slide=0x1da90000 text=0xffffffff9dca0000 data=0xffffffff9f725000 secflags=0xffffffff9f724064(sf_rc=0,sf=0x00000017,sf64=0x0100000000000017) allproc=0xffffffffa1259ea0(val=0xffffa4132e7959e0) rootvnode=0xffffffffa1adb510(val=0xffffa40f038f9860) pidhashtbl=0xffffffffa1259e38(mask=0xff) build="r230580/releases/14.22 Oct 27 2026 02:17:44"
+OK selftest=PASS read1_rc=0 write_rc=0 read2_rc=0 orig=0xffffa4132e7959e0 back=0xffffa4132e7959e0
+OK bye

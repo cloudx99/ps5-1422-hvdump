@@ -1,0 +1,9 @@
+ptinject v1
+dmap_base=0xffffc10f00000000 cr3=0x21027000
+pml4_pa=0x21027000 idx4=0x182 idx3=0x3d idx2=0x124
+pml4e=0x80f000001feb0023 pdpt_pa=0x1feb0000 pdpte=0x1ff6d027 pd_pa=0x1ff6d000
+template PD[0x124]=0x80000000648001e3 present=1 ps=1 pa=0x64800000
+INJECT idx=0x123 pa=0x64600000 old=0x0(rrc=0) new=0x80000000646001e3 write_rc=0 verify=0x80000000646001e3 OK
+INJECT idx=0x122 pa=0x64400000 old=0x0(rrc=0) new=0x80000000644001e3 write_rc=0 verify=0x80000000644001e3 OK
+INJECT idx=0x121 pa=0x64200000 old=0x0(rrc=0) new=0x80000000642001e3 write_rc=0 verify=0x80000000642001e3 OK
+INJECT idx=0x120 pa=0x64000000 old=0x0(rrc=0) new=0x80000000640001e3 write_rc=0 verify=0x80000000640001e3 OK

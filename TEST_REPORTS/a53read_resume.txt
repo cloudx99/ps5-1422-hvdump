@@ -1,0 +1,13 @@
+a53read v1
+caps rc=0 authid_old=0x480000001000000e set_authid rc=0 errno=3
+OPEN a53io=7 a53mmsys=9
+IOCTL a53io 0x40046106 rc=-1 errno=1 buf=0000000000000000 0000000000000000
+IOCTL a53io 0x40046107 rc=-1 errno=1 buf=0000000000000000 0000000000000000
+IOCTL a53io 0x80046101 rc=-1 errno=1 buf=0000000000000000 0000000000000000
+IOCTL a53mmsys 0xc004b50c rc=0 state=0xffffffff
+IOCTL 0xc010b50b rc=-1 errno=22
+IOCTL 0xc018b507(count) rc=-1 errno=22 count=0
+IOCTL 0xc018b508 va=0x2500000000 rc=-1 errno=22 off=0x0
+IOCTL 0xc018b508 va=0x2504000000 rc=-1 errno=22 off=0x0
+IOCTL 0xc018b508 va=0x0 rc=-1 errno=22 off=0x0
+END

@@ -1,0 +1,4 @@
+krw_read v25 (sysent dump)
+ARGS kdata=0xffffffff8b200000 kpipe=0xffffc26630a2f840 rwpair=3/4 rwpipe=5/6
+TARGET PID0 proc=0xffffffff879b8f18
+STEP 1 read p_sysent at proc+0xa08

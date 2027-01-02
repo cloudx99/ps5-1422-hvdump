@@ -1,0 +1,21 @@
+hvpre v2
+ARGS kdata=0xffffffff88820000 kpipe=0xffff965e2e40bcc0 rwpair=3/4 rwpipe=5/6
+GLOBALS data=0xffffffff88820000 text=0xffffffff87b40000 allproc=0xffffffff8b0f9ea0 rootvnode=0xffffffff8b97b510 secflags=0xffffffff895c4064 vmspace_pmap=0x2e8 proc_vmspace=0x200
+STEP 1 kread ALLPROC (8B) at 0xffffffff8b0f9ea0
+STEP 1 rc=0 errno=0 head=0xffff965e319f8cf0
+STEP 2 kernel_get_proc(0)
+STEP 2 proc0=0xffff965e319f8cf0
+STEP 3 kread vmspace at 0xffff965e319f8ef0
+STEP 3 rc=0 errno=0 vmspace=0xffff965e2f405068
+STEP 4a kread pml4u at 0xffff965e2f405370
+STEP 4a rc=0 errno=0 pml4u=0xffff965a0eb1d000
+STEP 4b kread cr3 at 0xffff965e2f405378
+STEP 4b rc=0 errno=0 cr3=0xeb1d000
+DMAP base=0xffff965a00000000 pml4_phys=0xeb1d000
+STEP 5 kread PML4 page (0x1000B) at 0xffff965a0eb1d000
+STEP 5 rc=0 errno=0
+PML4 upper present=3
+HIT 2M va=0xffff965a64800000 pa=0x64800000 pte=0x80000000648001e3 P=1 RW=1 US=0 NX=1 PS=1
+HIT 4K va=0xffffdecb2d324000 pa=0x64800000 pte=0x80000000648001e3 P=1 RW=1 US=0 NX=1 PS=1
+WALK pdpt_reads=3 pd_reads=31 pt_reads=1425 fails=0 badphys=0 hits=2
+END

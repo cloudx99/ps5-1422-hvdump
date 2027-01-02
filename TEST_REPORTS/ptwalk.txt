@@ -1,0 +1,7 @@
+ptwalk v1
+dmap_base=0xffffd36f00000000
+proc0=0xffffd36f7d9066d0 vmspace=0xffffd3732f609b58 pmap=0xffffd3732f609e40 cr3=0x269c8000
+HIT 2M va=0xd36f64800000 pa=0x64800000
+HIT 4K va=0xd769b7b24000 pa=0x64800000
+hits=2
+END

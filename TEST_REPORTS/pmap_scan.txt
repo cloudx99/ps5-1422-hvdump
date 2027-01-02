@@ -1,0 +1,22 @@
+krw_read v22 (pmap scanner)
+ARGS kdata=0xffffffff850e0000 kpipe=0xffffc7b7416e1b00 rwpair=3/4 rwpipe=5/6
+TARGET vmspace=0xffffc7b7017652f8
+SCAN range: vmspace+0x2e0 .. +0x300 (8-byte steps)
+STEP scan +0x2e0
+STEP off=+0x2e0 rc=0 candidate=0x0
+  -> NULL
+STEP scan +0x2e8
+STEP off=+0x2e8 rc=0 candidate=0x0
+  -> NULL
+STEP scan +0x2f0
+STEP off=+0x2f0 rc=0 candidate=0x0
+  -> NULL
+STEP scan +0x2f8
+STEP off=+0x2f8 rc=0 candidate=0x0
+  -> NULL
+STEP scan +0x300
+STEP off=+0x300 rc=0 candidate=0x0
+  -> NULL
+
+*** NO VALID PMAP FOUND IN SCAN RANGE ***
+END

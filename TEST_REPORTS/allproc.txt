@@ -1,0 +1,179 @@
+krw_read v4 (allproc walk)
+ARGS kdata=0xffffffff850e0000 kpipe=0xffffc7bb30902ac0 rwpair=3/4 rwpipe=5/6
+GLOBALS allproc=0xffffffff879b9ea0
+STEP 1 read allproc list head at 0xffffffff879b9ea0
+STEP 1 rc=0 errno=0 head=0xffffc7bb3335d9e0
+STEP 2 read proc 0xffffc7bb3335d9e0
+PROC[0] addr=0xffffc7bb3335d9e0 pid=95 next=0xffffc7bb319199e0 vmspace=0xffffc7bb33395b58 comm=
+STEP 3 read proc 0xffffc7bb319199e0
+PROC[1] addr=0xffffc7bb319199e0 pid=90 next=0xffffc7bb31918000 vmspace=0xffffc7b7368c3138 comm=
+STEP 4 read proc 0xffffc7bb31918000
+PROC[2] addr=0xffffc7bb31918000 pid=89 next=0xffffc7bb31500000 vmspace=0xffffc7b7368c0578 comm=
+STEP 5 read proc 0xffffc7bb31500000
+PROC[3] addr=0xffffc7bb31500000 pid=88 next=0xffffc7bb31500cf0 vmspace=0xffffc7bb319176b0 comm=
+STEP 6 read proc 0xffffc7bb31500cf0
+PROC[4] addr=0xffffc7bb31500cf0 pid=86 next=0xffffc7bb315026d0 vmspace=0xffffc7bb31914af0 comm=
+STEP 7 read proc 0xffffc7bb315026d0
+PROC[5] addr=0xffffc7bb315026d0 pid=85 next=0xffffc7b76f58c000 vmspace=0xffffc7b77bbf4578 comm=
+STEP 8 read proc 0xffffc7b76f58c000
+PROC[6] addr=0xffffc7b76f58c000 pid=84 next=0xffffc7b749b08000 vmspace=0xffffc7b77bbf6bc0 comm=
+STEP 9 read proc 0xffffc7b749b08000
+PROC[7] addr=0xffffc7b749b08000 pid=80 next=0xffffc7b749b099e0 vmspace=0xffffc7b76f8b0af0 comm=
+STEP 10 read proc 0xffffc7b749b099e0
+PROC[8] addr=0xffffc7b749b099e0 pid=79 next=0xffffc7b749b08cf0 vmspace=0xffffc7b702e69068 comm=
+STEP 11 read proc 0xffffc7b749b08cf0
+PROC[9] addr=0xffffc7b749b08cf0 pid=78 next=0xffffc7b749b0a6d0 vmspace=0xffffc7b702e695e0 comm=
+STEP 12 read proc 0xffffc7b749b0a6d0
+PROC[10] addr=0xffffc7b749b0a6d0 pid=77 next=0xffffc7b7483526d0 vmspace=0xffffc7b74bae5068 comm=
+STEP 13 read proc 0xffffc7b7483526d0
+PROC[11] addr=0xffffc7b7483526d0 pid=76 next=0xffffc7b748350000 vmspace=0xffffc7b74bae7138 comm=
+STEP 14 read proc 0xffffc7b748350000
+PROC[12] addr=0xffffc7b748350000 pid=75 next=0xffffc7b7483519e0 vmspace=0xffffc7b74bae4578 comm=
+STEP 15 read proc 0xffffc7b7483519e0
+PROC[13] addr=0xffffc7b7483519e0 pid=74 next=0xffffc7b748350cf0 vmspace=0xffffc7b702e6b138 comm=
+STEP 16 read proc 0xffffc7b748350cf0
+PROC[14] addr=0xffffc7b748350cf0 pid=73 next=0xffffc7b741e066d0 vmspace=0xffffc7b74bae6bc0 comm=
+STEP 17 read proc 0xffffc7b741e066d0
+PROC[15] addr=0xffffc7b741e066d0 pid=72 next=0xffffc7b741e04cf0 vmspace=0xffffc7b74bae4af0 comm=
+STEP 18 read proc 0xffffc7b741e04cf0
+PROC[16] addr=0xffffc7b741e04cf0 pid=71 next=0xffffc7b741e059e0 vmspace=0xffffc7b74bae5b58 comm=
+STEP 19 read proc 0xffffc7b741e059e0
+PROC[17] addr=0xffffc7b741e059e0 pid=70 next=0xffffc7b741e04000 vmspace=0xffffc7b73eb036b0 comm=
+STEP 20 read proc 0xffffc7b741e04000
+PROC[18] addr=0xffffc7b741e04000 pid=69 next=0xffffc7b73ef319e0 vmspace=0xffffc7b74bae4000 comm=
+STEP 21 read proc 0xffffc7b73ef319e0
+PROC[19] addr=0xffffc7b73ef319e0 pid=68 next=0xffffc7b73ef326d0 vmspace=0xffffc7b74bae55e0 comm=
+STEP 22 read proc 0xffffc7b73ef326d0
+PROC[20] addr=0xffffc7b73ef326d0 pid=67 next=0xffffc7b73ef30cf0 vmspace=0xffffc7b74bae76b0 comm=
+STEP 23 read proc 0xffffc7b73ef30cf0
+PROC[21] addr=0xffffc7b73ef30cf0 pid=66 next=0xffffc7b73ef30000 vmspace=0xffffc7b702e68578 comm=
+STEP 24 read proc 0xffffc7b73ef30000
+PROC[22] addr=0xffffc7b73ef30000 pid=65 next=0xffffc7b74b3159e0 vmspace=0xffffc7b74bae60d0 comm=
+STEP 25 read proc 0xffffc7b74b3159e0
+PROC[23] addr=0xffffc7b74b3159e0 pid=64 next=0xffffc7b74b314000 vmspace=0xffffc7b73eb01b58 comm=
+STEP 26 read proc 0xffffc7b74b314000
+PROC[24] addr=0xffffc7b74b314000 pid=63 next=0xffffc7b74b3166d0 vmspace=0xffffc7b74bae6648 comm=
+STEP 27 read proc 0xffffc7b74b3166d0
+PROC[25] addr=0xffffc7b74b3166d0 pid=62 next=0xffffc7b74b314cf0 vmspace=0xffffc7b7017a4578 comm=
+STEP 28 read proc 0xffffc7b74b314cf0
+PROC[26] addr=0xffffc7b74b314cf0 pid=61 next=0xffffc7b702dc4cf0 vmspace=0xffffc7b7017a5068 comm=
+STEP 29 read proc 0xffffc7b702dc4cf0
+PROC[27] addr=0xffffc7b702dc4cf0 pid=60 next=0xffffc7b702dc66d0 vmspace=0xffffc7b7028595e0 comm=
+STEP 30 read proc 0xffffc7b702dc66d0
+PROC[28] addr=0xffffc7b702dc66d0 pid=59 next=0xffffc7b702dc4000 vmspace=0xffffc7b702859068 comm=
+STEP 31 read proc 0xffffc7b702dc4000
+PROC[29] addr=0xffffc7b702dc4000 pid=57 next=0xffffc7b702b759e0 vmspace=0xffffc7b70285b138 comm=
+STEP 32 read proc 0xffffc7b702b759e0
+PROC[30] addr=0xffffc7b702b759e0 pid=56 next=0xffffc7b702b74cf0 vmspace=0xffffc7b702858000 comm=
+STEP 33 read proc 0xffffc7b702b74cf0
+PROC[31] addr=0xffffc7b702b74cf0 pid=54 next=0xffffc7b702b74000 vmspace=0xffffc7b70285a648 comm=
+STEP 34 read proc 0xffffc7b702b74000
+PROC[32] addr=0xffffc7b702b74000 pid=53 next=0xffffc7b702404000 vmspace=0xffffffff879b81e0 comm=
+STEP 35 read proc 0xffffc7b702404000
+PROC[33] addr=0xffffc7b702404000 pid=52 next=0xffffc7b7024066d0 vmspace=0xffffffff879b81e0 comm=
+STEP 36 read proc 0xffffc7b7024066d0
+PROC[34] addr=0xffffc7b7024066d0 pid=51 next=0xffffc7b702404cf0 vmspace=0xffffc7b702859b58 comm=
+STEP 37 read proc 0xffffc7b702404cf0
+PROC[35] addr=0xffffc7b702404cf0 pid=50 next=0xffffc7b7024059e0 vmspace=0xffffffff879b81e0 comm=
+STEP 38 read proc 0xffffc7b7024059e0
+PROC[36] addr=0xffffc7b7024059e0 pid=49 next=0xffffc7b7021b66d0 vmspace=0xffffffff879b81e0 comm=
+STEP 39 read proc 0xffffc7b7021b66d0
+PROC[37] addr=0xffffc7b7021b66d0 pid=48 next=0xffffc7b7021b59e0 vmspace=0xffffffff879b81e0 comm=
+STEP 40 read proc 0xffffc7b7021b59e0
+PROC[38] addr=0xffffc7b7021b59e0 pid=47 next=0xffffc7b7021b4000 vmspace=0xffffffff879b81e0 comm=
+STEP 41 read proc 0xffffc7b7021b4000
+PROC[39] addr=0xffffc7b7021b4000 pid=46 next=0xffffc7b7021b4cf0 vmspace=0xffffffff879b81e0 comm=
+STEP 42 read proc 0xffffc7b7021b4cf0
+PROC[40] addr=0xffffc7b7021b4cf0 pid=45 next=0xffffc7b70219e6d0 vmspace=0xffffffff879b81e0 comm=
+STEP 43 read proc 0xffffc7b70219e6d0
+PROC[41] addr=0xffffc7b70219e6d0 pid=44 next=0xffffc7b70219d9e0 vmspace=0xffffffff879b81e0 comm=
+STEP 44 read proc 0xffffc7b70219d9e0
+PROC[42] addr=0xffffc7b70219d9e0 pid=43 next=0xffffc7b70219ccf0 vmspace=0xffffffff879b81e0 comm=
+STEP 45 read proc 0xffffc7b70219ccf0
+PROC[43] addr=0xffffc7b70219ccf0 pid=42 next=0xffffc7b70219c000 vmspace=0xffffffff879b81e0 comm=
+STEP 46 read proc 0xffffc7b70219c000
+PROC[44] addr=0xffffc7b70219c000 pid=41 next=0xffffc7b70218a6d0 vmspace=0xffffffff879b81e0 comm=
+STEP 47 read proc 0xffffc7b70218a6d0
+PROC[45] addr=0xffffc7b70218a6d0 pid=40 next=0xffffc7b702188cf0 vmspace=0xffffffff879b81e0 comm=
+STEP 48 read proc 0xffffc7b702188cf0
+PROC[46] addr=0xffffc7b702188cf0 pid=39 next=0xffffc7b702188000 vmspace=0xffffffff879b81e0 comm=
+STEP 49 read proc 0xffffc7b702188000
+PROC[47] addr=0xffffc7b702188000 pid=38 next=0xffffc7b7021899e0 vmspace=0xffffffff879b81e0 comm=
+STEP 50 read proc 0xffffc7b7021899e0
+PROC[48] addr=0xffffc7b7021899e0 pid=37 next=0xffffc7b70209e6d0 vmspace=0xffffffff879b81e0 comm=
+STEP 51 read proc 0xffffc7b70209e6d0
+PROC[49] addr=0xffffc7b70209e6d0 pid=36 next=0xffffc7b70209d9e0 vmspace=0xffffffff879b81e0 comm=
+STEP 52 read proc 0xffffc7b70209d9e0
+PROC[50] addr=0xffffc7b70209d9e0 pid=35 next=0xffffc7b70209c000 vmspace=0xffffffff879b81e0 comm=
+STEP 53 read proc 0xffffc7b70209c000
+PROC[51] addr=0xffffc7b70209c000 pid=34 next=0xffffc7b70209ccf0 vmspace=0xffffffff879b81e0 comm=
+STEP 54 read proc 0xffffc7b70209ccf0
+PROC[52] addr=0xffffc7b70209ccf0 pid=33 next=0xffffc7b702080cf0 vmspace=0xffffffff879b81e0 comm=
+STEP 55 read proc 0xffffc7b702080cf0
+PROC[53] addr=0xffffc7b702080cf0 pid=32 next=0xffffc7b702080000 vmspace=0xffffffff879b81e0 comm=
+STEP 56 read proc 0xffffc7b702080000
+PROC[54] addr=0xffffc7b702080000 pid=31 next=0xffffc7b7020819e0 vmspace=0xffffffff879b81e0 comm=
+STEP 57 read proc 0xffffc7b7020819e0
+PROC[55] addr=0xffffc7b7020819e0 pid=30 next=0xffffc7b7020826d0 vmspace=0xffffffff879b81e0 comm=
+STEP 58 read proc 0xffffc7b7020826d0
+PROC[56] addr=0xffffc7b7020826d0 pid=29 next=0xffffc7b701d666d0 vmspace=0xffffffff879b81e0 comm=
+STEP 59 read proc 0xffffc7b701d666d0
+PROC[57] addr=0xffffc7b701d666d0 pid=28 next=0xffffc7b701d64cf0 vmspace=0xffffffff879b81e0 comm=
+STEP 60 read proc 0xffffc7b701d64cf0
+PROC[58] addr=0xffffc7b701d64cf0 pid=27 next=0xffffc7b701d64000 vmspace=0xffffffff879b81e0 comm=
+STEP 61 read proc 0xffffc7b701d64000
+PROC[59] addr=0xffffc7b701d64000 pid=26 next=0xffffc7b701d659e0 vmspace=0xffffffff879b81e0 comm=
+STEP 62 read proc 0xffffc7b701d659e0
+PROC[60] addr=0xffffc7b701d659e0 pid=25 next=0xffffc7b701c94000 vmspace=0xffffffff879b81e0 comm=
+STEP 63 read proc 0xffffc7b701c94000
+PROC[61] addr=0xffffc7b701c94000 pid=24 next=0xffffc7b701c966d0 vmspace=0xffffffff879b81e0 comm=
+STEP 64 read proc 0xffffc7b701c966d0
+PROC[62] addr=0xffffc7b701c966d0 pid=23 next=0xffffc7b701c959e0 vmspace=0xffffffff879b81e0 comm=
+STEP 65 read proc 0xffffc7b701c959e0
+PROC[63] addr=0xffffc7b701c959e0 pid=22 next=0xffffc7b701c94cf0 vmspace=0xffffffff879b81e0 comm=
+STEP 66 read proc 0xffffc7b701c94cf0
+PROC[64] addr=0xffffc7b701c94cf0 pid=21 next=0xffffc7b7019ce6d0 vmspace=0xffffffff879b81e0 comm=
+STEP 67 read proc 0xffffc7b7019ce6d0
+PROC[65] addr=0xffffc7b7019ce6d0 pid=20 next=0xffffc7b7019cccf0 vmspace=0xffffffff879b81e0 comm=
+STEP 68 read proc 0xffffc7b7019cccf0
+PROC[66] addr=0xffffc7b7019cccf0 pid=19 next=0xffffc7b7019cd9e0 vmspace=0xffffffff879b81e0 comm=
+STEP 69 read proc 0xffffc7b7019cd9e0
+PROC[67] addr=0xffffc7b7019cd9e0 pid=18 next=0xffffc7b7019cc000 vmspace=0xffffffff879b81e0 comm=
+STEP 70 read proc 0xffffc7b7019cc000
+PROC[68] addr=0xffffc7b7019cc000 pid=17 next=0xffffc7b7018da6d0 vmspace=0xffffffff879b81e0 comm=
+STEP 71 read proc 0xffffc7b7018da6d0
+PROC[69] addr=0xffffc7b7018da6d0 pid=9 next=0xffffc7b7018d8cf0 vmspace=0xffffffff879b81e0 comm=
+STEP 72 read proc 0xffffc7b7018d8cf0
+PROC[70] addr=0xffffc7b7018d8cf0 pid=8 next=0xffffc7b7018d8000 vmspace=0xffffffff879b81e0 comm=
+STEP 73 read proc 0xffffc7b7018d8000
+PROC[71] addr=0xffffc7b7018d8000 pid=7 next=0xffffc7b7018d99e0 vmspace=0xffffffff879b81e0 comm=
+STEP 74 read proc 0xffffc7b7018d99e0
+PROC[72] addr=0xffffc7b7018d99e0 pid=6 next=0xffffc7b7018419e0 vmspace=0xffffffff879b81e0 comm=
+STEP 75 read proc 0xffffc7b7018419e0
+PROC[73] addr=0xffffc7b7018419e0 pid=5 next=0xffffc7b701840cf0 vmspace=0xffffffff879b81e0 comm=
+STEP 76 read proc 0xffffc7b701840cf0
+PROC[74] addr=0xffffc7b701840cf0 pid=4 next=0xffffc7b701840000 vmspace=0xffffffff879b81e0 comm=
+STEP 77 read proc 0xffffc7b701840000
+PROC[75] addr=0xffffc7b701840000 pid=3 next=0xffffc7b7018426d0 vmspace=0xffffffff879b81e0 comm=
+STEP 78 read proc 0xffffc7b7018426d0
+PROC[76] addr=0xffffc7b7018426d0 pid=2 next=0xffffc7b7017c59e0 vmspace=0xffffffff879b81e0 comm=
+STEP 79 read proc 0xffffc7b7017c59e0
+PROC[77] addr=0xffffc7b7017c59e0 pid=16 next=0xffffc7b7017c66d0 vmspace=0xffffffff879b81e0 comm=
+STEP 80 read proc 0xffffc7b7017c66d0
+PROC[78] addr=0xffffc7b7017c66d0 pid=15 next=0xffffc7b7017c4000 vmspace=0xffffffff879b81e0 comm=
+STEP 81 read proc 0xffffc7b7017c4000
+PROC[79] addr=0xffffc7b7017c4000 pid=14 next=0xffffc7b7017c4cf0 vmspace=0xffffffff879b81e0 comm=
+STEP 82 read proc 0xffffc7b7017c4cf0
+PROC[80] addr=0xffffc7b7017c4cf0 pid=13 next=0xffffc7b701794000 vmspace=0xffffffff879b81e0 comm=
+STEP 83 read proc 0xffffc7b701794000
+PROC[81] addr=0xffffc7b701794000 pid=12 next=0xffffc7b7017966d0 vmspace=0xffffffff879b81e0 comm=
+STEP 84 read proc 0xffffc7b7017966d0
+PROC[82] addr=0xffffc7b7017966d0 pid=11 next=0xffffc7b701794cf0 vmspace=0xffffffff879b81e0 comm=
+STEP 85 read proc 0xffffc7b701794cf0
+PROC[83] addr=0xffffc7b701794cf0 pid=1 next=0xffffc7b7017959e0 vmspace=0xffffc7b70285a0d0 comm=
+STEP 86 read proc 0xffffc7b7017959e0
+PROC[84] addr=0xffffc7b7017959e0 pid=10 next=0xffffffff879b8f18 vmspace=0xffffffff879b81e0 comm=
+STEP 87 read proc 0xffffffff879b8f18
+PROC[85] addr=0xffffffff879b8f18 pid=0 next=0x0 vmspace=0xffffffff879b81e0 comm=
+WALK total_procs=85
+END

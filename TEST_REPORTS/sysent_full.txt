@@ -1,0 +1,586 @@
+krw_read v27 (complete sysent dump)
+ARGS kdata=0xffffffffcc5b0000 kpipe=0xffffc3cc7d308b40 rwpair=3/4 rwpipe=5/6
+TARGET allproc=0xffffffffcee89ea0
+STEP 1 read allproc head at 0xffffffffcee89ea0
+STEP 1 rc=0 errno=0 proc=0xffffc3cc7efd8cf0
+STEP 2 walk allproc for PID 0
+  >>> FOUND PID 0 at 0xffffffffcee88f18 <<<
+PID 0 proc = 0xffffffffcee88f18
+STEP 3 read p_sysent at proc+0xa08
+STEP 3 rc=0 errno=0 sysent_ptr=0xffffffffcd3d0a50
+sysent_ptr = 0xffffffffcd3d0a50
+STEP 4 read FULL sysent table (1024 entries) at 0xffffffffcd3d0a50
+STEP 4 rc=0 errno=0
+SYSENT table at 0xffffffffcd3d0a50 (32768 bytes = 1024 entries):
+
+=== FULL SYSENT TABLE (stride 0x20) ===
+sysent[   0] narg=    0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[  11] narg=    1 flags=0x0000 call=0xffffffffcbb2a468 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[  13] narg=65213 flags=0x7fff call=0xffffffffcd3d0fb0 munge=0x0000000000000000 ret=0xccc48724 pad=0xffffffff 
+sysent[  14] narg=34848 flags=0xcbb3 call=0xffffffffccbd20c6 munge=0x0000000000000000 ret=0xccbb44e4 pad=0xffffffff 
+sysent[  16] narg=65212 flags=0x7fff call=0xffffffffcd3d13b0 munge=0x0000000000000000 ret=0xccc285ec pad=0xffffffff 
+sysent[  17] narg=34648 flags=0xcbb3 call=0xffffffffccc84ba6 munge=0x0000000000000000 ret=0xccb9f747 pad=0xffffffff 
+sysent[  20] narg=35152 flags=0xcbb3 call=0xffffffffccc111a4 munge=0x0000000000000000 ret=0xccc3d4bc pad=0xffffffff 
+sysent[  23] narg=35160 flags=0xcbb3 call=0xffffffffccc111a4 munge=0x0000000000000000 ret=0xccb9f796 pad=0xffffffff 
+sysent[  24] narg=    1 flags=0x0000 call=0x0000000000001b58 munge=0x0100000000000001 ret=0xcbb290a8 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 24: call=0x1b58 (offset 0x33a51b58 from kernel base) <<<
+sysent[  26] narg=52256 flags=0xcde6 call=0xffffffffcd3d0cf8 munge=0xc00400027ffffeb9 ret=0xcd3d0d58 pad=0xffffffff 
+sysent[  30] narg=    1 flags=0x0000 call=0xffffffffcbb2a478 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[  31] narg=    0 flags=0x0000 call=0x0100000000000001 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 31: call=0x100000000000001 (offset 0x100000033a50001 from kernel base) <<<
+sysent[  34] narg=52256 flags=0xcde6 call=0xffffffffcd3d0d88 munge=0x800000027ffffeb8 ret=0x00000000 pad=0x00000000 
+sysent[  43] narg=27951 flags=0x6e69 call=0x6c652e65726f6373 munge=0x736962726f2f3a66 ret=0x6674692d pad=0x3430322d  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 43: call=0x6c652e65726f6373 (offset 0x6c652e65a6146373 from kernel base) <<<
+sysent[  77] narg=27951 flags=0x6e69 call=0x72632d65726f6373 munge=0x666c652e736f6e6f ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 77: call=0x72632d65726f6373 (offset 0x72632d65a6146373 from kernel base) <<<
+sysent[ 100] narg=    0 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 117] narg= 1104 flags=0xcd3d call=0x800480027ffffeb7 munge=0x0000000000000000 ret=0x00000001 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 117: call=0x800480027ffffeb7 (offset 0x80048002b3a4feb7 from kernel base) <<<
+sysent[ 118] narg=  233 flags=0xccc3 call=0xffffffffcbb38758 munge=0xffffffffccc84ba6 ret=0x00000000 pad=0x00000000 
+sysent[ 120] narg= 3720 flags=0xcd3d call=0x800000017ffffeb6 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 120: call=0x800000017ffffeb6 (offset 0x80000001b3a4feb6 from kernel base) <<<
+sysent[ 123] narg=32208 flags=0xcd39 call=0xc00000027ffffeb5 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 123: call=0xc00000027ffffeb5 (offset 0xc0000002b3a4feb5 from kernel base) <<<
+sysent[ 124] narg=60478 flags=0xccbd call=0xffffffffcbb38968 munge=0xffffffffccc84ba6 ret=0x00000000 pad=0x00000000 
+sysent[ 125] narg=57712 flags=0xccbf call=0x0000000000000001 munge=0x0000000000000000 ret=0xcd3d1940 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 125: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 126] narg= 6560 flags=0xcd3d call=0xc00000027ffffeb4 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 126: call=0xc00000027ffffeb4 (offset 0xc0000002b3a4feb4 from kernel base) <<<
+sysent[ 127] narg=17705 flags=0xccbb call=0xffffffffcbb38970 munge=0xffffffffccc84ba6 ret=0x00000000 pad=0x00000000 
+sysent[ 128] narg= 7541 flags=0xccc9 call=0x0000000000000001 munge=0x0000000000000001 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 128: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 129] narg= 6464 flags=0xcd3d call=0xffffffffcd3d1a00 munge=0xc00c10027ffffeb3 ret=0xcd3d1a60 pad=0xffffffff 
+sysent[ 132] narg= 6960 flags=0xcd3d call=0xffffffffcd3d1940 munge=0xffffffffcd3d1a68 ret=0x7ffffeb2 pad=0x80000001 
+sysent[ 143] narg=    1 flags=0x0000 call=0xffffffffcbb29200 munge=0xffffffffcd3d1dc0 ret=0x00000000 pad=0x00000000 
+sysent[ 144] narg=    0 flags=0x0000 call=0x0100000001b00000 munge=0xffffffffcbd90d00 ret=0xcee89dc0 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 144: call=0x100000001b00000 (offset 0x100000035550000 from kernel base) <<<
+sysent[ 146] narg=57984 flags=0xcd3c call=0xc00400027ffffeb0 munge=0xffffffffcd3d1d40 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 146: call=0xc00400027ffffeb0 (offset 0xc0040002b3a4feb0 from kernel base) <<<
+sysent[ 147] narg=52344 flags=0xccc7 call=0xffffffffcbb38758 munge=0xffffffffccc84ba6 ret=0x00000000 pad=0x00000000 
+sysent[ 149] narg= 7296 flags=0xcd3d call=0x800400027ffffeaf munge=0xffffffffcee89dd0 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 149: call=0x800400027ffffeaf (offset 0x80040002b3a4feaf from kernel base) <<<
+sysent[ 150] narg=34741 flags=0xccc4 call=0xffffffffcbb38758 munge=0xffffffffccc84ba6 ret=0x00000000 pad=0x00000000 
+sysent[ 153] narg=    1 flags=0x0000 call=0xffffffffcbb29200 munge=0xffffffffcd3d1dd8 ret=0x00000000 pad=0x00000000 
+sysent[ 154] narg=    0 flags=0x0000 call=0x0100000001b00000 munge=0xffffffffcbd90d00 ret=0xcee89df8 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 154: call=0x100000001b00000 (offset 0x100000035550000 from kernel base) <<<
+sysent[ 157] narg=   96 flags=0x0000 call=0xffffffffcd3d3f70 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 160] narg=   96 flags=0x0000 call=0xffffffffcd3d3f70 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 163] narg=   96 flags=0x0000 call=0xffffffffcd3d3f70 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 166] narg=   96 flags=0x0000 call=0xffffffffcd3d3f70 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 169] narg=   96 flags=0x0000 call=0xffffffffcd3d3f70 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 172] narg=   96 flags=0x0000 call=0xffffffffcd3d3f70 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 175] narg=14368 flags=0xcd39 call=0x000000003454f8e9 munge=0xffffffffccb80ff3 ret=0x01178000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 175: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[ 176] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d2030 ret=0x00000000 pad=0x00000000 
+sysent[ 177] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d2030 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 177: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 179] narg=57634 flags=0xccbf call=0xffffc3cc0117c000 munge=0x0000000200000001 ret=0xcbb28fb8 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 179: call=0xffffc3cc0117c000 (offset 0xffffc3cc34bcc000 from kernel base) <<<
+sysent[ 181] narg=36800 flags=0xcbb2 call=0xffffffffcd3d20a0 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 182] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d2300 ret=0x00000000 pad=0x00000000 
+sysent[ 183] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d2300 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 183: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 185] narg=52188 flags=0xccc9 call=0xffffc3cc01184000 munge=0x0000000200000001 ret=0xcbb28fb8 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 185: call=0xffffc3cc01184000 (offset 0xffffc3cc34bd4000 from kernel base) <<<
+sysent[ 187] narg=36800 flags=0xcbb2 call=0xffffffffcd3d2160 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 188] narg= 8544 flags=0xcd3d call=0x000000003454f8e9 munge=0xffffffffccb768b8 ret=0x01188000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 188: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[ 189] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d21d0 ret=0x00000000 pad=0x00000000 
+sysent[ 190] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d21d0 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 190: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 192] narg= 6464 flags=0xcd3d call=0x800400027ffffeae munge=0xffffffffcd3d3f98 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 192: call=0x800400027ffffeae (offset 0x80040002b3a4feae from kernel base) <<<
+sysent[ 193] narg=54525 flags=0xccc3 call=0xffffffffcbb38758 munge=0xffffffffccc84ba6 ret=0x00000000 pad=0x00000000 
+sysent[ 195] narg= 8768 flags=0xcd3d call=0xc00400027ffffead munge=0xffffffffcee89e58 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 195: call=0xc00400027ffffead (offset 0xc0040002b3a4fead from kernel base) <<<
+sysent[ 196] narg=52414 flags=0xccc7 call=0xffffffffcbb38758 munge=0xffffffffccc84ba6 ret=0x00000000 pad=0x00000000 
+sysent[ 198] narg=60534 flags=0xccbb call=0xffffc3cc01180000 munge=0xffffffffcd3d2380 ret=0xcde6cc20 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 198: call=0xffffc3cc01180000 (offset 0xffffc3cc34bd0000 from kernel base) <<<
+sysent[ 199] narg=23680 flags=0xcdb0 call=0x800000010000000e munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 199: call=0x800000010000000e (offset 0x8000000133a5000e from kernel base) <<<
+sysent[ 200] narg=60534 flags=0xccbb call=0x0000000000000000 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 202] narg= 9856 flags=0xcd3d call=0x8004000500000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 202: call=0x8004000500000000 (offset 0x8004000533a50000 from kernel base) <<<
+sysent[ 203] narg=50794 flags=0xccc9 call=0xffffffffcbb38988 munge=0xffffffffccb81010 ret=0x00000000 pad=0x00000000 
+sysent[ 205] narg=10336 flags=0xcd3d call=0x800400010000000b munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 205: call=0x800400010000000b (offset 0x8004000133a5000b from kernel base) <<<
+sysent[ 206] narg=16934 flags=0xccb7 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 208] narg= 9472 flags=0xcd3d call=0x8004000100000002 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 208: call=0x8004000100000002 (offset 0x8004000133a50002 from kernel base) <<<
+sysent[ 209] narg= 4083 flags=0xccb8 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 211] narg= 9184 flags=0xcd3d call=0x800400010000000a munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 211: call=0x800400010000000a (offset 0x8004000133a5000a from kernel base) <<<
+sysent[ 212] narg=39178 flags=0xccbc call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 214] narg= 9568 flags=0xcd3d call=0x8004000100000003 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 214: call=0x8004000100000003 (offset 0x8004000133a50003 from kernel base) <<<
+sysent[ 215] narg=51388 flags=0xccb6 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 217] narg= 9664 flags=0xcd3d call=0x8004000100000004 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 217: call=0x8004000100000004 (offset 0x8004000133a50004 from kernel base) <<<
+sysent[ 218] narg=24238 flags=0xccb9 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 220] narg= 9760 flags=0xcd3d call=0x8004000100000005 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 220: call=0x8004000100000005 (offset 0x8004000133a50005 from kernel base) <<<
+sysent[ 221] narg=47580 flags=0xccc1 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 223] narg=10048 flags=0xcd3d call=0x8004000100000006 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 223: call=0x8004000100000006 (offset 0x8004000133a50006 from kernel base) <<<
+sysent[ 224] narg=53189 flags=0xccc3 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 226] narg= 9280 flags=0xcd3d call=0x8004000100000001 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 226: call=0x8004000100000001 (offset 0x8004000133a50001 from kernel base) <<<
+sysent[ 227] narg=36560 flags=0xccc0 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 228] narg= 7571 flags=0xccc9 call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 228: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 229] narg=10432 flags=0xcd3d call=0x8004000100000008 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 229: call=0x8004000100000008 (offset 0x8004000133a50008 from kernel base) <<<
+sysent[ 230] narg=60534 flags=0xccbb call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 231] narg=58146 flags=0xccc1 call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 231: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 232] narg= 9952 flags=0xcd3d call=0x8004800100000007 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 232: call=0x8004800100000007 (offset 0x8004800133a50007 from kernel base) <<<
+sysent[ 233] narg=26844 flags=0xccb7 call=0xffffffffcbb38990 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 234] narg=32971 flags=0xccc6 call=0x0000000000000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 234: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 235] narg=10240 flags=0xcd3d call=0x800400010000002e munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 235: call=0x800400010000002e (offset 0x8004000133a5002e from kernel base) <<<
+sysent[ 236] narg=26827 flags=0xccca call=0xffffffffcbb38998 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 237] narg=11103 flags=0xccb6 call=0x0000000000000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 237: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 238] narg=11584 flags=0xcd3d call=0x800400010000002f munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 238: call=0x800400010000002f (offset 0x8004000133a5002f from kernel base) <<<
+sysent[ 239] narg=17820 flags=0xccbb call=0xffffffffcbb389a0 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 241] narg=11200 flags=0xcd3d call=0x800400010000000c munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 241: call=0x800400010000000c (offset 0x8004000133a5000c from kernel base) <<<
+sysent[ 242] narg=60573 flags=0xccbd call=0xffffffffcbb389a8 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 244] narg= 9376 flags=0xcd3d call=0x8004000100000009 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 244: call=0x8004000100000009 (offset 0x8004000133a50009 from kernel base) <<<
+sysent[ 245] narg=61782 flags=0xccbb call=0xffffffffcbb389b0 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 247] narg=11392 flags=0xcd3d call=0x800400010000001b munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 247: call=0x800400010000001b (offset 0x8004000133a5001b from kernel base) <<<
+sysent[ 248] narg=52232 flags=0xccc9 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 250] narg=10816 flags=0xcd3d call=0x8004000100000012 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 250: call=0x8004000100000012 (offset 0x8004000133a50012 from kernel base) <<<
+sysent[ 251] narg=18349 flags=0xccbd call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 253] narg=10528 flags=0xcd3d call=0x800400010000001a munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 253: call=0x800400010000001a (offset 0x8004000133a5001a from kernel base) <<<
+sysent[ 254] narg=14897 flags=0xccc1 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 256] narg=10912 flags=0xcd3d call=0x8004000100000013 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 256: call=0x8004000100000013 (offset 0x8004000133a50013 from kernel base) <<<
+  ... progress: 256/1024
+sysent[ 257] narg= 4119 flags=0xccb8 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 259] narg=11008 flags=0xcd3d call=0x8004000100000014 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 259: call=0x8004000100000014 (offset 0x8004000133a50014 from kernel base) <<<
+sysent[ 260] narg=18357 flags=0xccbd call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 262] narg=11104 flags=0xcd3d call=0x8004000100000015 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 262: call=0x8004000100000015 (offset 0x8004000133a50015 from kernel base) <<<
+sysent[ 263] narg=30699 flags=0xccca call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 265] narg=11296 flags=0xcd3d call=0x8004000100000016 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 265: call=0x8004000100000016 (offset 0x8004000133a50016 from kernel base) <<<
+sysent[ 266] narg=11123 flags=0xccb6 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 268] narg=10624 flags=0xcd3d call=0x8004000100000011 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 268: call=0x8004000100000011 (offset 0x8004000133a50011 from kernel base) <<<
+sysent[ 269] narg=32993 flags=0xccc6 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 271] narg=10720 flags=0xcd3d call=0x8004000100000018 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 271: call=0x8004000100000018 (offset 0x8004000133a50018 from kernel base) <<<
+sysent[ 272] narg=10387 flags=0xccc3 call=0xffffffffcbb38988 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 274] narg=23776 flags=0xcdb0 call=0x8004000100000020 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 274: call=0x8004000100000020 (offset 0x8004000133a50020 from kernel base) <<<
+sysent[ 275] narg=52239 flags=0xccc9 call=0xffffffffcbb389b8 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 276] narg=57846 flags=0xccbf call=0x0000000000000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 276: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 277] narg=12064 flags=0xcd3d call=0x8004000100000022 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 277: call=0x8004000100000022 (offset 0x8004000133a50022 from kernel base) <<<
+sysent[ 278] narg=40582 flags=0xccbc call=0xffffffffcbb389c0 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 280] narg=11680 flags=0xcd3d call=0xd004000100000030 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 280: call=0xd004000100000030 (offset 0xd004000133a50030 from kernel base) <<<
+sysent[ 281] narg=14745 flags=0xccbf call=0xffffffffcbb389c8 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 283] narg=11776 flags=0xcd3d call=0x8004000100000031 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 283: call=0x8004000100000031 (offset 0x8004000133a50031 from kernel base) <<<
+sysent[ 284] narg=61790 flags=0xccbb call=0xffffffffcbb389d0 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 286] narg=11872 flags=0xcd3d call=0x8004000100000032 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 286: call=0x8004000100000032 (offset 0x8004000133a50032 from kernel base) <<<
+sysent[ 287] narg=52245 flags=0xccc9 call=0xffffffffcbb389d8 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 289] narg=11968 flags=0xcd3d call=0xd004000100000033 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 289: call=0xd004000100000033 (offset 0xd004000133a50033 from kernel base) <<<
+sysent[ 290] narg=55427 flags=0xccc5 call=0xffffffffcbb389e0 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 292] narg=23872 flags=0xcdb0 call=0x8004000100000034 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 292: call=0x8004000100000034 (offset 0x8004000133a50034 from kernel base) <<<
+sysent[ 293] narg=37157 flags=0xccbe call=0xffffffffcbb389e8 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 295] narg=12256 flags=0xcd3d call=0xc004000100000023 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 295: call=0xc004000100000023 (offset 0xc004000133a50023 from kernel base) <<<
+sysent[ 296] narg=29417 flags=0xccc8 call=0xffffffffcbb389f0 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 297] narg=51406 flags=0xccb6 call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 297: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 298] narg=10144 flags=0xcd3d call=0xc00400010000002d munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 298: call=0xc00400010000002d (offset 0xc004000133a5002d from kernel base) <<<
+sysent[ 299] narg=55468 flags=0xccc5 call=0xffffffffcbb389f8 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 300] narg=14905 flags=0xccc1 call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 300: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 301] narg=12544 flags=0xcd3d call=0x8004000100000024 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 301: call=0x8004000100000024 (offset 0x8004000133a50024 from kernel base) <<<
+sysent[ 302] narg= 9599 flags=0xccc7 call=0xffffffffcbb38a00 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 303] narg=30706 flags=0xccca call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 303: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 304] narg=20464 flags=0xcde6 call=0x8004000100000039 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 304: call=0x8004000100000039 (offset 0x8004000133a50039 from kernel base) <<<
+sysent[ 305] narg=24271 flags=0xccb9 call=0xffffffffcbb38a00 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 306] narg=10395 flags=0xccc3 call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 306: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 307] narg=52880 flags=0xcd39 call=0x8004000100000044 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 307: call=0x8004000100000044 (offset 0x8004000133a50044 from kernel base) <<<
+sysent[ 308] narg=58179 flags=0xccc1 call=0xffffffffcbb38a08 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 309] narg=14752 flags=0xccbf call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 309: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 310] narg=12640 flags=0xcd3d call=0x8004000100000025 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 310: call=0x8004000100000025 (offset 0x8004000133a50025 from kernel base) <<<
+sysent[ 311] narg=36564 flags=0xccc0 call=0xffffffffcbb38a10 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 312] narg=40589 flags=0xccbc call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 312: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 313] narg=12736 flags=0xcd3d call=0x8004000100000026 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 313: call=0x8004000100000026 (offset 0x8004000133a50026 from kernel base) <<<
+sysent[ 314] narg=54546 flags=0xccc3 call=0xffffffffcbb38a18 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 315] narg=29425 flags=0xccc8 call=0x0000000000000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 315: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 316] narg=12832 flags=0xcd3d call=0x8004000100000027 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 316: call=0x8004000100000027 (offset 0x8004000133a50027 from kernel base) <<<
+sysent[ 317] narg= 4126 flags=0xccb8 call=0xffffffffcbb38a18 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 318] narg=30747 flags=0xccca call=0x0000000000000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 318: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 319] narg=12928 flags=0xcd3d call=0x8004000100000028 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 319: call=0x8004000100000028 (offset 0x8004000133a50028 from kernel base) <<<
+sysent[ 320] narg=12639 flags=0xccc5 call=0xffffffffcbb38a18 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 321] narg= 7655 flags=0xccc9 call=0x0000000000000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 321: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 322] narg=13312 flags=0xcd3d call=0x8004000100000029 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 322: call=0x8004000100000029 (offset 0x8004000133a50029 from kernel base) <<<
+sysent[ 323] narg=40610 flags=0xccbc call=0xffffffffcbb38a20 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 324] narg=10439 flags=0xccc3 call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 324: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 325] narg=13120 flags=0xcd3d call=0x8004000100000056 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 325: call=0x8004000100000056 (offset 0x8004000133a50056 from kernel base) <<<
+sysent[ 326] narg=47525 flags=0xccb8 call=0xffffffffcbb38a28 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 327] narg= 9610 flags=0xccc7 call=0x0000000000000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 327: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 328] narg=    0 flags=0x0000 call=0x8004000100000057 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 328: call=0x8004000100000057 (offset 0x8004000133a50057 from kernel base) <<<
+sysent[ 329] narg=14938 flags=0xccc1 call=0xffffffffcbb38a30 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 330] narg=41997 flags=0xccba call=0x0000000000000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 330: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 331] narg=45840 flags=0xcdaf call=0x800400010000004b munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 331: call=0x800400010000004b (offset 0x8004000133a5004b from kernel base) <<<
+sysent[ 332] narg=55485 flags=0xccc5 call=0xffffffffcbb38a38 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 333] narg=55507 flags=0xccc5 call=0x0000000000000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 333: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 334] narg=13408 flags=0xcd3d call=0xd00400050000002a munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 334: call=0xd00400050000002a (offset 0xd004000533a5002a from kernel base) <<<
+sysent[ 335] narg=40625 flags=0xccbc call=0xffffffffcbb38a40 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 336] narg= 4141 flags=0xccb8 call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 336: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 337] narg=13600 flags=0xcd3d call=0x900400090000002b munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 337: call=0x900400090000002b (offset 0x9004000933a5002b from kernel base) <<<
+sysent[ 338] narg= 7679 flags=0xccc9 call=0xffffffffcbb38a48 munge=0xffffffffccb9348c ret=0x00000000 pad=0x00000000 
+sysent[ 339] narg=40633 flags=0xccbc call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 339: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 340] narg=13216 flags=0xcd3d call=0xc00400010000004a munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 340: call=0xc00400010000004a (offset 0xc004000133a5004a from kernel base) <<<
+sysent[ 341] narg=57869 flags=0xccbf call=0xffffffffcbb38a50 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 342] narg= 7683 flags=0xccc9 call=0x0000000000000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 342: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 343] narg=12160 flags=0xcd3d call=0x800400010000002c munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 343: call=0x800400010000002c (offset 0x8004000133a5002c from kernel base) <<<
+sysent[ 344] narg=47542 flags=0xccb8 call=0xffffffffcbb387e8 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 345] narg=10439 flags=0xccc3 call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 345: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 346] narg=12352 flags=0xcd3d call=0x8004000100000037 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 346: call=0x8004000100000037 (offset 0x8004000133a50037 from kernel base) <<<
+sysent[ 347] narg= 7585 flags=0xccc9 call=0xffffffffcbb38980 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 348] narg=58056 flags=0xccc1 call=0x0000000100000001 munge=0x0000000000000000 ret=0xcd3d2320 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 348: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 349] narg=20080 flags=0xcde6 call=0x800400010000004d munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 349: call=0x800400010000004d (offset 0x8004000133a5004d from kernel base) <<<
+sysent[ 350] narg=63634 flags=0xccb9 call=0xffffffffcbb38a58 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 351] narg= 4168 flags=0xccb8 call=0x0000000000000001 munge=0x0000000000000000 ret=0xccb94f1a pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 351: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 353] narg=    1 flags=0x0000 call=0xffffffffccc07b71 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 356] narg=    3 flags=0x0000 call=0xffffffffccc07b71 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 359] narg=    1 flags=0x0000 call=0xffffffffccc07b71 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 362] narg=    3 flags=0x0000 call=0xffffffffccc07b71 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 365] narg=    1 flags=0x0000 call=0xffffffffccc07b71 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 368] narg=    3 flags=0x0000 call=0xffffffffccbf28fb munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 371] narg=    1 flags=0x0000 call=0xffffffffccc07b71 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 377] narg=    2 flags=0x0000 call=0xffffffffccc07b71 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 380] narg=    1 flags=0x0000 call=0xffffffffccc07b71 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 400] narg=    4 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0xcce92078 pad=0xffffffff 
+sysent[ 426] narg=    0 flags=0x0000 call=0x0000000000000001 munge=0x0100000400000001 ret=0xcbb2a4c0 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 426: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 429] narg=51546 flags=0x0010 call=0x0000000000124f7f munge=0x0000000100000001 ret=0xcd3d4058 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 429: call=0x124f7f (offset 0x33b74f7f from kernel base) <<<
+sysent[ 430] narg=50638 flags=0xccbd call=0x0000000200000001 munge=0xffffffffcd3d4068 ret=0xccc87338 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 430: call=0x200000001 (offset 0x233a50001 from kernel base) <<<
+sysent[ 432] narg=16488 flags=0xcd3d call=0x0010c95a0010c95a munge=0x0000000000124f7f ret=0xccc7cd0e pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 432: call=0x10c95a0010c95a (offset 0x10c95a33b5c95a from kernel base) <<<
+sysent[ 433] narg= 1712 flags=0xcbb3 call=0xffffffffcd3d4080 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 434] narg= 1982 flags=0xccc5 call=0xffffffffcd3d40b0 munge=0xffffffffcee89ea8 ret=0x7fffffff pad=0x00000000 
+sysent[ 435] narg=26849 flags=0xccb7 call=0xffffffffcc774310 munge=0x00000000000000b0 ret=0x00000000 pad=0x00000000 
+sysent[ 436] narg=    1 flags=0x0000 call=0xffffc3cc018c1000 munge=0x0000000000000004 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 436: call=0xffffc3cc018c1000 (offset 0xffffc3cc35311000 from kernel base) <<<
+sysent[ 440] narg=42028 flags=0xccba call=0xffffc3cc0118c000 munge=0x0000000200000001 ret=0xcbb28fb8 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 440: call=0xffffc3cc0118c000 (offset 0xffffc3cc34bdc000 from kernel base) <<<
+sysent[ 442] narg=36800 flags=0xcbb2 call=0xffffffffcd3d4140 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 443] narg=    1 flags=0x0000 call=0xffffffffcd3d4220 munge=0xffffffffccc13a84 ret=0x00000001 pad=0x00000001 
+sysent[ 444] narg=16932 flags=0xcd3d call=0xffffffffccbdc5ce munge=0x0000000200000001 ret=0xcd3d4230 pad=0xffffffff 
+sysent[ 445] narg=14980 flags=0xccc1 call=0x0100000000000001 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 445: call=0x100000000000001 (offset 0x100000033a50001 from kernel base) <<<
+sysent[ 446] narg=53888 flags=0xcbb2 call=0xffffffffcd3d4230 munge=0x0010c95a00000001 ret=0x0010c95a pad=0x00124f7f 
+sysent[ 447] narg=14980 flags=0xccc1 call=0xffffffffcbb30830 munge=0x0000000000000000 ret=0x17122009 pad=0x80000000 
+sysent[ 448] narg=14980 flags=0xccc1 call=0xffffffffcbb32188 munge=0x0000000000000000 ret=0xcbb32190 pad=0xffffffff 
+sysent[ 449] narg=13096 flags=0xcbb3 call=0xffffffffcbb33338 munge=0xffffffffcbb33af0 ret=0xcbb30970 pad=0xffffffff 
+sysent[ 450] narg=18760 flags=0xcbb3 call=0xffffffffcbb2b0c0 munge=0xffffffffcbfadc10 ret=0xcbb2ec68 pad=0xffffffff 
+sysent[ 457] narg=34919 flags=0xccc4 call=0xffffc3cc01190000 munge=0x0000000200000001 ret=0xcbb28fb8 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 457: call=0xffffc3cc01190000 (offset 0xffffc3cc34be0000 from kernel base) <<<
+sysent[ 459] narg=36800 flags=0xcbb2 call=0xffffffffcd3d4360 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 460] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d44f0 ret=0x00000000 pad=0x00000000 
+sysent[ 461] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d44f0 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 461: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 464] narg=36800 flags=0xcbb2 call=0xffffffffcd3d4510 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 465] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d4530 ret=0x00000000 pad=0x00000000 
+sysent[ 466] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d4530 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 466: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 469] narg=17248 flags=0xcd3d call=0x000000003454f8e9 munge=0xffffffffccc726a6 ret=0x01194000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 469: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[ 470] narg=17648 flags=0xcd3d call=0x000000003454f8e9 munge=0xffffffffccc13ae5 ret=0x01198000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 470: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[ 471] narg=17680 flags=0xcd3d call=0x000000003454f8e9 munge=0xffffffffccc7cd4f ret=0x0119c000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 471: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[ 472] narg= 8201 flags=0x1712 call=0xffffffffccbbf1c2 munge=0xffffffffcbb32198 ret=0x00000000 pad=0x00000000 
+sysent[ 473] narg= 9168 flags=0xcbb3 call=0xffffffffcbb331e8 munge=0xffffffffcbb33338 ret=0xcbb33af8 pad=0xffffffff 
+sysent[ 474] narg= 2104 flags=0xcbb3 call=0xffffffffcbb34948 munge=0xffffffffcbb2b0c0 ret=0xcbfadc10 pad=0xffffffff 
+sysent[ 477] narg=    0 flags=0x0000 call=0xffffc3cc018b5a00 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 477: call=0xffffc3cc018b5a00 (offset 0xffffc3cc35305a00 from kernel base) <<<
+sysent[ 479] narg=    0 flags=0x0000 call=0x0fffffff00000001 munge=0xffffffffcbb2a530 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 479: call=0xfffffff00000001 (offset 0xfffffff33a50001 from kernel base) <<<
+sysent[ 481] narg=    0 flags=0x0000 call=0x800400087ffffeac munge=0xffffffffcee8a218 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 481: call=0x800400087ffffeac (offset 0x80040008b3a4feac from kernel base) <<<
+sysent[ 482] narg=14966 flags=0xccbf call=0xffffffffcbb38768 munge=0xffffffffccb9348c ret=0x00000000 pad=0x00000000 
+sysent[ 484] narg=18016 flags=0xcd3d call=0x800400087ffffeab munge=0xffffffffcee8a238 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 484: call=0x800400087ffffeab (offset 0x80040008b3a4feab from kernel base) <<<
+sysent[ 485] narg=54763 flags=0xccc3 call=0xffffffffcbb38768 munge=0xffffffffccb9348c ret=0x00000000 pad=0x00000000 
+sysent[ 487] narg=    2 flags=0x0000 call=0x0000000000000003 munge=0x0000000000000001 ret=0x00000005 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 487: call=0x3 (offset 0x33a50003 from kernel base) <<<
+sysent[ 488] narg=    6 flags=0x0000 call=0x0000000800000000 munge=0x0000800000000000 ret=0x00004000 pad=0x00006000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 488: call=0x800000000 (offset 0x833a50000 from kernel base) <<<
+sysent[ 489] narg= 8192 flags=0x0000 call=0x000010000000c000 munge=0x0000f0000000f000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 489: call=0x10000000c000 (offset 0x100033a5c000 from kernel base) <<<
+sysent[ 490] narg=43760 flags=0xcde6 call=0xffffffffcd3d46c0 munge=0xc00400087ffffeaa ret=0xcee8a228 pad=0xffffffff 
+sysent[ 493] narg=43760 flags=0xcde6 call=0xffffffffcd3d4788 munge=0x800400087ffffea9 ret=0xcee8a220 pad=0xffffffff 
+sysent[ 496] narg=43760 flags=0xcde6 call=0xffffffffcd3d47e8 munge=0x800400087ffffea8 ret=0xcee8a348 pad=0xffffffff 
+sysent[ 499] narg=43760 flags=0xcde6 call=0xffffffffcd3d4848 munge=0xc00400027ffffea7 ret=0xcee8a298 pad=0xffffffff 
+sysent[ 500] narg=    0 flags=0x0000 call=0xffffffffccc32928 munge=0xffffffffcbb38758 ret=0xccc84ba6 pad=0xffffffff 
+sysent[ 502] narg=43760 flags=0xcde6 call=0xffffffffcd3d48a8 munge=0x800400087ffffea6 ret=0xcee8a2b0 pad=0xffffffff 
+sysent[ 505] narg=52256 flags=0xcde6 call=0xffffffffcd3d22a0 munge=0xc00400027ffffea5 ret=0xcd3d4df0 pad=0xffffffff 
+sysent[ 508] narg=52256 flags=0xcde6 call=0xffffffffcd3d4968 munge=0xc00400027ffffea4 ret=0xcd3d4de8 pad=0xffffffff 
+sysent[ 511] narg=52256 flags=0xcde6 call=0xffffffffcd3d49c8 munge=0xc00400027ffffea3 ret=0xcd3d4dec pad=0xffffffff 
+  ... progress: 512/1024
+sysent[ 514] narg=43952 flags=0xcde6 call=0xffffffffcd3d0900 munge=0xc00400027ffffea2 ret=0xcee8a284 pad=0xffffffff 
+sysent[ 517] narg=52256 flags=0xcde6 call=0xffffffffcde6b0f0 munge=0xc004000200000005 ret=0xcee8a384 pad=0xffffffff 
+sysent[ 520] narg=52256 flags=0xcde6 call=0xffffffffcd3d4a28 munge=0xc00400087ffffea1 ret=0xcee8a228 pad=0xffffffff 
+sysent[ 523] narg=43952 flags=0xcde6 call=0xffffffffcd3d4a88 munge=0xc00400027ffffea0 ret=0xcee8a350 pad=0xffffffff 
+sysent[ 537] narg=19504 flags=0xcd3d call=0x800000027ffffe9d munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 537: call=0x800000027ffffe9d (offset 0x80000002b3a4fe9d from kernel base) <<<
+sysent[ 538] narg=64004 flags=0xccb9 call=0xffffffffcbb38a68 munge=0xffffffffccc84ba6 ret=0x00000000 pad=0x00000000 
+sysent[ 561] narg=19808 flags=0xcd3d call=0x800400057ffffe9c munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 561: call=0x800400057ffffe9c (offset 0x80040005b3a4fe9c from kernel base) <<<
+sysent[ 562] narg=35000 flags=0xccc4 call=0xffffffffcbb38a70 munge=0xffffffffccc08fea ret=0x00000000 pad=0x00000000 
+sysent[ 564] narg=17024 flags=0xce1d call=0x8104000100000000 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 564: call=0x8104000100000000 (offset 0x8104000133a50000 from kernel base) <<<
+sysent[ 565] narg=31388 flags=0xccca call=0xffffffffcbb38a78 munge=0xffffffffccc7a06a ret=0x00000000 pad=0x00000000 
+sysent[ 585] narg=   32 flags=0x0000 call=0x0fffffff00000001 munge=0xffffffffcbb2a5b0 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 585: call=0xfffffff00000001 (offset 0xfffffff33a50001 from kernel base) <<<
+sysent[ 587] narg=42336 flags=0xcbb2 call=0xffffffffcbb36a98 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 588] narg=43760 flags=0xcde6 call=0xffffffffcd3d5060 munge=0x400000057ffffe9b ret=0x00000000 pad=0x00000000 
+sysent[ 591] narg=17712 flags=0xcd3d call=0x000000003454f8e9 munge=0xffffffffccb811a1 ret=0x011a0000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 591: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[ 592] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d5430 ret=0x00000000 pad=0x00000000 
+sysent[ 593] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d5430 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 593: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 595] narg=11032 flags=0xcbb3 call=0xffffffffcee8a210 munge=0x0000000000000008 ret=0x00000000 pad=0x00000000 
+sysent[ 598] narg=42155 flags=0xccba call=0xffffffffcbb32b20 munge=0xffffffffcee8a278 ret=0x00000000 pad=0x00000000 
+sysent[ 600] narg=    4 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0xcce922a8 pad=0xffffffff 
+sysent[ 607] narg=    0 flags=0x0000 call=0x0000000000000001 munge=0x0000000000000000 ret=0xcbb2a5b8 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 607: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 609] narg=42424 flags=0xcbb2 call=0xffffffffcbb36ab0 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 610] narg=21552 flags=0xcd3d call=0x000000003454f8e9 munge=0xffffffffccc1e42a ret=0x011a4000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 610: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[ 611] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d5690 ret=0x00000000 pad=0x00000000 
+sysent[ 612] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d5690 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 612: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 616] narg=    1 flags=0x0000 call=0xffffffffcbb2a5e0 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 621] narg=    1 flags=0x0000 call=0xffffffffcbb2a5f8 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 623] narg=65178 flags=0x7fff call=0xffffffffcd3d59e0 munge=0x0000000000000400 ret=0xccc1e448 pad=0xffffffff 
+sysent[ 624] narg=34848 flags=0xcbb3 call=0xffffffffccbd20c6 munge=0x0000000000000000 ret=0xccb8bb22 pad=0xffffffff 
+sysent[ 625] narg=    0 flags=0x0000 call=0x0100000000000001 munge=0xffffffffcbb29d40 ret=0xcd3d5de0 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 625: call=0x100000000000001 (offset 0x100000033a50001 from kernel base) <<<
+sysent[ 637] narg=27765 flags=0x7365 call=0x6972702f4d4f444e munge=0x656c75646f6d2f76 ret=0x00000073 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 637: call=0x6972702f4d4f444e (offset 0x6972702f80f4444e from kernel base) <<<
+sysent[ 669] narg= 1024 flags=0x0000 call=0x682e72656b6e696c munge=0x0000000073746e69 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 669: call=0x682e72656b6e696c (offset 0x682e72659f13696c from kernel base) <<<
+sysent[ 674] narg=15696 flags=0xcd39 call=0x000000003454f8e9 munge=0xffffffffccc5322d ret=0x011ac000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 674: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[ 675] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d5e90 ret=0x00000000 pad=0x00000000 
+sysent[ 676] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d5e90 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 676: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 678] narg= 7392 flags=0xcd3d call=0x800000017ffffe99 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 678: call=0x800000017ffffe99 (offset 0x80000001b3a4fe99 from kernel base) <<<
+sysent[ 681] narg=    0 flags=0x0000 call=0x800400077ffffe98 munge=0xffffffffcee8a5a8 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 681: call=0x800400077ffffe98 (offset 0x80040007b3a4fe98 from kernel base) <<<
+sysent[ 682] narg=54961 flags=0xccc3 call=0xffffffffcbb38768 munge=0xffffffffccbe7064 ret=0x00000000 pad=0x00000000 
+sysent[ 684] narg=24416 flags=0xcd3d call=0x800400077ffffe97 munge=0xffffffffcee8a5b0 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 684: call=0x800400077ffffe97 (offset 0x80040007b3a4fe97 from kernel base) <<<
+sysent[ 685] narg=31590 flags=0xccca call=0xffffffffcbb38768 munge=0xffffffffccbe7064 ret=0x00000000 pad=0x00000000 
+sysent[ 687] narg=24512 flags=0xcd3d call=0x800000027ffffe96 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 687: call=0x800000027ffffe96 (offset 0x80000002b3a4fe96 from kernel base) <<<
+sysent[ 688] narg=62006 flags=0xccbb call=0xffffffffcbb38a88 munge=0xffffffffccc84ba6 ret=0x00000000 pad=0x00000000 
+sysent[ 690] narg=24608 flags=0xcd3d call=0x800000037ffffe95 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 690: call=0x800000037ffffe95 (offset 0x80000003b3a4fe95 from kernel base) <<<
+sysent[ 691] narg=37479 flags=0xccbe call=0xffffffffcbb38a90 munge=0xffffffffccbd20c6 ret=0x00000000 pad=0x00000000 
+sysent[ 693] narg=24704 flags=0xcd3d call=0x800400077ffffe94 munge=0xffffffffcee8a5b8 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 693: call=0x800400077ffffe94 (offset 0x80040007b3a4fe94 from kernel base) <<<
+sysent[ 694] narg= 9956 flags=0xccc7 call=0xffffffffcbb38768 munge=0xffffffffccbe7064 ret=0x00000000 pad=0x00000000 
+sysent[ 697] narg=36800 flags=0xcbb2 call=0xffffffffcd3d66a0 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 698] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d6230 ret=0x00000000 pad=0x00000000 
+sysent[ 699] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d6230 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 699: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 700] narg=    0 flags=0x0000 call=0x0000000000000000 munge=0x0000000200000001 ret=0xcbb28fb8 pad=0xffffffff 
+sysent[ 702] narg=36800 flags=0xcbb2 call=0xffffffffcd3d65e0 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 703] narg=26272 flags=0xcd3d call=0x000000003454f8e9 munge=0xffffffffccc7ce27 ret=0x011b4000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 703: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[ 704] narg=    1 flags=0x0000 call=0xffffffffcbb2a610 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 707] narg=35504 flags=0xcbb3 call=0xffffffffccc7a06a munge=0x0000000000000000 ret=0xccba7c14 pad=0xffffffff 
+sysent[ 710] narg=35512 flags=0xcbb3 call=0xffffffffccc7a06a munge=0x0000000000000000 ret=0xccba7c14 pad=0xffffffff 
+sysent[ 713] narg=35520 flags=0xcbb3 call=0xffffffffccc84ba6 munge=0x0000000000000000 ret=0xccba7c14 pad=0xffffffff 
+sysent[ 716] narg=35528 flags=0xcbb3 call=0xffffffffccc7a06a munge=0x0000000000000000 ret=0xccba7c14 pad=0xffffffff 
+sysent[ 719] narg=35536 flags=0xcbb3 call=0xffffffffccc7a06a munge=0x0000000000000000 ret=0xccba7c14 pad=0xffffffff 
+sysent[ 733] narg=18289 flags=0xccbb call=0xffffc3cc011b8000 munge=0x0000000000000004 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 733: call=0xffffc3cc011b8000 (offset 0xffffc3cc34c08000 from kernel base) <<<
+sysent[ 739] narg=54453 flags=0xccc3 call=0xffffc3cc011b0000 munge=0x0000000000000004 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 739: call=0xffffc3cc011b0000 (offset 0xffffc3cc34c00000 from kernel base) <<<
+sysent[ 746] narg=20112 flags=0xcde4 call=0xffffffffcd3d6728 munge=0x800400037ffffe92 ret=0xcd3d66e0 pad=0xffffffff 
+sysent[ 761] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d6a20 ret=0x00000000 pad=0x00000000 
+sysent[ 762] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d6a20 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 762: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 764] narg=50638 flags=0xccbd call=0x0000000200000001 munge=0xffffffffcd3d6a50 ret=0xccc1e477 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 764: call=0x200000001 (offset 0x233a50001 from kernel base) <<<
+sysent[ 767] narg=35063 flags=0xccc4 call=0xffffc3cc011c0000 munge=0x0010c95a0010c95a ret=0x00124f7f pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 767: call=0xffffc3cc011c0000 (offset 0xffffc3cc34c10000 from kernel base) <<<
+sysent[ 768] narg=18779 flags=0xccbd call=0xffffffffcbb306b0 munge=0xffffffffcd3d6a68 ret=0x00000000 pad=0x00000000 
+  ... progress: 768/1024
+sysent[ 770] narg=65535 flags=0x7fff call=0xffffffffccc488f7 munge=0xffffffffcc774380 ret=0x000000a8 pad=0x00000000 
+sysent[ 771] narg=    0 flags=0x0000 call=0x0000000000000001 munge=0xffffc3cc0184c000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 771: call=0x1 (offset 0x33a50001 from kernel base) <<<
+sysent[ 773] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d6b50 ret=0x00000000 pad=0x00000000 
+sysent[ 774] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d6b50 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 774: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 776] narg=27168 flags=0xcd3d call=0x000000003454f8e9 munge=0xffffffffccc6834f ret=0x011c4000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 776: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[ 777] narg=    1 flags=0x0000 call=0xffffffffcbb29200 munge=0xffffffffcd3d6bc0 ret=0x00000000 pad=0x00000000 
+sysent[ 778] narg=    0 flags=0x0000 call=0x0100000001b00000 munge=0xffffffffcbd90d00 ret=0xcee8a688 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 778: call=0x100000001b00000 (offset 0x100000035550000 from kernel base) <<<
+sysent[ 800] narg=    4 flags=0x0000 call=0x0000000000000000 munge=0x0000000000000000 ret=0xcce92fc0 pad=0xffffffff 
+sysent[ 822] narg=    1 flags=0x0000 call=0xffffffffcd3d7168 munge=0xffffffffccbdc5ce ret=0x00000001 pad=0x00000002 
+sysent[ 823] narg=29048 flags=0xcd3d call=0xffffffffccc7cece munge=0x0100000000000001 ret=0x00000000 pad=0x00000000 
+sysent[ 825] narg=20351 flags=0x0012 call=0xffffffffccbe92d7 munge=0xffffffffcbb306b0 ret=0xcd3d7190 pad=0xffffffff 
+sysent[ 827] narg=45224 flags=0xceea call=0x000000007fffffff munge=0xffffffffccc9ce08 ret=0xcc7743b0 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 827: call=0x7fffffff (offset 0xb3a4ffff from kernel base) <<<
+sysent[ 831] narg=   96 flags=0x0000 call=0xffffffffcd3d3f70 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 834] narg=   96 flags=0x0000 call=0xffffffffcd3d3f70 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 837] narg=   96 flags=0x0000 call=0xffffffffcd3d3f70 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 842] narg=   34 flags=0x0000 call=0xffffffffcd3d79c0 munge=0x0000000000000000 ret=0xccbca1cb pad=0xffffffff 
+sysent[ 843] narg=34648 flags=0xcbb3 call=0xffffffffccc84ba6 munge=0x0000000000000000 ret=0xccbdee13 pad=0xffffffff 
+sysent[ 845] narg=65168 flags=0x7fff call=0xffffffffcd3d7910 munge=0x0000000000000000 ret=0xccbfe431 pad=0xffffffff 
+sysent[ 846] narg=34648 flags=0xcbb3 call=0xffffffffccc84ba6 munge=0x0000000000000000 ret=0xccc7cedb pad=0xffffffff 
+sysent[ 851] narg=65166 flags=0x7fff call=0xffffffffcd3d7c30 munge=0x0000000000000000 ret=0xccb6ca9b pad=0xffffffff 
+sysent[ 852] narg=34648 flags=0xcbb3 call=0xffffffffccc84ba6 munge=0x0000000000000000 ret=0xccc0907a pad=0xffffffff 
+sysent[ 854] narg=65165 flags=0x7fff call=0xffffffffcd3d7c34 munge=0x0000000000000000 ret=0xccb6cab0 pad=0xffffffff 
+sysent[ 855] narg=34648 flags=0xcbb3 call=0xffffffffccc84ba6 munge=0x0000000000000000 ret=0xccc13c11 pad=0xffffffff 
+sysent[ 857] narg=65164 flags=0x7fff call=0xffffffffceeab0c8 munge=0x0000000000000000 ret=0xccc31119 pad=0xffffffff 
+sysent[ 858] narg=34648 flags=0xcbb3 call=0xffffffffccc84ba6 munge=0x0000000000000000 ret=0xccc9ce2f pad=0xffffffff 
+sysent[ 860] narg=65163 flags=0x7fff call=0xffffffffceeab0cc munge=0x0000000000000000 ret=0xccc7cefb pad=0xffffffff 
+sysent[ 861] narg=34648 flags=0xcbb3 call=0xffffffffccc84ba6 munge=0x0000000000000000 ret=0xccbf3b3f pad=0xffffffff 
+sysent[ 862] narg=    0 flags=0x0000 call=0x0000000300000001 munge=0xffffffffcbb2a788 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 862: call=0x300000001 (offset 0x333a50001 from kernel base) <<<
+sysent[ 865] narg=43952 flags=0xcde6 call=0xffffffffcd3d70b0 munge=0xc00400027ffffe8a ret=0xceeab0b0 pad=0xffffffff 
+sysent[ 868] narg=52256 flags=0xcde6 call=0xffffffffcd3d7438 munge=0xc00c10027ffffe89 ret=0xceeab0d0 pad=0xffffffff 
+sysent[ 871] narg=52256 flags=0xcde6 call=0xffffffffcd3d76c8 munge=0xc00c10027ffffe88 ret=0xceeab0d4 pad=0xffffffff 
+sysent[ 874] narg=52256 flags=0xcde6 call=0xffffffffcd3d7728 munge=0xc00400027ffffe87 ret=0xcd3d7c48 pad=0xffffffff 
+sysent[ 877] narg=52256 flags=0xcde6 call=0xffffffffcd3d7788 munge=0xc00400027ffffe86 ret=0xceeab0d8 pad=0xffffffff 
+sysent[ 880] narg=52256 flags=0xcde6 call=0xffffffffcd3d77e8 munge=0xc00400027ffffe85 ret=0xceeab0dc pad=0xffffffff 
+sysent[ 892] narg=43952 flags=0xcde6 call=0xffffffffcd3d7668 munge=0xc00000027ffffe84 ret=0x00000000 pad=0x00000000 
+sysent[ 893] narg=    4 flags=0x0000 call=0xffffffffccc13c31 munge=0xffffffffcbb38ad8 ret=0xccc84ba6 pad=0xffffffff 
+sysent[ 895] narg=40256 flags=0xcbb2 call=0xffffffffcd3d8080 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 900] narg=    0 flags=0x0000 call=0xffffffffcd3d7230 munge=0x0000000000000001 ret=0xccb94f1a pad=0xffffffff 
+sysent[ 902] narg=    2 flags=0x0000 call=0xffffffffccc07b71 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 905] narg=    1 flags=0x0000 call=0xffffffffccbca1be munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 908] narg=    1 flags=0x0000 call=0xffffffffccb94f1a munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 911] narg=  128 flags=0x0000 call=0xffffffffccb9622a munge=0xffffffffceeab0b0 ret=0x00000001 pad=0x00000000 
+sysent[ 947] narg=64450 flags=0xccb9 call=0xffffc3cc011d4000 munge=0x0000000200000001 ret=0xcbb28fb8 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 947: call=0xffffc3cc011d4000 (offset 0xffffc3cc34c24000 from kernel base) <<<
+sysent[ 949] narg=36800 flags=0xcbb2 call=0xffffffffcd3d80a0 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 956] narg=    1 flags=0x0000 call=0xffffffffcd3d8258 munge=0xffffffffccc68486 ret=0x00000001 pad=0x00000001 
+sysent[ 957] narg=33372 flags=0xcd3d call=0xffffffffccbf0d67 munge=0x0000000100000001 ret=0xcd3d8268 pad=0xffffffff 
+sysent[ 958] narg=50638 flags=0xccbd call=0x0000000200000001 munge=0xffffffffcd3d8278 ret=0xccc68486 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 958: call=0x200000001 (offset 0x233a50001 from kernel base) <<<
+sysent[ 960] narg=33400 flags=0xcd3d call=0x0000000100000001 munge=0x0000000100000001 ret=0x0010c95a pad=0x0010c95a  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 960: call=0x100000001 (offset 0x133a50001 from kernel base) <<<
+sysent[ 961] narg=20351 flags=0x0012 call=0xffffffffccc68486 munge=0xffffffffcbb30850 ret=0x00000000 pad=0x00000000 
+sysent[ 962] narg= 8201 flags=0x1712 call=0xffffffffccb76aff munge=0xffffffffcbb321e0 ret=0x00000000 pad=0x00000000 
+sysent[ 963] narg= 8680 flags=0xcbb3 call=0xffffffffcbb33328 munge=0xffffffffcbb33338 ret=0xcbb33b18 pad=0xffffffff 
+sysent[ 964] narg= 2416 flags=0xcbb3 call=0xffffffffcbb34948 munge=0xffffffffcbb2b0c0 ret=0xcbfadc10 pad=0xffffffff 
+sysent[ 967] narg=    0 flags=0x0000 call=0xffffc3cc01cb8400 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 967: call=0xffffc3cc01cb8400 (offset 0xffffc3cc35708400 from kernel base) <<<
+sysent[ 980] narg=34632 flags=0xcbb3 call=0x0000000000000017 munge=0xffffffffcd3d84d8 ret=0xcbb26060 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 980: call=0x17 (offset 0x33a50017 from kernel base) <<<
+sysent[ 981] narg=   26 flags=0x0000 call=0xffffffffcd3d84f0 munge=0xffffffffcbb2f788 ret=0x00000018 pad=0x00000000 
+sysent[ 982] narg=34056 flags=0xcd3d call=0xffffffffcbb26068 munge=0x0000000000000019 ret=0xcd3d8520 pad=0xffffffff 
+sysent[ 983] narg=24688 flags=0xcbb2 call=0x000000000000000e munge=0xffffffffcd3d8538 ret=0xcbb26078 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 983: call=0xe (offset 0x33a5000e from kernel base) <<<
+sysent[ 984] narg=   15 flags=0x0000 call=0xffffffffcd3d8550 munge=0xffffffffcbb26080 ret=0x00000010 pad=0x00000000 
+sysent[ 985] narg=34152 flags=0xcd3d call=0xffffffffcbb26088 munge=0x0000000000000000 ret=0xcd3d8580 pad=0xffffffff 
+sysent[ 986] narg=24720 flags=0xcbb2 call=0x0000000200000001 munge=0xffffffffcbb28fb8 ret=0xcd3d91a0 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 986: call=0x200000001 (offset 0x233a50001 from kernel base) <<<
+sysent[ 989] narg=37280 flags=0xcd3d call=0x000000003454f8e9 munge=0xffffffffccc489e9 ret=0x011dc000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 989: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[ 990] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d85f0 ret=0x00000000 pad=0x00000000 
+sysent[ 991] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d85f0 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 991: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[ 993] narg=55228 flags=0xccc3 call=0xffffc3cc011e0000 munge=0x0000000200000001 ret=0xcbb28fb8 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 993: call=0xffffc3cc011e0000 (offset 0xffffc3cc34c30000 from kernel base) <<<
+sysent[ 995] narg=36800 flags=0xcbb2 call=0xffffffffcd3d8660 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[ 996] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d9180 ret=0x00000000 pad=0x00000000 
+sysent[ 997] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d9180 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 997: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[1000] narg=36800 flags=0xcbb2 call=0xffffffffcd3d91e0 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[1001] narg=37344 flags=0xcd3d call=0x000000003454f8e9 munge=0xffffffffccc920db ret=0x011ec000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 1001: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[1002] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d8770 ret=0x00000000 pad=0x00000000 
+sysent[1003] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d8770 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 1003: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[1005] narg=18699 flags=0xccbb call=0xffffc3cc011f0000 munge=0x0000000200000001 ret=0xcbb28fb8 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 1005: call=0xffffc3cc011f0000 (offset 0xffffc3cc34c40000 from kernel base) <<<
+sysent[1007] narg=36800 flags=0xcbb2 call=0xffffffffcd3d87e0 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[1008] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d91c0 ret=0x00000000 pad=0x00000000 
+sysent[1009] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d91c0 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 1009: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[1011] narg=55241 flags=0xccc3 call=0xffffc3cc011f8000 munge=0x0000000200000001 ret=0xcbb28fb8 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 1011: call=0xffffc3cc011f8000 (offset 0xffffc3cc34c48000 from kernel base) <<<
+sysent[1013] narg=36800 flags=0xcbb2 call=0xffffffffcd3d88a0 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[1014] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d9220 ret=0x00000000 pad=0x00000000 
+sysent[1015] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d9220 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 1015: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[1018] narg=36800 flags=0xcbb2 call=0xffffffffcd3d9200 munge=0x0000000000000000 ret=0x00000000 pad=0x00000000 
+sysent[1019] narg=37376 flags=0xcd3d call=0x000000003454f8e9 munge=0xffffffffccc5db1a ret=0x01204000 pad=0xffffc3cc  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 1019: call=0x3454f8e9 (offset 0x67f9f8e9 from kernel base) <<<
+sysent[1020] narg=    1 flags=0x0000 call=0xffffffffcbb28fb8 munge=0xffffffffcd3d89b0 ret=0x00000000 pad=0x00000000 
+sysent[1021] narg=    0 flags=0x0000 call=0x0fffffff01800000 munge=0xffffffffcbb28fc0 ret=0xcd3d89b0 pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 1021: call=0xfffffff01800000 (offset 0xfffffff35250000 from kernel base) <<<
+sysent[1023] narg=50638 flags=0xccbd call=0x0000000200000001 munge=0xffffffffcd3d8bb0 ret=0xccc85c4c pad=0xffffffff  <<< NOSYS CANDIDATE
+  >>> NOSYS at index 1023: call=0x200000001 (offset 0x233a50001 from kernel base) <<<
+
+=== SYSENT TABLE DUMP COMPLETE ===
+END

@@ -164,9 +164,9 @@ int main(int argc, char **argv, char **envp) {
         }
     }
 
-    // Also scan an extended area beyond the first 4 MiB
-    send_str(fd, "\n--- Scanning extended region (total 16 MiB) ---\n");
-    for (uint64_t off = RANGE; off < 0x1000000; off += PAGE_SIZE) {  // up to 16 MiB total
+    // Also scan an extended area beyond the first 4 MiB (sparse: jede 8. Seite, crash-safe)
+    send_str(fd, "\n--- Scanning extended region (total 16 MiB, sparse) ---\n");
+    for (uint64_t off = RANGE; off < 0x1000000; off += PAGE_SIZE * 8) {  // sparse: alle 8. Seite
         uint64_t kaddr = CENTER_KVA - RANGE/2 + off;
         
         int rc = kread(kaddr, buf, sizeof(buf));
